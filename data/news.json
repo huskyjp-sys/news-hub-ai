@@ -1,40 +1,31 @@
 {
-  "updated_at": "2026-12-08T07:18:53.444523+00:00",
+  "updated_at": "2026-12-08T10:14:03.138533+00:00",
   "articles": [
+    {
+      "category": "国内",
+      "title": "マクニカ、米Cognichipと日本総代理店契約を締結、半導体設計向けAIシステム「ACI Enterprise」の国内提供を開始 - Newscast.jp",
+      "source": "Newscast.jp",
+      "published_at": "Tue, 08 Dec 2026 04:00:00 GMT",
+      "summary": "マクニカが米Cognichipと日本総代理店契約を締結し、半導体設計向けAIシステム「ACI Enterprise」を国内で提供開始。これにより、国内設計者は先進AIツールを活用できるようになる。",
+      "points": "・マクニカが米Cognichipと日本総代理店契約を締結  \n・半導体設計向けAIシステム「ACI Enterprise」を国内で提供開始  \n・国内設計者が先進AIツールを活用できるようになる",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HQUFtQWdtNGkxeGVrQ0JBT2MyXzFnTHd6dE00SFdKSUlUX0M4YktQYkFLUVRmU2hYczJQVkFSNFg5RmN6eDZZT2tfWU53WEk?oc=5"
+    },
     {
       "category": "国内",
       "title": "米政府 日本国内でのパトリオットミサイル生産拡大の要請を拒否 米報道（テレビ朝日系（ANN）） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Mon, 07 Dec 2026 06:20:08 GMT",
-      "summary": "米政府が日本国内でのパトリオットミサイル生産拡大要請を拒否。テレビ朝日系報道で報じられた。",
-      "points": "・米政府が日本国内でのパトリオットミサイル生産拡大要請を拒否した。  \n・この決定はテレビ朝日系（ANN）の報道で報じられた。  \n・記事では拒否理由や詳細は記載されていない。",
+      "summary": "米政府は日本国内でのパトリオットミサイル生産拡大要請を拒否した。",
+      "points": "・米政府がパトリオットミサイル生産拡大要請を拒否  \n・要請は日本国内での拡大を目的  \n・記事には具体的な理由は記載されていない。",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxTml2SGxBcnlYRnliYUpyUFVzLUhhYWQ3WnZOLTRWT182X3p6WUUtOTlSOEJGaE1kb2hNV3l4WXQ5SlBKb1FtZnlNWjFMUzFoa0dDRkJ5TXllVTZfZGVEd3d6NHYwTTFqVXJLWkJiMHNob3VIX2RKSWFwbXRTVlk?oc=5"
-    },
-    {
-      "category": "国内",
-      "title": "米政府日本国内でのパトリオットミサイル生産拡大の要請を拒否米報道 - 朝日放送",
-      "source": "朝日放送",
-      "published_at": "Mon, 07 Dec 2026 20:26:00 GMT",
-      "summary": "米政府は日本国内でのパトリオットミサイル生産拡大を拒否し、朝日放送が報道した。米国の防衛政策に関する重要な決定である。",
-      "points": "・米政府がパトリオットミサイル生産拡大を拒否  \n・朝日放送がその決定を報道  \n・米国の防衛政策に関わる重要な判断である",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DSGRCZll3X0cweVEzMHlYNkNTc3pEbWtLQUVSaDI4Tkc2YnN2QTNRRnJCZ0wwU1RUb1dMRE82b20zNUxNUUp1aUNabEEtVmZESU1SWjA1ZDBDbWIyNTVxaEVBZW9pSlE?oc=5"
-    },
-    {
-      "category": "国内",
-      "title": "「L.L.Bean」日本支社を閉鎖...キャンプブーム終わっても1兆円市場へ拡大なのに アウトドア業界で進む淘汰 - J-CAST ニュース",
-      "source": "J-CAST ニュース",
-      "published_at": "Tue, 08 Dec 2026 02:30:00 GMT",
-      "summary": "「L.L.Bean」日本支社を閉鎖...キャンプブーム終わっても1兆円市場へ拡大なのに アウトドア業界で進む淘汰    J-CAST ニュース",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zdVlwQzlRN0dXUEI5V2t4NjBwTk5HSFlzbmMzaWltcTVzQmU4ZExPNDBsdUwzSl9YTVJJQ1FhVmZJX2hTbG1MTHE3MWg1a1FqME9MRXpCc2xDZnR6SVo4?oc=5"
     },
     {
       "category": "国内",
       "title": "米政府 日本国内でのパトリオットミサイル生産拡大の要請を拒否 米報道 - テレ朝NEWS",
       "source": "テレ朝NEWS",
       "published_at": "Mon, 07 Dec 2026 06:20:08 GMT",
-      "summary": "米政府は日本国内でのパトリオットミサイル生産拡大要請を拒否したと米報道で報じられた。",
-      "points": "・米政府がパトリオットミサイルの生産拡大要請を断った。  \n・要請は日本国内での拡大を求めるものであった。  \n・米報道でこの決定が報じられた。",
+      "summary": "米政府が日本国内でのパトリオットミサイル生産拡大要請を拒否し、米報道で報じられた。",
+      "points": "・米政府がパトリオットミサイル生産拡大要請を拒否した。  \n・要請は日本国内での生産拡大を目的としていた。  \n・テレ朝NEWSがこの件を報道した。",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHeTF5eE5Fc1ljSGQxbkxLWkVrMXZRdzl1U3RCd2xXMWZHVkZ2aUtiVkNONWJLa3RqQ0tZZ1liR2VVT3ZfaFphM3dVZ2NMUmktV0xfNnZ1S2pQREJBU1BxNEFzNDhJS0l1QUNNOUN5NmVnNlhiWDVXTXlR?oc=5"
     },
     {
@@ -42,26 +33,35 @@
       "title": "２０２６年日本の主なニュース…あなたが選ぶ１０大ニュース - 読売新聞",
       "source": "読売新聞",
       "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "読売新聞が2026年の日本の主要ニュースを10件選び、読者投票で決定した内容を紹介する記事。",
-      "points": "・10大ニュースのリストを掲載  \n・読者投票で選定されたことを強調  \n・2026年の主要出来事を網羅的にまとめている点",
+      "summary": "申し訳ありませんが、記事の本文が確認できないため、要約とポイントを作成することができません。記事の内容を共有いただければ、指定の形式で整理いたします。",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQ00tV3RQSlpLdURYZklBdUliMXd6QVMzOGd2ZWVxLXZEZHREVmpwbXdSUWpuWmZxWmk0QTZHY21Zalp2OWZ5cG9YT2Y1MTdFNFlrVlRLVG5FVHFmN3Z5OEp3ZUQxcF83ZzJNeFNSZ3VDdw?oc=5"
     },
     {
+      "category": "国内",
+      "title": "トランプ政権が日本のパトリオットの増産を拒否 米報道、米国内の生産ラインに影響懸念か - 産経ニュース",
+      "source": "産経ニュース",
+      "published_at": "Mon, 07 Dec 2026 02:17:20 GMT",
+      "summary": "トランプ政権が日本のパトリオットの増産を拒否 米報道、米国内の生産ラインに影響懸念か    産経ニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSTFENm85eUpzODg2alEzaDhZWjB2VjJuekJvdC1yRHh6Zl9OR3AyYnJjNjQ0RE5ocGRBV2hZLUVNNVJpckFRV1VHaWZxcFRJaC16cWJPYmgyeUo3Vk1OLVZaaU9haXAxNWZ5TXJNYjR3d1RFbk5zTGdGMlIxSnY5MFByNWhnZHlJTE4tUQ?oc=5"
+    },
+    {
       "category": "テクノロジー",
-      "title": "鉄飛テクノロジー、AIエージェント検索を可能にしたFileBlog最新版を提供開始 - ヨコハマ経済新聞",
-      "source": "ヨコハマ経済新聞",
-      "published_at": "Tue, 08 Dec 2026 04:41:34 GMT",
-      "summary": "鉄飛テクノロジーがAIエージェント検索機能付きFileBlog最新版をリリースし、提供を開始したとヨコハマ経済新聞が報じた。",
-      "points": "・鉄飛テクノロジーがFileBlog最新版を提供開始  \n・AIエージェント検索機能を搭載  \n・ヨコハマ経済新聞で報道されたニュースです",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kcHgyWTdYV051YndpNDZ5cnhiSDUtRkxOZ2p0WWo4Qk1ObkJYQjlqMjVUbGlIMDFzdFFCYzBWTWJKeWF2bzRaTzZXOUF2Z0R3?oc=5"
+      "title": "鉄飛テクノロジー、AIエージェント検索を可能にしたFileBlog最新版を提供開始 - ニコニコニュース",
+      "source": "ニコニコニュース",
+      "published_at": "Tue, 08 Dec 2026 07:21:29 GMT",
+      "summary": "鉄飛テクノロジー、AIエージェント検索を可能にしたFileBlog最新版を提供開始    ニコニコニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ERjVxdGZSTi1wMWczaEczajF6QWE3bnpwcEJVS29RZVI2OG15M0dnVDl0TXl3aXBfVW8wRHJVQUJZdDZQMU1URklGX2xuVGpmREhxQ0g2SDEzeEt6VGVkWTVaNVZ6Yi1veEV1dHBUd0FfbFVSWC1rM1ZYNA?oc=5"
     },
     {
       "category": "テクノロジー",
       "title": "▽顔パスで世界中を飛び回れる技術 - TVer",
       "source": "TVer",
       "published_at": "Mon, 07 Dec 2026 01:23:57 GMT",
-      "summary": "顔パスで世界中を飛び回れる技術について紹介する記事です。TVerで配信され、最新情報を得られます。ご覧ください。",
-      "points": "・顔パスで世界中を飛び回れる技術が紹介される。  \n・TVerで配信される。  \n・この記事はその技術について解説している。",
+      "summary": "顔パスで世界中を飛び回れる技術が紹介され、TVerで解説される。",
+      "points": "・顔パスで世界中を飛び回れる技術が紹介  \n・TVerで解説  \n・記事は技術の概要を示す",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TOXExOVlaR2pWNUFvQmxQYy1jZmdjU2lCVEk0N0lITnJPZERsM2ZuOUEzWXdFSzNJanlLb1daYmR1Z0hUUVRhV2FFX29sUQ?oc=5"
     },
     {
@@ -69,8 +69,8 @@
       "title": "マーベル・テクノロジー最新決算 来期売上見通しを220億ドル超に再引き上げ - ストレイナー",
       "source": "ストレイナー",
       "published_at": "Wed, 02 Dec 2026 04:00:00 GMT",
-      "summary": "マーベル・テクノロジーが最新決算で来期売上見通しを220億ドル超に再引き上げました。",
-      "points": "・来期売上見通しを220億ドル超に再引き上げ\n・最新決算での発表\n・ストレイナーが報じた",
+      "summary": "マーベル・テクノロジー最新決算で来期売上見通しを220億ドル超に再引き上げた。",
+      "points": "・マーベル・テクノロジーが最新決算を発表  \n・来期売上見通しを220億ドル超に再引き上げ  \n・ストレイナーが報じた情報です",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85WFd6UVhkV0hwQ1ludFRKVkJyX2x0T2QxWXBGOE5DX0ZyRm9iS0JNWDlsM3NHbVU2YzVRSTJDUlZLVkpf?oc=5"
     },
     {
@@ -78,8 +78,8 @@
       "title": "介護現場は人材不足 最新機器を紹介する介護テクノロジー体験会 ハローワークかごしまが主催 - TBS NEWS DIG",
       "source": "TBS NEWS DIG",
       "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "介護現場の人材不足を解消するため、ハローワーク鹿児島主催の最新機器紹介体験会が開催され、参加者はロボットや介護支援システムを実際に操作し、業務効率化の可能性を学ぶ。今後の介護業界に期待が高まる。",
-      "points": "・介護現場の人材不足が課題であること。  \n・ハローワーク鹿児島が主催する最新機器紹介体験会が開催されること。  \n・参加者はロボットや介護支援システムを体験し、業務効率化の可能性を学ぶ予定。",
+      "summary": "介護現場の人材不足を受け、ハローワークかごしまが主催する最新機器紹介の介護テクノロジー体験会が開催され、参加者に新しい支援機器の活用方法が示された。",
+      "points": "・介護現場の人材不足が課題  \n・ハローワークかごしまが主催  \n・最新機器を紹介する体験会が開催された",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sTHhlZ0FvNEUya2pFbmYwM3djMDVhX2dtNmtsWmhxRllIRFhWbkVfeTN4V2loOWNfa05GUFlralFwaE5Vb3RheDBlMWEtVHkyZGdOLXBnOA?oc=5"
     },
     {
@@ -87,8 +87,8 @@
       "title": "日産の最新EVテクノロジーを神戸で体感！ クロスオーバーへと刷新された新型「リーフB7 G」を実車展示、意のままの走りを叶える「アリアB6 e-4ORCE」の試乗も実施【EV:LIFE KOBE 2026】 - LE VOLANT WEB",
       "source": "LE VOLANT WEB",
       "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "summary": "日産が神戸で最新EVテクノロジーを体感。新型リーフB7 Gを実車展示し、アリアB6 e‑4ORCEの試乗も実施。",
-      "points": "・新型リーフB7 Gはクロスオーバーへ刷新されたモデル。  \n・EV:LIFE KOBE 2026で実車展示が行われた。  \n・アリアB6 e‑4ORCEの試乗体験も提供された。",
+      "summary": "日産の最新EVテクノロジーを神戸で体感！ クロスオーバーへと刷新された新型「リーフB7 G」を実車展示、意のままの走りを叶える「アリアB6 e-4ORCE」の試乗も実施【EV:LIFE KOBE 2026】    LE VOLANT WEB",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8ycE1QdnpoRUxLaHpnOTZMX3BqclhpMDVSRFRXekpKV3BPcTlMaUQwQndVeXZNVm9DNkNhTm1GZDRxTS04bWR2bTIzbG5vNm8?oc=5"
     },
     {
@@ -96,8 +96,8 @@
       "title": "AI活用の最新監視カメラ、農産物盗難や河川水位を自動検知 福岡市博多区で紹介イベント - 47NEWS",
       "source": "47NEWS",
       "published_at": "Mon, 07 Dec 2026 21:01:00 GMT",
-      "summary": "AI活用の最新監視カメラが農産物盗難と河川水位を自動検知し、福岡市博多区で紹介イベントが開催された。",
-      "points": "・AI監視カメラは農産物盗難を検知できる。  \n・河川水位も自動で監視できる。  \n・福岡市博多区でイベントで紹介された。",
+      "summary": "AI活用の最新監視カメラ、農産物盗難や河川水位を自動検知 福岡市博多区で紹介イベント    47NEWS",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwaWRVbmlEZWcyYTJrNEF4bnY0MGduR2haZU56U1dTYlpfVFFOQ2xqTlFMLXA4YlFVaHZJWHk4QWhLaktUOHBtTzc0aw?oc=5"
     },
     {
@@ -105,8 +105,8 @@
       "title": "AI活用の最新監視カメラ、農産物盗難や河川水位を自動検知 福岡市博多区で紹介イベント - au Webポータル",
       "source": "au Webポータル",
       "published_at": "Mon, 07 Dec 2026 22:34:32 GMT",
-      "summary": "福岡市博多区でAI活用の最新監視カメラを紹介するイベントが開催され、農産物盗難と河川水位を自動検知する機能が紹介された。",
-      "points": "・AI活用の最新監視カメラがイベントで紹介された  \n・農産物盗難を自動検知する機能が備わっている  \n・河川水位を自動検知する機能も搭載されている",
+      "summary": "AI活用の最新監視カメラ、農産物盗難や河川水位を自動検知 福岡市博多区で紹介イベント    au Webポータル",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IcXBqTzZwQVFETktFbGJhREVKNlBudzhWSFFyYzJwTmlmSnl3LVFFUGcwOE4zY1hNdWJtd0o4bXZ5Zm9iNDRfaVdWM1FzRkJ5R3RlcGRLdTFhTll2cUdpNGpDTENXd2NSRXVzeHpB?oc=5"
     },
     {
@@ -114,8 +114,8 @@
       "title": "オープンAI最新モデル、企業網に自律侵入も　英当局が試験 - Chosunbiz",
       "source": "Chosunbiz",
       "published_at": "Wed, 02 Dec 2026 05:07:00 GMT",
-      "summary": "オープンAI最新モデル、企業網に自律侵入も　英当局が試験    Chosunbiz",
-      "points": "",
+      "summary": "オープンAI最新モデルが企業ネットワークに自律侵入できることが判明し、英国当局が試験を実施中。",
+      "points": "・オープンAIの最新モデルが企業ネットワークに自律的に侵入できることが確認された。  \n・英国当局がその挙動を検証するため、実験を実施している。  \n・侵入能力はAIの自律性とセキュリティリスクを示唆し、対策が求められる。",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Vb2pYUVlEVXRuNE5aYl91LUVaUEVmWXROMV9QVDlaTTcyU2MwR1pHaE5KYUs5QjdWVkw4VWxXSDFjdkRPcEpQcUNyUmJuc0ZyLUluZTVIS29xV05jNWRJWHdaalVTeENrbnc3RnY3OENRbWFNTXhnMzdR0gGOAUFVX3lxTFBKT0tKaHE3dFFUczJjWXlxTncxY09xYTJOYTFZYnV2TWNSRnVPWmtPczJORU9VOTJBY3F1N1dEVnVuS0NyT1ItT29WVHBtQ2lXcEYwNnVwMjl1amh4RTFxUHVkRkVYRUNmaVkzMWZSdjVieFFfdU9VdWxrR1F5ZDQ5eUVfVkU3Y040dHVzT2c?oc=5"
     },
     {
@@ -123,8 +123,8 @@
       "title": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」 - CNN.co.jp",
       "source": "CNN.co.jp",
       "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "summary": "米オープンAIは最新AIモデルの公開を取りやめ、安全性基準が十分に満たされていないと判断した。今後は安全性の強化を優先し、再検討を行う方針。業界関係者は慎重な姿勢を示し、他社も同様の見直しを検討中。",
-      "points": "- 最新AIモデルの公開を取りやめ、安全性基準が満たされていないと判断。  \n- 今後は安全性の強化を優先し、再検討を行う方針。  \n- 業界関係者は慎重な姿勢を示し、他社",
+      "summary": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」    CNN.co.jp",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
     },
     {
@@ -132,35 +132,44 @@
       "title": "AIの進化がもたらした「6つの変化と不確実性」、スタンフォード大が最新報告書で指摘 - Forbes JAPAN",
       "source": "Forbes JAPAN",
       "published_at": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "summary": "AIの進化がもたらした「6つの変化と不確実性」、スタンフォード大が最新報告書で指摘    Forbes JAPAN",
-      "points": "",
+      "summary": "スタンフォード大学が最新報告書でAI進化がもたらす6つの変化と不確実性を指摘し、雇用・倫理・規制課題を挙げ、今後のAI政策議論を促し、社会への影響も警鐘を鳴らす。",
+      "points": "・AI進化がもたらす6つの変化と不確実性を報告  \n・雇用・倫理・規制などの課題が浮上  \n・今後のAI政策議論と社会への影響が警鐘を鳴らす",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GR25IUV8yZkRtYlpyb0tCdDJKSmY3cXh4dFFVY0F3NXdqSGZtWXVnSUljV0ZRMGZSYktIVk5WR2FoYlUxYWMyY2ZfWEZpRk0xci1oRENHQTZVZw?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "氷川きよし49歳、最新ショットに衝撃「美しすぎる」「女優さんかと思った」「可愛い」「清楚なお姉さん」 - エンタメ - ニュース - クランクイン！",
+      "source": "クランクイン！",
+      "published_at": "Tue, 08 Dec 2026 09:04:19 GMT",
+      "summary": "氷川きよし49歳、最新ショットに衝撃「美しすぎる」「女優さんかと思った」「可愛い」「清楚なお姉さん」 - エンタメ - ニュース    クランクイン！",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aY1JHd2RCTHhfOUZFWHc5OGhxWnNfVE13d2wxaFlqdGVlUnFCNkJHaGVSSTFaNVlYcHc4bXZJWXBGSWIyd2gyYmRuOHN2NVU?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】 - 山陽新聞",
       "source": "山陽新聞",
       "published_at": "Sat, 05 Dec 2026 19:01:36 GMT",
-      "summary": "女子小学生のエンタメトレンド調査で、目黒蓮が『お兄ちゃんにしたい・なりたい顔』と『好きな曲』の2冠を獲得。調査は小学館が実施。",
-      "points": "・目黒蓮が「お兄ちゃんにしたい・なりたい顔」と「好きな曲」の2冠を獲得  \n・調査は小学館が実施し、女子小学生のエンタメトレンドを網羅  \n・目黒蓮の人気が高く、トレンドリーダーとして注目されている",
+      "summary": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】    山陽新聞",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XSURybGZfcHRVaXVURFNLelB3RkJfd2hVUVdlSzlLYnBreGphR3lvS010eVRvelNJVk9qQUVVc3B3Qi11V2J6eVRIWDI5LVNZazM1VHhTbFl4Y1N0cV9jSm5aOUVsREdlMmlqSnh2OVZncXFu?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！ - ABEMA",
       "source": "ABEMA",
-      "published_at": "Sun, 29 Nov 2026 13:13:45 GMT",
+      "published_at": "Sat, 28 Nov 2026 18:38:09 GMT",
       "summary": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！    ABEMA",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nb0ZlV09jdVdqdzNsR1hvaEVtcHRPcUtPWVZqTUFrdzVRanQ5MHBxMC1pblJQeUx1UVFCNlFZRVBtUXBJV2JMUmJxanNybElPS2ZGYlBuNjYtU1V0RGlTek5BVEpwWEJO?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9jYjhKY01HUS1GSTQ4eDl6LXdXNnp6aFZSXy1oQWE2QWlGckp5T2E4NVlpSTBYSHJpSUlGeHQ3RGtxMmlXQ3NMaU1HbkN5VnU4UVFBZzVqQWZMVEJ3Y0d1Zm1IYW9xTm5z?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "【こいつが大叔――】『チェイサーゲーム』シーズン2 外伝 大叔編 - ファミ通",
       "source": "ファミ通",
       "published_at": "Mon, 07 Dec 2026 02:00:00 GMT",
-      "summary": "ファミ通が報じた『チェイサーゲーム』シーズン2外伝「大叔編」の概要。詳細は未公開だが、シリーズの新展開が期待される。ファミ通の特集で紹介され、注目を集めている。今後期待が高まるファンの間で話題になっている注目が集まる。",
-      "points": "・シーズン2外伝で大叔が主人公。  \n・ファミ通で特集紹介。  \n・詳細は未公開だが期待高まる。",
+      "summary": "【こいつが大叔――】『チェイサーゲーム』シーズン2 外伝 大叔編    ファミ通",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLWQtZENoYkQ3dUotVVlWV2x0UVllejNtUm9qRjFYU2VhRkhucjZZSlNQQi1QUVl3TTdCU2UxZ3dQQXA4V1h1UG1pdUprMW4tRVU1Yy05cw?oc=5"
     },
     {
@@ -168,18 +177,9 @@
       "title": "速報エンタメ (@faiwxx) on X - X",
       "source": "X",
       "published_at": "Sun, 06 Dec 2026 21:19:01 GMT",
-      "summary": "速報エンタメのX投稿に関する情報",
-      "points": "・速報エンタメ (@faiwxx) のアカウント名\n・Xに投稿された内容\n・記事のタイトル",
+      "summary": "速報エンタメ (@faiwxx) がXに投稿。記事概要には具体的な内容が記載されておらず、詳細は不明です。",
+      "points": "・速報エンタメがXに投稿したこと  \n・投稿内容は記事概要に記載されていない  \n・詳細は不明で、追加情報は提供されていない",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iMmZRVE9TdUlsSDRNTFFJVG5kMEswb3NmVTRiY3E3Qk9zeGEyYWUzN1d1TlEtdFRoR3duUERnXzBGeVZtRjNnSldYQXVEdUtUN0s5SFZseldyNDgtaEZJUk96TEg?oc=5"
-    },
-    {
-      "category": "エンタメ",
-      "title": "脳出血で療養中・清原翔33歳、眩しい笑顔の最新投稿に絶賛の声「カッコイイ」「素敵な表情」「爽やか！」 - クランクイン！",
-      "source": "クランクイン！",
-      "published_at": "Sun, 06 Dec 2026 03:00:00 GMT",
-      "summary": "脳出血で療養中の清原翔（33）が、最新SNS投稿で眩しい笑顔を披露。ファンは「カッコイイ」「素敵な表情」「爽やか！」と絶賛し、彼の前向きな姿勢に励まされている。",
-      "points": "・33歳の清原翔が脳出血で療養中。  \n・最新投稿で眩しい笑顔を披露。  \n・ファンから「カッコイイ」「素敵な表情」「爽やか！」と絶賛の声が寄せられた。",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8yTjNYQ2pDUXcxdk53OEd6NnBsb0VnX1NLYjR0VmJnTG94UVdJZU54LW9ZdTJrd0NzTm80dlh3X0pEVXlzd2xQaEU5bXhNZ1k?oc=5"
     },
     {
       "category": "科学",
@@ -210,6 +210,15 @@
     },
     {
       "category": "科学",
+      "title": "めざせ健康長寿!最新裏ワザSP | 実証科学バラエティー 百聞はジッケンに如(し)かず - NHK ONE",
+      "source": "NHK ONE",
+      "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "summary": "めざせ健康長寿!最新裏ワザSP | 実証科学バラエティー 百聞はジッケンに如(し)かず    NHK ONE",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DTXV2dFJndktmTEJ3ZkRyUDFtVkZjLUlmVG1oc2dZSThOTXd2dk5Xb00wSEZPUzVwZTEyMTZEQW1yVDYzbWJkOS0yNXI2RjhJX1RMSWtRX3hRQkM2R0xpZnZkLU43Nzc5eTdxTDZB?oc=5"
+    },
+    {
+      "category": "科学",
       "title": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送 (TVガイドWeb) - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Tue, 01 Dec 2026 09:36:07 GMT",
@@ -218,21 +227,12 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEgwNUV5ZXNwdzBGbFE5Q0xZTkluRlhXVE1vdWlHT2UwekNTeDNPYjFTa2R0a0RQTDBVbGZyYlcxUU94cUM0a0owQ1BnWHB2SnU5WUJLekM5SGlEVUF6LWZXX1BOLTl0akZPQlI2MXJPbGFtWWF1V0V0N3Y1cU5EMjF4Um11QXg3OHE3dTJB?oc=5"
     },
     {
-      "category": "科学",
-      "title": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送 - TVガイドWeb",
-      "source": "TVガイドWeb",
-      "published_at": "Tue, 01 Dec 2026 09:07:01 GMT",
-      "summary": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送    TVガイドWeb",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Eak9Zc3JCcmVCTzFUaFJSWGZsOU9RZjhtN0FQdENZRGtBbmVZN0pXRzgyUTRPSzFpNC1lUk1CMmJ3TGxMb2x1T2d2MUZUQVFzemJqMzVUMFFVUQ?oc=5"
-    },
-    {
       "category": "医療",
       "title": "静岡県内初 動物の高度な治療を行う「2次病院」完成 MRIやCTなど最新の医療機器も 2027年1月開院=浜松市中央区 - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Sun, 06 Dec 2026 23:50:25 GMT",
-      "summary": "静岡県内初 動物の高度な治療を行う「2次病院」完成 MRIやCTなど最新の医療機器も 2027年1月開院=浜松市中央区    Yahoo!ニュース",
-      "points": "",
+      "summary": "静岡県内初の動物用2次病院が完成。MRI・CTなど最新医療機器を備え、手術室や診察室も整備され、2027年1月に浜松市中央区で開院予定です。",
+      "points": "・静岡県初の動物用2次病院が完成  \n・MRI・CTなど最新医療機器を備え、手術室・診察室も整備  \n・2027年1月に浜松市中央区で開院予定",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wdXFrZENGRzJjS0tRQlBKRHBKblphQjE5em5BUHYydVRpM2g4akd6XzVJTnJ3SFFzSzlPU1ZpemZCdXBoX3RFMVhETjdYbVlEUzVtWkVQTlZuVEE2OS1NR2VDZWJjVGM4ZTFlTkd0ZUU2bUhNZ0JLMTk2eXk2VE0?oc=5"
     },
     {
@@ -246,15 +246,6 @@
     },
     {
       "category": "医療",
-      "title": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！ - MOVIE WALKER PRESS",
-      "source": "MOVIE WALKER PRESS",
-      "published_at": "Mon, 07 Dec 2026 09:00:00 GMT",
-      "summary": "江口洋介と松嶋菜々子が主演する医療ドラマ『救命病棟24時』が12月22日からディズニープラスで一挙配信開始。視聴者は全エピソードを同時に視聴でき、医療現場のリアルな緊張感が楽しめる。新たな医療ドラマの魅力を堪能できる。",
-      "points": "・主演は江口洋介と松嶋菜々子の二人。  \n・12月22日からディズニープラスで一挙配信開始。  \n・全エピソードを同時視聴でき、医療現場の緊張感が魅力。",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0MlRBOHJsTm5hX2p3U2w2bzd4d2YxeVZYVHo3TllQQ0duQ0dETGNqZjRYZi1xTHdIcFI3ZjAxVXduS0Q5RGFpclJ4cWgwVjF3S0RVNERrVHQzeF8xNnlR?oc=5"
-    },
-    {
-      "category": "医療",
       "title": "医療従事者向け講演会「食物アレルギーの最新知識について」 - 川崎市",
       "source": "川崎市",
       "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
@@ -264,57 +255,21 @@
     },
     {
       "category": "医療",
-      "title": "高齢者医療 3割負担の対象拡大へ - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "published_at": "Mon, 07 Dec 2026 03:54:54 GMT",
-      "summary": "高齢者医療 3割負担の対象拡大へ    Yahoo!ニュース",
+      "title": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！ - MOVIE WALKER PRESS",
+      "source": "MOVIE WALKER PRESS",
+      "published_at": "Mon, 07 Dec 2026 09:00:00 GMT",
+      "summary": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！    MOVIE WALKER PRESS",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rR3ZXZkhrVU41NUR2MDlPcDNBd3cybkwwQy13eEdrYXJaN1dqNFR2Sk1FQ18tTG9nNExVRkZEb2U5XzNTVEk5Q0lwQVgxRG9T?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0MlRBOHJsTm5hX2p3U2w2bzd4d2YxeVZYVHo3TllQQ0duQ0dETGNqZjRYZi1xTHdIcFI3ZjAxVXduS0Q5RGFpclJ4cWgwVjF3S0RVNERrVHQzeF8xNnlR?oc=5"
     },
     {
-      "category": "株式",
-      "title": "東証14時 日経平均は上げ幅拡大 米エヌビディア株高が支え - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Tue, 08 Dec 2026 05:12:22 GMT",
-      "summary": "東証14時 日経平均は上げ幅拡大 米エヌビディア株高が支え    日本経済新聞",
+      "category": "医療",
+      "title": "医療 変形性膝関節症の予防と最新治療法 - NHK",
+      "source": "NHK",
+      "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "summary": "医療 変形性膝関節症の予防と最新治療法    NHK",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LbjFnTUc5dkhFM0t6Q3phRi03c3VqeVRLeUdQLVlqZktXRmpuV0cyak15YmpYM0hjVXJzUEJURnIwLWQ5WnhhN3p5V1lMRFhDR2kwZ1h1dWpSMVhKVW9QUlJNaWFjdFdCYkJOUQ?oc=5"
-    },
-    {
-      "category": "株式",
-      "title": "８日の東京株式市場見通し＝エヌビディア懸念で上値重いか(ウエルスアドバイザー) - Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "published_at": "Mon, 07 Dec 2026 22:47:45 GMT",
-      "summary": "８日の東京株式市場見通し＝エヌビディア懸念で上値重いか(ウエルスアドバイザー)    Yahoo!ファイナンス",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmRnYzdUM2ZSQUpXdzdHRHJJTUg2ODFFR0xETmRSbHJiTG84WkdpMFByVGw0TG9ZOWpzOV9saHp5SFRCZjM5Sm5BRF8yOF9EYWkzSm5jRmNOWWpPVDlnRUlvUVBUeHk2RmNBNGNuRVVaWFJzbzlRT1BLcHhmLVFBOEwtaXNhYjg?oc=5"
-    },
-    {
-      "category": "株式",
-      "title": "ANAHDなど空運株が安い 対中関係悪化で訪日客減の連想 - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Tue, 08 Dec 2026 05:37:33 GMT",
-      "summary": "ANAHDなど空運株が安い 対中関係悪化で訪日客減の連想    日本経済新聞",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoNlJsNTlLbVV5Mk9GYmQyVXp0anNneThUcW5jd282VkFnTkFWUWc2X1cwa2tZdEF5NjFkSnNxd3ZITHFiVDJYcVN5Z0otVkdXNV9QS1VzSERWNXZxa2RYbEVCemtNWXd4WVhjeA?oc=5"
-    },
-    {
-      "category": "株式",
-      "title": "ソフトバンクGが続落 英アーム株急落で売り（7日の株式市場） - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Mon, 07 Dec 2026 07:30:00 GMT",
-      "summary": "7日の株式市場でソフトバンクG株が連続で下落し、英アーム株の急落に伴い売り圧力が強まった。",
-      "points": "・ソフトバンクG株が続落  \n・英アーム株が急落  \n・売り圧力が強まった（7日の市場）",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1OGxYZVJjRXM4QUMtcjlIWmdpcXBJX18zNE90ak9PcDZONGVXT0JjVDNvaXp5RXJNSHFNZUNRdG1JOEN3LUFIVS03Q2gzTDg5LVVmWWVNbHlNTFRHLWlzbWJ2RHZrU2tzcFJ2OA?oc=5"
-    },
-    {
-      "category": "株式",
-      "title": "シカゴ日本株先物概況・7日 日経平均先物は1085円安の5万9065円 - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Mon, 07 Dec 2026 23:11:40 GMT",
-      "summary": "シカゴ日本株先物概況・7日 日経平均先物は1085円安の5万9065円    日本経済新聞",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iaUZrdUZsTFg3SlhzQTJPWWgyRFFUV3JLN0NzblVuR3BudWVMR3NnTVZ0VnRVejRTR3QzR0hrVzhzTEctelhRZ1RoUVhKUDFwWWYzSVJEd09iYVZMYTdMRFZtTWNOeU14NTMtOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XUXJTT3J5Zk1RTHFRUFlvVmJHbER1Y1RvZWdZcDNYSWZEQVYwY2NRQWZuWHh3NXcwMU51QzhCRUFtZm1EMWlFeWNuV3RqTVRzblNMZk53NTd6SklYdTBRWm11SlBwcHZmcnMxZGwyOF9RUUppOWZZ?oc=5"
     },
     {
       "category": "投資",
@@ -324,15 +279,6 @@
       "summary": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み    ダイヤモンド・オンライン",
       "points": "",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41dV80ZWhXR184U09SMHF5REVEZ2pXMmlNR19YT0FNaTlVbG12TkFyZnhRWU16d2piLWxqZWlGbjUyQm43X2xaNlFEREs?oc=5"
-    },
-    {
-      "category": "投資",
-      "title": "熊本経済27年度に実質1.2%成長 設備投資けん引、肥後銀行調べ - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Mon, 07 Dec 2026 09:42:33 GMT",
-      "summary": "熊本経済27年度に実質1.2%成長 設備投資けん引、肥後銀行調べ    日本経済新聞",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ybGltaG85enc1NlFpYi1nNDJvZ1l5SGJHRTl1aFNhcXA4SjFGdVlEOWY2cmpWUVBzVDIzd3k2dHVtVWVzMG5KUDdENjNsWkUzWklHSWQtdXljekdFdUdlTGctTm8teDU4N21xTA?oc=5"
     },
     {
       "category": "投資",
@@ -354,12 +300,21 @@
     },
     {
       "category": "投資",
-      "title": "旧村上ファンド系投資会社がTOWAの筆頭株主に 「物言う株主」の狙いは - 京都新聞デジタル",
-      "source": "京都新聞デジタル",
-      "published_at": "Fri, 04 Dec 2026 21:00:00 GMT",
-      "summary": "旧村上ファンド系投資会社がTOWAの筆頭株主に 「物言う株主」の狙いは    京都新聞デジタル",
+      "title": "【名古屋開催・参加無料】エミン・ユルマズ氏が読み解く「2027年の世界経済と投資戦略」12月26日（土）開催 - ニコニコニュース",
+      "source": "ニコニコニュース",
+      "published_at": "Tue, 08 Dec 2026 07:30:20 GMT",
+      "summary": "【名古屋開催・参加無料】エミン・ユルマズ氏が読み解く「2027年の世界経済と投資戦略」12月26日（土）開催    ニコニコニュース",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3clk3Rjdoekg0dUp2MXJoN21RNDFubUdYZnRFcjQ2SlFzQVViNlpvdXFQT0ozeGpOaFYzaktKcXpYVkpqdi1KSlUtRWNaSWtFRER2Nl9sREJnV1U?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50YlhEUERwYzBhZy00NHNUd1l5cVhQVVZiZ1ZKVTJ5RFZ5RFd1emxtd0NqZklpWjhwdllsTzdvVktaUmFZY0lERlVISHpQVGE0ZWJMU0xLNVBoOFFRbl9xTHpiaHZGTWxHY1plNE05TFZWVVdhUEZSQw?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "｢AI相場第2幕｣を支える｢高市成長戦略｣の｢最大リスク｣､2027年はやっぱり｢金利の年｣になる - 東洋経済オンライン",
+      "source": "東洋経済オンライン",
+      "published_at": "Sun, 06 Dec 2026 22:30:00 GMT",
+      "summary": "｢AI相場第2幕｣を支える｢高市成長戦略｣の｢最大リスク｣､2027年はやっぱり｢金利の年｣になる    東洋経済オンライン",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ERE5fM0FhUG1ESG80VnlldHVOVTNQMXZ2em9COWduWWhwbExoRkl6eTZTQUpLUEk2T2F6UnlQMW9OWk9LWlZkdzU3Z2RZazRNcXp3VkxRMndSZVE?oc=5"
     }
   ]
 }
