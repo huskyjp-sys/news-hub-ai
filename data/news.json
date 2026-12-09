@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T13:37:45.827210+00:00",
+  "updated_at": "2026-12-09T16:51:13.655541+00:00",
   "articles": [
     {
       "category": "国内",
       "title": "羽田など国内複数空港で搭乗口システムなど不具合 日本航空や全日空で遅延など発生（日テレNEWS NNN） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Wed, 09 Dec 2026 06:15:00 GMT",
-      "summary": "国内複数空港（羽田を含む）で搭乗口システム不具合が発生し、日本航空・全日空で遅延が起きた。",
-      "points": "・羽田を含む国内複数空港で搭乗口システム不具合。  \n・日本航空で遅延が発生。  \n・全日空で遅延が発生。",
+      "summary": "羽田を含む国内空港で搭乗口システム不具合が発生し、JAL・ANAの便が遅延。全日空も影響を受け、乗客は混乱。",
+      "points": "・羽田を含む複数国内空港で搭乗口システム不具合が発生  \n・日本航空・全日空の便が遅延  \n・乗客に混乱が生じた",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rT1RxOGFDZ3pCa2phSnJEb25ReW5tcUN1cnAyTFJKT09qVjVXUXZrTXhUZTk3M09MbzJtWFVVandGY1M0VVVBSHdSQ1Qzc3U1aEplMm5ra0RJRWNHUGZLZ19QanlQVFdncE5CTTUzbzBseExpLUxuMVJBM2YyTmc?oc=5"
     },
     {
@@ -15,8 +15,8 @@
       "title": "２０２６年日本の主なニュース…あなたが選ぶ１０大ニュース - 読売新聞",
       "source": "読売新聞",
       "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "読売新聞が2026年に日本で選ばれた10大ニュースをまとめ、主要な出来事を紹介する記事です。各ニュースの背景や影響も簡潔に解説しています。",
-      "points": "・2026年の日本で注目された10件の主要ニュースを一挙に紹介  \n・読者が選ぶという参加型の企画で、選定プロセスが明示されている  \n・各ニュースの背景と社会的影響を簡潔にまとめ、読者に分かりやすく提示している",
+      "summary": "読売新聞が選ぶ2026年の日本の主要10ニュースを紹介し、各ニュースの概要と影響を解説する。さらに、読者投票で選ばれたニュースの背景や社会的意義も併せて解説する。",
+      "points": "・読者投票で選ばれた10ニュースの概要  \n・各ニュースの社会的影響と重要性  \n・読売新聞による解説と背景説明",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQ00tV3RQSlpLdURYZklBdUliMXd6QVMzOGd2ZWVxLXZEZHREVmpwbXdSUWpuWmZxWmk0QTZHY21Zalp2OWZ5cG9YT2Y1MTdFNFlrVlRLVG5FVHFmN3Z5OEp3ZUQxcF83ZzJNeFNSZ3VDdw?oc=5"
     },
     {
@@ -24,27 +24,27 @@
       "title": "「日本国内が衝撃」日本サッカー界が騒然となった“まさかの事態”に韓国メディアも驚き「屈辱」「どこまで落ちるのか」 - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Tue, 08 Dec 2026 19:33:00 GMT",
-      "summary": "日本国内が衝撃、サッカー界騒然。韓国メディアも驚き、屈辱と表現。どこまで落ちるのか懸念。",
-      "points": "・日本サッカー界が騒然となるまさかの事態が発生  \n・韓国メディアも驚き、屈辱と表現している  \n・事態の今後の影響や落ち込みの度合いが懸念されている",
+      "summary": "日本サッカー界が予想外の事態で騒然。国内は衝撃、韓国メディアも屈辱と驚き、今後の影響を懸念。",
+      "points": "・日本サッカー界が予想外の事態で騒然。  \n・国内は衝撃を受け、韓国メディアも屈辱と驚き。  \n・今後の影響や落ち込みの度合いが懸念される。",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yMjMwZlFORGFJazNXeUcweUJ1MGxMOUhxRG1zNGgtdk9RUDY5WjdtTDFBb0U2NDJLSlVvSElSQXBocVBJWEt2MWhHcGU4N1JvQVV3bnZJdXJtSUNNRUtIUnlFZ2h6X3U4TmNrb0d3aWpEUUZvRWFTeFlJRU80aTQ?oc=5"
     },
     {
       "category": "国内",
-      "title": "米政府日本国内でのパトリオットミサイル生産拡大の要請を拒否米報道 - 朝日放送",
-      "source": "朝日放送",
-      "published_at": "Mon, 07 Dec 2026 20:26:00 GMT",
-      "summary": "米政府が日本国内でのパトリオットミサイル生産拡大を要請したが、拒否されたという報道。日本は米軍基地の安全保障を重視しつつ、国内産業の拡大は慎重に検討している。米国は防衛協力を強化する意向を示したが、日本側は国内の安全保障と産業政策のバランスを重視し、拡大要請を拒否したと報じられた。今後の協議は継続される見込みだ。詳細は未定。注目が集まる。",
-      "points": "・米政府がパトリオットミサイル生産拡大を要請したこと\n・日本側が国内安全保障と産業政策のバランスを理由に拒否したこと\n・今後の協議は継続される見込みで、詳細は未定だという状況",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DSGRCZll3X0cweVEzMHlYNkNTc3pEbWtLQUVSaDI4Tkc2YnN2QTNRRnJCZ0wwU1RUb1dMRE82b20zNUxNUUp1aUNabEEtVmZESU1SWjA1ZDBDbWIyNTVxaEVBZW9pSlE?oc=5"
+      "title": "台風18号(ソウデル)発生 日本に影響の可能性も 今後の進路に注意 - ウェザーニュース",
+      "source": "ウェザーニュース",
+      "published_at": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "summary": "台風18号（ソウデル）が発生し、北西太平洋を西へ進む見込み。日本列島に接近する可能性があり、沿岸部では強風・豪雨の警戒が必要。進路に注視し、最新情報を確認するよう呼びかけている。さらに、避難所の準備や車の運転に注意を促している。",
+      "points": "・台風18号が発生し、北西太平洋を西へ進む見込み。  \n・日本列島に接近する可能性があり、沿岸部で強風・豪雨警戒。  \n・最新情報を確認し、避難所準備や車の運転に注意を呼びかけている。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhSkFvNWxzeEwxQlA3OGJxWHJTTThuTXZZQXRTTUg0bFhFaXkteFUzdVhUSHVmUE51dG9iMTlCcEFkdno4aXhKMzZvZWR2eWdRYlhjSA?oc=5"
     },
     {
       "category": "国内",
-      "title": "対馬に韓国人が急増 厚労相「マンジャロ実態の把握進める」 日本国内の糖尿病患者向け供給には影響なし - 47NEWS",
-      "source": "47NEWS",
-      "published_at": "Wed, 09 Dec 2026 02:40:00 GMT",
-      "summary": "対馬に韓国人が急増 厚労相「マンジャロ実態の把握進める」 日本国内の糖尿病患者向け供給には影響なし    47NEWS",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80R09LS2RMMEJxVmV2REFyekRlOHgtZ2Jva2VXVzNWMEZwSDIzazJkNEJfV2NBci12LTJoQWJGQ1hJTW4zSTlVQUlxbw?oc=5"
+      "title": "2026年4月 日本の出来事 - Nippon.com",
+      "source": "Nippon.com",
+      "published_at": "Fri, 01 May 2026 07:00:00 GMT",
+      "summary": "2026年4月の日本の出来事をまとめた記事です。詳細はNippon.comで確認できます。記事はNippon.comで公開され、主要な出来事を簡潔に紹介しています。",
+      "points": "・2026年4月の主要な出来事を紹介  \n・Nippon.comで公開・閲覧可能  \n・日本国内のニュースを網羅",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pYmU2ZU5sTkJMOExpbmtLMTBkaDFWUFhYNVRoQkk4RXVIVWFvaEYyMnNjWkxsTjRMalZqR1lFaGZhblU5VlMxR1oteXNyNFBOSkRHNQ?oc=5"
     },
     {
       "category": "テクノロジー",
@@ -57,29 +57,29 @@
     },
     {
       "category": "テクノロジー",
-      "title": "マーベル・テクノロジー最新決算 来期売上見通しを220億ドル超に再引き上げ - ストレイナー",
-      "source": "ストレイナー",
-      "published_at": "Wed, 02 Dec 2026 04:00:00 GMT",
-      "summary": "マーベル・テクノロジーは最新決算を発表し、来期売上見通しを220億ドル超に再引き上げた。業績は好調で、投資家の期待が高まっている。",
-      "points": "・来期売上見通しを220億ドル超に再引き上げ  \n・最新決算で業績が好調  \n・投資家の期待が高まっている",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85WFd6UVhkV0hwQ1ludFRKVkJyX2x0T2QxWXBGOE5DX0ZyRm9iS0JNWDlsM3NHbVU2YzVRSTJDUlZLVkpf?oc=5"
-    },
-    {
-      "category": "テクノロジー",
       "title": "鉄飛テクノロジー、AIエージェント検索を可能にしたFileBlog最新版を提供開始 - PR TIMES",
       "source": "PR TIMES",
       "published_at": "Tue, 08 Dec 2026 01:30:01 GMT",
-      "summary": "鉄飛テクノロジー、AIエージェント検索を可能にしたFileBlog最新版を提供開始    PR TIMES",
-      "points": "",
+      "summary": "鉄飛テクノロジーは、AIエージェント検索機能を搭載したFileBlog最新版をリリースし、サービス提供を開始した。これにより、ユーザーはAIエージェントを利用した高度な検索体験が可能になり、業務効率化が期待される。さらに、導入サポートも充実している。",
+      "points": "・AIエージェント検索機能付きFileBlog最新版をリリース\n・サービス提供を開始し、ユーザーが利用可能に\n・高度な検索体験と業務効率化が期待できる",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00Y3phMFBGd0NCMzZVRXVidXFId2dlYjFKVUh2UzgwZ2VpUXpNdFhsZDIwQUljMGlHaFpjcFNxQndtSzdtR2pxOVNQNnZIWGtCMmVzcUU3ejU2ZnJITm1vVDBhVzhUNFNNUFE?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "マーベル・テクノロジー最新決算 来期売上見通しを220億ドル超に再引き上げ - ストレイナー",
+      "source": "ストレイナー",
+      "published_at": "Wed, 02 Dec 2026 04:00:00 GMT",
+      "summary": "マーベル・テクノロジーが最新決算で来期売上見通しを220億ドル超に再引き上げた。業績は好調で投資家の期待を上回り、研究開発投資も増加し次世代製品への期待が高まっている。株価は上昇し、業界内での競争力が強化された。",
+      "points": "・来期売上見通しを220億ドル超に再引き上げ  \n・業績好調で投資家期待を上回った  \n・研究開発投資増加で次世代製品への期待が高まる",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85WFd6UVhkV0hwQ1ludFRKVkJyX2x0T2QxWXBGOE5DX0ZyRm9iS0JNWDlsM3NHbVU2YzVRSTJDUlZLVkpf?oc=5"
     },
     {
       "category": "テクノロジー",
       "title": "介護現場は人材不足 最新機器を紹介する介護テクノロジー体験会 ハローワークかごしまが主催 - TBS NEWS DIG",
       "source": "TBS NEWS DIG",
       "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "介護現場の人材不足を背景に、ハローワーク鹿児島が主催する最新介護機器体験会が開催され、参加者は実際に操作し、介護現場での活用可能性を検討した。今後の介護サービス向上に向けた取り組みとして注目されている。",
-      "points": "・介護現場の人材不足が背景  \n・ハローワーク鹿児島が主催する最新介護機器体験会  \n・参加者が実際に機器を操作し、活用可能性を検討した",
+      "summary": "介護現場の人材不足を受け、ハローワーク鹿児島が最新介護機器を紹介する体験会を主催した。",
+      "points": "・介護現場の人材不足が深刻化していることを背景に開催された。\n・ハローワーク鹿児島が主催し、最新の介護機器を実際に紹介した。\n・参加者は機器の使い方を学び、業務効率化や人材育成を目指す。",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sTHhlZ0FvNEUya2pFbmYwM3djMDVhX2dtNmtsWmhxRllIRFhWbkVfeTN4V2loOWNfa05GUFlralFwaE5Vb3RheDBlMWEtVHkyZGdOLXBnOA?oc=5"
     },
     {
@@ -87,8 +87,8 @@
       "title": "日産の最新EVテクノロジーを神戸で体感！ クロスオーバーへと刷新された新型「リーフB7 G」を実車展示、意のままの走りを叶える「アリアB6 e-4ORCE」の試乗も実施【EV:LIFE KOBE 2026】 - LE VOLANT WEB",
       "source": "LE VOLANT WEB",
       "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "summary": "日産がEV:LIFE KOBE 2026でクロスオーバー化したリーフB7 Gを実車展示し、アリアB6 e‑4ORCEの試乗で最新EV技術を体感。",
-      "points": "・リーフB7 Gがクロスオーバーへ刷新された新型。  \n・実車展示で最新EVテクノロジーを紹介。  \n・アリアB6 e‑4ORCEの試乗で走行性能を体感。",
+      "summary": "日産の最新EVテクノロジーを神戸で体感！ クロスオーバーへと刷新された新型「リーフB7 G」を実車展示、意のままの走りを叶える「アリアB6 e-4ORCE」の試乗も実施【EV:LIFE KOBE 2026】    LE VOLANT WEB",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8ycE1QdnpoRUxLaHpnOTZMX3BqclhpMDVSRFRXekpKV3BPcTlMaUQwQndVeXZNVm9DNkNhTm1GZDRxTS04bWR2bTIzbG5vNm8?oc=5"
     },
     {
@@ -96,8 +96,8 @@
       "title": "アイスマイリー、1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展 - Newscast.jp",
       "source": "Newscast.jp",
       "published_at": "Wed, 09 Dec 2026 02:00:00 GMT",
-      "summary": "アイスマイリーが1/7（木）から2日間、AI・人工知能EXPO NEOにブース出展。展示内容は最新のAI技術を活用した製品やサービスを紹介予定。",
-      "points": "・出展期間は1月7日（木）から1月8日（金）の2日間  \n・イベント名は「AI・人工知能EXPO NEO」  \n・展示内容は最新AI技術を取り入れた製品・サービスの紹介予定",
+      "summary": "アイスマイリー、1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展    Newscast.jp",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZ1BzODVvMHJjVkV5bHBKYnpvZTRRem1vUkFSU1hRSWNwUW9HaXVpMUVtU043NTUwQkUxX1Z4cTA4dFU1LUJOeVlnTmVKVzg?oc=5"
     },
     {
@@ -105,54 +105,54 @@
       "title": "AI活用の最新監視カメラ、農産物盗難や河川水位を自動検知 福岡市博多区で紹介イベント - 47NEWS",
       "source": "47NEWS",
       "published_at": "Mon, 07 Dec 2026 21:01:00 GMT",
-      "summary": "福岡市博多区でAI搭載監視カメラの自動検知機能を紹介するイベントが開催された。農産物盗難や河川水位を検知し、警報を発する機能を備えている。",
-      "points": "・福岡市博多区でAI搭載監視カメラの紹介イベントが開催された。  \n・カメラは農産物盗難と河川水位を自動で検知し、警報を発する機能を備えている。  \n・参加者は最新の監視技術とその応用例を体験できた。",
+      "summary": "福岡市博多区でAI搭載監視カメラのイベントが開催。農産物盗難と河川水位を自動検知できる最新機能を紹介し、地域の安全と災害対策に貢献することを目的としている。最新技術でリアルタイム監視が可能です。さらに導入も",
+      "points": "・AI搭載監視カメラが農産物盗難を自動検知  \n・河川水位もリアルタイムで自動検知  \n・福岡市博多区でイベント開催し、地域の安全と災害対策に貢献することを目的に紹介された最新機能",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwaWRVbmlEZWcyYTJrNEF4bnY0MGduR2haZU56U1dTYlpfVFFOQ2xqTlFMLXA4YlFVaHZJWHk4QWhLaktUOHBtTzc0aw?oc=5"
-    },
-    {
-      "category": "AI",
-      "title": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」 - CNN.co.jp",
-      "source": "CNN.co.jp",
-      "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "summary": "オープンAIは最新AIモデルの公開を取りやめ、安全性基準を十分に満たさなかったと発表。今後のリリースは検証を継続し、ユーザーへの影響を最小限に抑える努力を約束。さらに詳細は公式サイトで確認可能。",
-      "points": "・最新AIモデルの公開を取りやめ  \n・安全性基準を十分に満たさなかったと判断  \n・今後は検証を継続し、リリースを再検討する方針に変更",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
     },
     {
       "category": "AI",
       "title": "AI活用の最新監視カメラ、農産物盗難や河川水位を自動検知 福岡市博多区で紹介イベント - au Webポータル",
       "source": "au Webポータル",
       "published_at": "Mon, 07 Dec 2026 22:34:32 GMT",
-      "summary": "AI活用の最新監視カメラが、農産物盗難と河川水位を自動検知。福岡市博多区で紹介イベントが開催された。",
-      "points": "・AI監視カメラが農産物盗難を検知  \n・河川水位も自動で検知  \n・福岡市博多区でイベントが実施された",
+      "summary": "AI活用の最新監視カメラが農産物盗難や河川水位を自動検知し、福岡市博多区で紹介イベントが開催される。参加者は実演を通じて安全対策の効果を体感できる。最新技術の導入で地域の安全性向上を目指す計画期",
+      "points": "・AI監視カメラが農産物盗難と河川水位を自動検知  \n・福岡市博多区でイベント開催、実演で効果を体感  \n・最新技術導入で地域の安全性向上を目指す計画",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IcXBqTzZwQVFETktFbGJhREVKNlBudzhWSFFyYzJwTmlmSnl3LVFFUGcwOE4zY1hNdWJtd0o4bXZ5Zm9iNDRfaVdWM1FzRkJ5R3RlcGRLdTFhTll2cUdpNGpDTENXd2NSRXVzeHpB?oc=5"
     },
     {
       "category": "AI",
-      "title": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで - BBC",
-      "source": "BBC",
-      "published_at": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "summary": "オープンAIの主任サイエンティストがブログで、AIがもたらす結果に対して社会が備えられていないと警告し、対策の必要性を訴えた。彼はAIの急速な進化がもたらすリスクを強調し、倫理的ガイドラインと規制の整備を求めた。",
-      "points": "・オープンAIの主任サイエンティストがブログで警告を発表  \n・AIの結果に対して社会が備えられていないと指摘  \n・倫理的ガイドラインと規制の整備を求めた",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvWVU2aW5DdXFvVWIteU1TaFNYdE01RkEtaGR1MTBKOU5VdmRDZ2ctOHdNazM3cUhDVWZwM1ZLb2F1VXhlYVdyWENmdTdrSzZmNWdFeXVTelI5cnMyVlRF0gFkQVVfeXFMTlc0Q2RCT25YOG4zcTNuQnRUNER0dXBKbUdpS0l4bTZpYTU3Z3VvU0FvSWwxRExhLTFSMWcyZ3Zac3ZSdU5PRVdtX24yLUlHSXZYVnZtM005U1JIc19XdVRLUlJrQw?oc=5"
+      "title": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」 - CNN.co.jp",
+      "source": "CNN.co.jp",
+      "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
+      "summary": "米オープンAIは、最新AIモデルの公開を取りやめた。安全性の基準を十分に満たさなかったと判断し、リリースを見合わせた。今後は改善策を検討し、再評価を行う予定だ。詳細は未発表だが、ユーザーへの影響は限定的と見込まれる。",
+      "points": "・最新AIモデルの公開を取りやめた\n・安全性基準を十分に満たさなかったと判断\n・今後改善策を検討し再評価予定",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "AIの進化がもたらした「6つの変化と不確実性」、スタンフォード大が最新報告書で指摘 - Forbes JAPAN",
+      "source": "Forbes JAPAN",
+      "published_at": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "summary": "スタンフォード大学が最新報告書で、AI進化がもたらす6つの変化と不確実性を指摘し、産業・社会への影響を警鐘。報告は、雇用、倫理、規制、教育、経済、セキュリティの各領域での課題を示す。今後の政策策定に重要な示唆を提供する。",
+      "points": "・AI進化がもたらす6つの変化と不確実性を報告。  \n・報告は雇用・倫理・規制・教育・経済・セキュリティに関する課題",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GR25IUV8yZkRtYlpyb0tCdDJKSmY3cXh4dFFVY0F3NXdqSGZtWXVnSUljV0ZRMGZSYktIVk5WR2FoYlUxYWMyY2ZfWEZpRk0xci1oRENHQTZVZw?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！ - ABEMA",
       "source": "ABEMA",
       "published_at": "Tue, 08 Dec 2026 14:00:00 GMT",
-      "summary": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！    ABEMA",
-      "points": "",
+      "summary": "ABEMAエンタメは、最新の芸能・エンタメニュースを厳選して配信するサービスです。ABEMA公式サイトで確認できます。ぜひチェックしてください。",
+      "points": "・ABEMAが最新の芸能・エンタメニュースを厳選  \n・エンタメ情報に特化した配信  \n・ABEMA公式サイトで閲覧可能",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13TllhUjFRSGJ3VjMyYWR0enctSFRlZVBrRjJad3gxOFJJUFFzX3JEN3JFU3VpYnUwZmJ1Q0xJTzV0Z25YMVFlWjFZeklzaTRITXJYYzdxUi1lVEw4ZzZtcnFiZDZPamlM?oc=5"
     },
     {
       "category": "エンタメ",
-      "title": "【こいつが大叔――】『チェイサーゲーム』シーズン2 外伝 大叔編 - ファミ通",
+      "title": "Keyの麻枝准氏が逝去。『AIR』や『CLANNAD』などを手掛けたクリエイター。後日、お別れの会を予定 - ファミ通",
       "source": "ファミ通",
-      "published_at": "Mon, 07 Dec 2026 02:00:00 GMT",
-      "summary": "【こいつが大叔――】『チェイサーゲーム』シーズン2 外伝 大叔編    ファミ通",
+      "published_at": "Tue, 08 Dec 2026 08:28:00 GMT",
+      "summary": "Keyの麻枝准氏が逝去。『AIR』や『CLANNAD』などを手掛けたクリエイター。後日、お別れの会を予定    ファミ通",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HLWQtZENoYkQ3dUotVVlWV2x0UVllejNtUm9qRjFYU2VhRkhucjZZSlNQQi1QUVl3TTdCU2UxZ3dQQXA4V1h1UG1pdUprMW4tRVU1Yy05cw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vNEdkblJMUHRMdXJld0toMml0Rlh6c2FoYmstc0JHOXJ3Y3BqLUdtRXNWX3h1VzVCdDExUU9TX0RYUzFJd1hEbHlpdWJKeVRKREFTaEhoNA?oc=5"
     },
     {
       "category": "エンタメ",
@@ -174,20 +174,20 @@
     },
     {
       "category": "エンタメ",
-      "title": "『ぎぼむす』娘役から8年、元人気子役18歳 すっかり大人な最新投稿に衝撃 「美しすぎる」「めっちゃ可愛い」 - クランクイン！",
-      "source": "クランクイン！",
-      "published_at": "Tue, 08 Dec 2026 03:00:00 GMT",
-      "summary": "『ぎぼむす』娘役から8年、元人気子役18歳 すっかり大人な最新投稿に衝撃 「美しすぎる」「めっちゃ可愛い」    クランクイン！",
+      "title": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】 - 山陽新聞",
+      "source": "山陽新聞",
+      "published_at": "Wed, 02 Dec 2026 06:40:14 GMT",
+      "summary": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】    山陽新聞",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNZERxNzFlM0Frc0hDSDZfNUJNWDd5S25Dc1FkckhCQm92eVoyblhZR2R2YlZEQm81TGFpd05pM29YeG82VlpRSkVuR1h6Y28?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GWllqQ3l1dDRselhHR2V5Y1BHM0ttaURiRXBVQ1Y4TXBNQW5wbFR1QTdjLWRiNjhrV0xISlRpZ3lwT0hrb2VaR1NkUkIzSDU4WjlRdlFqUlpZX0JVU25UNGFERkF5Uk0?oc=5"
     },
     {
       "category": "科学",
       "title": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉 - Science Portal",
       "source": "Science Portal",
       "published_at": "Tue, 08 Dec 2026 06:09:24 GMT",
-      "summary": "千葉で開催されたサイエンスアゴラでは、環境・食・免疫に関する最新知見を市民と共有し議論した。",
-      "points": "・千葉で開催されたサイエンスアゴラで環境・食・免疫の最新知見が紹介された  \n・市民と専門家が対話し、科学情報の共有と理解を深めた  \n・イベントはScience Portalが主催し、地域の科学リテラシー向上を目指した",
+      "summary": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉    Science Portal",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HbHVFVzRKZEpnWHMtVDJ6WHdUSFhlMG9JQ015eDJBVnhiSk1ndUxVdmZBeVZKOVZoYWY1d3hZWHRyeVJYZEVZMEVhaXBZMXRhVHY3X3ZVdml6clVydkNGZkVOTQ?oc=5"
     },
     {
@@ -240,18 +240,9 @@
       "title": "静岡県内初 動物の高度な治療を行う「2次病院」完成 MRIやCTなど最新の医療機器も 2027年1月開院＝浜松市中央区 - TBS NEWS DIG",
       "source": "TBS NEWS DIG",
       "published_at": "Sun, 06 Dec 2026 23:50:00 GMT",
-      "summary": "静岡県内初 動物の高度な治療を行う「2次病院」完成 MRIやCTなど最新の医療機器も 2027年1月開院＝浜松市中央区    TBS NEWS DIG",
-      "points": "",
+      "summary": "静岡県内初の動物2次病院が完成し、MRI・CTなど最新機器を備えて2027年1月に浜松市中央区で開院予定です。",
+      "points": "・動物の高度な治療を行う2次病院として県内初  \n・MRI・CTなど最新医療機器を完備  \n・2027年1月に浜松市中央区で開院予定",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11dkh2NVVoenhZOElyejJLZ1ZJUGhfVWNzMkVWT0NiYWJ6czBCdEtQdm9aelFHbjZHRXZzc05WS0VpcFZmQUZWQk1oNENLRUVFaWl1OEpLTDhUeHdBeGVXNWU2OTk5MVk?oc=5"
-    },
-    {
-      "category": "医療",
-      "title": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！(画像1/1) - MOVIE WALKER PRESS",
-      "source": "MOVIE WALKER PRESS",
-      "published_at": "Tue, 08 Dec 2026 18:59:15 GMT",
-      "summary": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！(画像1/1)    MOVIE WALKER PRESS",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Jam1mazBlY2s1emp2NzMzSXRiUmRMdWkyc0tTVldMRUZ2SHRzeXRFYUgyNW9pSTJIem12Q05memMyTEdiTzBqTFFXSEh0NUxqenc3ZENaeVlGUjB3bUw2QTJ3MnlibkhKN2NMZV9ySDczZw?oc=5"
     },
     {
       "category": "医療",
@@ -264,20 +255,29 @@
     },
     {
       "category": "医療",
-      "title": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！ - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "published_at": "Mon, 07 Dec 2026 09:00:00 GMT",
-      "summary": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！    Yahoo!ニュース",
+      "title": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！(画像1/1) - MOVIE WALKER PRESS",
+      "source": "MOVIE WALKER PRESS",
+      "published_at": "Tue, 08 Dec 2026 18:59:15 GMT",
+      "summary": "江口洋介×松嶋菜々子Ｗ主演の医療ドラマ最新作「救命病棟２４時」12月22日よりディズニープラスにて一挙配信スタート！(画像1/1)    MOVIE WALKER PRESS",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95SC1jUUdVeml5UjM2LTN2VUVRdWNuc3I5NzRiaHpEZldGTEtsOE1yaUxPVXI3Zmp6R1JpV0hZTGhHNU5jb1BUVVFqMXYxb0czOVBBU1U2NEw3a3czMDRsTHJvaEJ4cm1qY3ZhV01kb1lMQnNGbng0Y1lpTkJvVXc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Jam1mazBlY2s1emp2NzMzSXRiUmRMdWkyc0tTVldMRUZ2SHRzeXRFYUgyNW9pSTJIem12Q05memMyTEdiTzBqTFFXSEh0NUxqenc3ZENaeVlGUjB3bUw2QTJ3MnlibkhKN2NMZV9ySDczZw?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "医療 変形性膝関節症の予防と最新治療法 - NHK",
+      "source": "NHK",
+      "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "summary": "医療 変形性膝関節症の予防と最新治療法    NHK",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XUXJTT3J5Zk1RTHFRUFlvVmJHbER1Y1RvZWdZcDNYSWZEQVYwY2NRQWZuWHh3NXcwMU51QzhCRUFtZm1EMWlFeWNuV3RqTVRzblNMZk53NTd6SklYdTBRWm11SlBwcHZmcnMxZGwyOF9RUUppOWZZ?oc=5"
     },
     {
       "category": "株式",
       "title": "キオクシアHD株が一段安 「フラッシュメモリー価格が下落」報道 - 日本経済新聞",
       "source": "日本経済新聞",
       "published_at": "Wed, 09 Dec 2026 05:26:37 GMT",
-      "summary": "日本経済新聞が報じたフラッシュメモリー価格下落が、キオクシアHD株価に一段安をもたらし、市場の反応や投資家の動向も注目される。フラッシュメモリー需要の減少が価格低下を促し、企業収益に影響が懸念される投資家は慎重に見守る。",
-      "points": "・キオクシアHD株が一段安  \n・フラッシュメモリー価格下落が報じられた  \n・価格低下が企業収益に影響懸念を呼ぶ",
+      "summary": "キオクシアHD株が一段安 「フラッシュメモリー価格が下落」報道    日本経済新聞",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SdUNCSVI5QXZHNlJBbFVadS1LdUVuTTZYZGFEUlNEUllnUDNVdk5vVnNRN2Z2TU9yMWdGeDliZ2ZRSHhOLWZodVc3ZXJKUi1jSUFGTU9WeDBzSDhPLWNCS0pmZHVpZDNFMnJKYg?oc=5"
     },
     {
@@ -309,12 +309,12 @@
     },
     {
       "category": "株式",
-      "title": "ソフトバンクG一段高 NVIDIA報告書「9日提出」（8日の株式市場） - 日本経済新聞",
+      "title": "野村総合研究所株が上場来高値 ソフトウエア関連株に買い - 日本経済新聞",
       "source": "日本経済新聞",
-      "published_at": "Tue, 08 Dec 2026 07:22:15 GMT",
-      "summary": "ソフトバンクG一段高 NVIDIA報告書「9日提出」（8日の株式市場）    日本経済新聞",
+      "published_at": "Wed, 09 Dec 2026 05:18:16 GMT",
+      "summary": "野村総合研究所株が上場来高値 ソフトウエア関連株に買い    日本経済新聞",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wbWVpVWQtbEYtS3BYaDJXaS0wUEZmdllaSXd5QllQZnJZWEN1X2hDYkprbmJ3OUFfSmNDTmhXajZUX2pZUFZBeE5mWl9xZmV1TXNhb0paaTR6V1FuWmhXNlNvTWl2U2dMakxzUw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVXRQOHVhU2ZsZ1N2cjFUVUtSVzA2MERCX3E4RU1Jb1MwOWFsYnkxSjlKVEUwSzdZYXA2SzNvazZpLVZYc2hIM3FvN2tXb1NmdzNyS0lZNEJzSDVKRjRGemRKbTZHVURveTBVOQ?oc=5"
     },
     {
       "category": "投資",
@@ -327,15 +327,6 @@
     },
     {
       "category": "投資",
-      "title": "視る日経！ニュースNEXT▼１日の経済・投資・マーケット情報を深掘り、明日に生かす！ - www.tv-tokyo.co.jp",
-      "source": "www.tv-tokyo.co.jp",
-      "published_at": "Tue, 08 Dec 2026 15:00:29 GMT",
-      "summary": "視る日経！ニュースNEXT▼１日の経済・投資・マーケット情報を深掘り、明日に生かす！    www.tv-tokyo.co.jp",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVlpSkxwVWZ6YmJucERCNS1DWW93UkF4YjRsNEZvdFVSVXQ2WDB5UVMtWUo4QWsxbE1aV2EzcGRFNjJhN3hVSjNEYnRXcExvVEFlLTY2NFd2SU5SbndyV3lEVlRNSGQwZjFobGVZczBmOVc2dVRwell5NnVFZTZXY2RFNTRfNmFaTGZIVHZKZTZEZw?oc=5"
-    },
-    {
-      "category": "投資",
       "title": "インド、カナダに1000億ドル超の長期投資要望 経済協定で＝高官 - ニューズウィーク日本版",
       "source": "ニューズウィーク日本版",
       "published_at": "Wed, 09 Dec 2026 02:23:00 GMT",
@@ -345,12 +336,12 @@
     },
     {
       "category": "投資",
-      "title": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み - ダイヤモンド・オンライン",
-      "source": "ダイヤモンド・オンライン",
-      "published_at": "Mon, 07 Dec 2026 19:50:00 GMT",
-      "summary": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み    ダイヤモンド・オンライン",
+      "title": "視る日経！ニュースNEXT▼１日の経済・投資・マーケット情報を深掘り、明日に生かす！ - www.tv-tokyo.co.jp",
+      "source": "www.tv-tokyo.co.jp",
+      "published_at": "Tue, 08 Dec 2026 15:00:29 GMT",
+      "summary": "視る日経！ニュースNEXT▼１日の経済・投資・マーケット情報を深掘り、明日に生かす！    www.tv-tokyo.co.jp",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41dV80ZWhXR184U09SMHF5REVEZ2pXMmlNR19YT0FNaTlVbG12TkFyZnhRWU16d2piLWxqZWlGbjUyQm43X2xaNlFEREs?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVlpSkxwVWZ6YmJucERCNS1DWW93UkF4YjRsNEZvdFVSVXQ2WDB5UVMtWUo4QWsxbE1aV2EzcGRFNjJhN3hVSjNEYnRXcExvVEFlLTY2NFd2SU5SbndyV3lEVlRNSGQwZjFobGVZczBmOVc2dVRwell5NnVFZTZXY2RFNTRfNmFaTGZIVHZKZTZEZw?oc=5"
     },
     {
       "category": "投資",
@@ -360,6 +351,15 @@
       "summary": "アングル：債券投資家、ＦＲＢの過度な利上げリスク警戒 金融環境引き締まりで    Reuters",
       "points": "",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSDdoOU5ucUhuaFdQRUk1MHZaZk8yRWo3WllraERGdEJBd0VGN1BYbzVBMmJwVnlvX3BwNmxrY0xvak1JUk9mZXpEUi1way1zVVdJTndrWTJfamMtWmpJOHo5T2htaEFRUnl5c0NmYnhHUTJLSVV0bWlNeUZOaU43TzVyeXgtVnBwa2ZxMFNoTVRjQ0xMUDBBSS1zSQ?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み - ダイヤモンド・オンライン",
+      "source": "ダイヤモンド・オンライン",
+      "published_at": "Mon, 07 Dec 2026 19:50:00 GMT",
+      "summary": "【27年の米国経済】「2％台前半」成長で小幅減速、最大リスクは「AI投資失速」が招く株安・個人消費冷え込み    ダイヤモンド・オンライン",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41dV80ZWhXR184U09SMHF5REVEZ2pXMmlNR19YT0FNaTlVbG12TkFyZnhRWU16d2piLWxqZWlGbjUyQm43X2xaNlFEREs?oc=5"
     }
   ]
 }
