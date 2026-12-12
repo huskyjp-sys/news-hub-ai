@@ -1,4 +1,365 @@
 {
-  "updated_at": "2026-12-12T07:16:32.864557+00:00",
-  "articles": []
+  "updated_at": "2026-12-12T10:20:33.758407+00:00",
+  "articles": [
+    {
+      "category": "国内",
+      "title": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース - MONOist",
+      "source": "MONOist",
+      "published_at": "Fri, 11 Dec 2026 01:00:00 GMT",
+      "summary": "IFSが日本市場専用クラウドを発表し、産業用AIデータを国内で保護する要件に対応。クラウドは日本国内にデータセンターを設置し、データ主権とセキュリティを強化する。さらに、業界標準に準拠し、顧客のプライバシー保護を徹底するほか、今後の拡張計画も示唆される。",
+      "points": "・IFSが日本市場専用クラウドを発表  \n・国内データセンター設置でデータ主権を確保  \n・産業用AIデータのセキュリティとプライバシーを強化する方針を提示",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNWtMY1JVbjJhYnBVTUU5VzF4VVdEN3BRRWhiV2xoMGJ2ZjM1NWJySGI5NzZXYlRrUVdDUlRFdTlVa21LdWtLSENPMXRkZ0tWVDN3YjZLVGJPd1lqcFNvU1E3Q19GMVVxcU1XMkkwWQ?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "「突き落とし殺人事件」で反中感情が高まる日本、中国人女性が「通り魔暴行」の被害に（中央日報日本語版） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Thu, 10 Dec 2026 01:21:43 GMT",
+      "summary": "日本で突き落とし殺人事件が反中感情を高め、中国人女性が通り魔暴行の被害に。記事は中央日報日本語版を元にYahoo!ニュースで報じられた。",
+      "points": "・突き落とし殺人事件が日本で反中感情を高めている  \n・中国人女性が通り魔暴行の被害に  \n・記事は中央日報日本語版を元にYahoo!ニュースで報じられた",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uWUN2SnQxRGpTWFEtMjlHWk4wWXNUdmxTRV9rdndxbUVMRnlvNTJtSl9YQ055UVBfZ19iWFFjU0hlck1pZUVWdHEyMmpBWEhLNjNxVWR6ZGJNcDBlczRaVzBaN25XRHV6SEt5a21iZFhpdUx5bHBqa0lTZDZGRlE?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "２０２６年日本の主なニュース…あなたが選ぶ１０大ニュース - 読売新聞",
+      "source": "読売新聞",
+      "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "summary": "読売新聞が2026年の主なニュースを読者投票で選んだ10大ニュースを紹介する記事。各ニュースの概要と影響がまとめられ、読者の視点から選ばれた重要な出来事が網羅されている。",
+      "points": "・10ニュースが読者投票で選ばれた。  \n・それぞれのニュースの概要と影響がまとめられている。  \n・読者の視点から重要な出来事が網羅されている。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQ00tV3RQSlpLdURYZklBdUliMXd6QVMzOGd2ZWVxLXZEZHREVmpwbXdSUWpuWmZxWmk0QTZHY21Zalp2OWZ5cG9YT2Y1MTdFNFlrVlRLVG5FVHFmN3Z5OEp3ZUQxcF83ZzJNeFNSZ3VDdw?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "駅ホーム突き落とし殺人の衝撃続く日本で、今度は中国人女性が暴行被害…中国大使館が注意喚起（朝鮮日報日本語版） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Wed, 09 Dec 2026 05:37:00 GMT",
+      "summary": "駅ホーム突き落とし殺人の衝撃続く日本で、今度は中国人女性が暴行被害…中国大使館が注意喚起（朝鮮日報日本語版）    Yahoo!ニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aSW1rcks2cWh3OEpZblNXTWVVMGNwWm52b1g0RFZzcm1HN2ZkVHN5UEpqVnJVV3gxUWNPWnllVDZ0SXQxMndtaVJzMWk1cHRGLVo4b1R2MExsQW1kM21paTVJYThzN0NtV21yUGxzNXI5aGVUNXN5REx1X2lJekE?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "台風18号(ソウデル)発生 日本に影響の可能性も 今後の進路に注意 - ウェザーニュース",
+      "source": "ウェザーニュース",
+      "published_at": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "summary": "台風18号(ソウデル)発生 日本に影響の可能性も 今後の進路に注意    ウェザーニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhSkFvNWxzeEwxQlA3OGJxWHJTTThuTXZZQXRTTUg0bFhFaXkteFUzdVhUSHVmUE51dG9iMTlCcEFkdno4aXhKMzZvZWR2eWdRYlhjSA?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた (ギズモード・ジャパン) - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Sat, 12 Dec 2026 03:45:52 GMT",
+      "summary": "20年前にダウン素材を採用したブーティーが、最新テクノロジーを装備して復帰。再登場で注目を集めている。",
+      "points": "・20年前にダウン素材を採用したブーティーが復活  \n・最新テクノロジーを装備  \n・再登場で注目を集めている",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTFoMUVRM3gzb25vWEJ1MUNqSkFlSjdlZ2JjNlFMUUFVSkNOTlJ0WlBueURKQy1Vek5RWExMclJIWEtKeFQ5bzFCN056MnhrTFI1dENvQ3JiNmw0ZFN6WTktVjlrUVFiLUVlVUlyR1NJNXZmQTJLNWpqQV9CSTZRUGp3enpiY3BwVVJjNTV3?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた - Gizmodo",
+      "source": "Gizmodo",
+      "published_at": "Sat, 12 Dec 2026 03:00:00 GMT",
+      "summary": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた    Gizmodo",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMmhNQXR5dnF6djAwMzFKZ3BpeVhtcDlQakN3V0VjZ0p1UU5ZS3FGamJhU0NVOGYxZ0xFeUVXQS1wQjFZZ19RVG5IeHdwNEZfb3psbEIzMzdDSzVETnVCZEY2OFB1MVU5UFNXNTlnMmhFZnZXUXhJNw?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "▽顔パスで世界中を飛び回れる技術 - TVer",
+      "source": "TVer",
+      "published_at": "Mon, 07 Dec 2026 01:23:57 GMT",
+      "summary": "▽顔パスで世界中を飛び回れる技術    TVer",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TOXExOVlaR2pWNUFvQmxQYy1jZmdjU2lCVEk0N0lITnJPZERsM2ZuOUEzWXdFSzNJanlLb1daYmR1Z0hUUVRhV2FFX29sUQ?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "テクノロジー | 最新テクノロジーニュース | ロイター - Reuters",
+      "source": "Reuters",
+      "published_at": "Tue, 15 Sep 2026 14:02:03 GMT",
+      "summary": "テクノロジー | 最新テクノロジーニュース | ロイター    Reuters",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oeldfeVpERlpIU2lncF9zWmtaNGtOcE1faTQ0c0J6cHpfM0xXdlhYZ2VKNVdZM2llVzRBaTlCa3d4QVhJUUUtUHRTcUxzSU5CbFpDTTRIQUE5T0k?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "マーベル・テクノロジー最新決算 来期売上見通しを220億ドル超に再引き上げ - ストレイナー",
+      "source": "ストレイナー",
+      "published_at": "Wed, 02 Dec 2026 04:00:00 GMT",
+      "summary": "マーベル・テクノロジー最新決算 来期売上見通しを220億ドル超に再引き上げ    ストレイナー",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE85WFd6UVhkV0hwQ1ludFRKVkJyX2x0T2QxWXBGOE5DX0ZyRm9iS0JNWDlsM3NHbVU2YzVRSTJDUlZLVkpf?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "アイスマイリー、1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展 - Newscast.jp",
+      "source": "Newscast.jp",
+      "published_at": "Wed, 09 Dec 2026 02:00:00 GMT",
+      "summary": "アイスマイリーが1月7日（木）から2日間、AI・人工知能EXPO NEOにブース出展し、最新技術や製品を展示予定です。",
+      "points": "・1月7日から2日間開催  \n・AI・人工知能EXPO NEOに出展  \n・最新技術・製品を展示予定",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZ1BzODVvMHJjVkV5bHBKYnpvZTRRem1vUkFSU1hRSWNwUW9HaXVpMUVtU043NTUwQkUxX1Z4cTA4dFU1LUJOeVlnTmVKVzg?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "大垣西濃信金、サイバー攻撃対策でＡＩ防御システム 最新の攻撃パターンに対応へ - 岐阜新聞デジタル",
+      "source": "岐阜新聞デジタル",
+      "published_at": "Fri, 11 Dec 2026 23:00:00 GMT",
+      "summary": "大垣西濃信金がAI防御システムを導入し、最新サイバー攻撃パターンに対応。顧客情報保護と業務継続性確保を目的に、定期診断と従業員教育も計画。さらに、全社的なセキュリティ意識向上を図るため、定期的な訓練も実施予定に備える全力で。",
+      "points": "・AI防御システムを導入し、最新のサイバー攻撃パターンに対応  \n・顧客情報保護と業務継続性確保を目的に、定期診断と従業員教育を実施  \n・全社的なセキュリティ意識向上を図るため、定期",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJOG9xUG50d1FuWDVXYnNlSWFJRTJiTDZSb09jTmpZLUpQTWYwVEV1cUl2b2ctQkp4Rlh0REItV09rYnVKNnE2RVdFbDhRMzMzSHdRMk9B?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "広島で瀬戸内DXサミット 経営課題の解決に向け、AIなど最新技術の活用法学ぶ - 47NEWS",
+      "source": "47NEWS",
+      "published_at": "Fri, 11 Dec 2026 08:41:43 GMT",
+      "summary": "広島で瀬戸内DXサミット 経営課題の解決に向け、AIなど最新技術の活用法学ぶ    47NEWS",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4aWdrVkJNcDV4QzZvOU8xeGxtLU94dllPZjlWOXBraW1sM29mc3NicmhXSWc2LWZxRGtPNm4weDd5aHBZTksycmRZSQ?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」 - CNN.co.jp",
+      "source": "CNN.co.jp",
+      "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
+      "summary": "米オープンAIは最新AIモデルの公開を取りやめ、安全性基準を十分に満たさなかったと判断した。",
+      "points": "・最新AIモデルの公開を中止  \n・安全性基準が不十分だったと判断  \n・AI導入に対する慎重な姿勢を示した。",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで - BBC",
+      "source": "BBC",
+      "published_at": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "summary": "オープンAIの主任サイエンティストがブログで、AIの結果に対し誰も備えていないと警告し、社会的影響への備えが急務だと訴えた。今後の規制や倫理的対策の必要性を強調し、AIの進化に伴うリスクを指摘した。",
+      "points": "・オープンAIの主任サイエンティストがAIの結果に備えがないと警告  \n・社会的影響への備えが急務であると訴え  \n・規制や倫理的対策の必要性を強調した",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvWVU2aW5DdXFvVWIteU1TaFNYdE01RkEtaGR1MTBKOU5VdmRDZ2ctOHdNazM3cUhDVWZwM1ZLb2F1VXhlYVdyWENmdTdrSzZmNWdFeXVTelI5cnMyVlRF0gFkQVVfeXFMTlc0Q2RCT25YOG4zcTNuQnRUNER0dXBKbUdpS0l4bTZpYTU3Z3VvU0FvSWwxRExhLTFSMWcyZ3Zac3ZSdU5PRVdtX24yLUlHSXZYVnZtM005U1JIc19XdVRLUlJrQw?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！ - ABEMA",
+      "source": "ABEMA",
+      "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "ABEMAが最新の芸能・エンタメニュースを厳選して提供するページです。毎日更新され、俳優、歌手、映画、ドラマなど多彩な情報を網羅しています。",
+      "points": "・ABEMAが厳選した最新の芸能・エンタメニュースを掲載  \n・俳優・歌手・映画・ドラマなど幅広いジャンルの情報を網羅  \n・毎日更新されるため、最新トレンドを即座にチェックできる",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nb0ZlV09jdVdqdzNsR1hvaEVtcHRPcUtPWVZqTUFrdzVRanQ5MHBxMC1pblJQeUx1UVFCNlFZRVBtUXBJV2JMUmJxanNybElPS2ZGYlBuNjYtU1V0RGlTek5BVEpwWEJO?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "ウチらと世界とエンタメと - NHK",
+      "source": "NHK",
+      "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "summary": "NHKが制作した『ウチらと世界とエンタメと』という番組についての情報。詳細は不明。",
+      "points": "・NHKが制作  \n・タイトルは『ウチらと世界とエンタメと』  \n・詳細は記事に記載されていない。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yd0VaakpzRHNIR2lPeHhmQUQ4cmlqUEtQWG9YYmx2X2JNRklFMHZmLXRPbjB1dDRRSGZVd0tfdGFSWkdYRFFEc3lFUQ?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "Cygames最新作 シネマティックRPG『LOST ORDER ロストオーダー』新トレーラー発表 2027年全世界同時リリース決定 - Howl.Link",
+      "source": "Howl.Link",
+      "published_at": "Sat, 12 Dec 2026 05:40:24 GMT",
+      "summary": "Cygamesが最新作『LOST ORDER』の新トレーラーを公開し、2027年に全世界で同時リリースすることを発表しました。",
+      "points": "・新トレーラーが発表された  \n・2027年に全世界同時リリースが決定  \n・シネマティックRPGとしての特徴が強調されている",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjVHlKdDB6OWpmemFBU3IzVXJiQnREUVRUUm10SS1OS2NBRkpWLTM5RU0wM3NlV2JQb0JZ?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたDMM Groupの求人情報からStudio KUMASANやEXNOAの求人を紹介 - gamebiz【ゲームビズ】",
+      "source": "gamebiz【ゲームビズ】",
+      "published_at": "Tue, 08 Dec 2026 08:30:00 GMT",
+      "summary": "エンタメ業界転職サイト『エンターエンタ』が、DMM Groupの新求人情報を紹介。Studio KUMASANとEXNOAの募集が掲載されている。",
+      "points": "・エンタメ業界転職サイト『エンターエンタ』がDMM Groupの求人情報を掲載  \n・Studio KUMASANとEXNOAの求人が新たに公開  \n・これらの求人はゲームビズで紹介されている",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE56RW90RktIc0E1VjB1T3d0TTVNWEpMZ1UtdnlrTGR3RUhhNk9oNXBvRDVsUDM5VDJjcTRQMnJ2TkpWRFhi?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "存続危機の花火大会を救う？ ドローンの最新エンタメが、地域のイベントに奇跡を起こす - 東京新聞",
+      "source": "東京新聞",
+      "published_at": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "summary": "ドローンの最新エンタメが存続危機の花火大会を救い、地域イベントに奇跡を起こす。新技術で観客を魅了し、資金調達も成功。さらに、地元企業との協力で持続可能な運営モデルを構築し、次世代への継承も期待される。未来に挑戦が続く。",
+      "points": "・ドローンを使った最新エンタメが導入される  \n・花火大会の存続危機が救われる  \n・地域イベントに奇跡的な効果が現れる",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ybmR3bnZ3RUROQkotbUh0X3VMUXNXUmhGQVp3SlRRc01SUVZVbHZMbzVncjZuYUk4bGc5cVhlWFlJOWlyYUd5OWFQWFc2ZXJsYi1n?oc=5"
+    },
+    {
+      "category": "科学",
+      "title": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉 - Science Portal",
+      "source": "Science Portal",
+      "published_at": "Tue, 08 Dec 2026 06:07:52 GMT",
+      "summary": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉    Science Portal",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HbHVFVzRKZEpnWHMtVDJ6WHdUSFhlMG9JQ015eDJBVnhiSk1ndUxVdmZBeVZKOVZoYWY1d3hZWHRyeVJYZEVZMEVhaXBZMXRhVHY3X3ZVdml6clVydkNGZkVOTQ?oc=5"
+    },
+    {
+      "category": "科学",
+      "title": "老害脳 最新の脳科学でわかった「老害」になる人 ならない人 - 東洋経済オンライン",
+      "source": "東洋経済オンライン",
+      "published_at": "Wed, 09 Dec 2026 11:06:22 GMT",
+      "summary": "最新脳科学で「老害」になる人とならない人の違いを解明し、対策を提案した記事。",
+      "points": "・「老害」になる人とならない人の特徴を脳科学的に分析  \n・最新の脳研究が示すメカニズムとその社会的影響  \n・予防・対策の具体的な提案を紹介",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tRzhMazJyNVVMb3RNOXF5Z3hUUV81NTNhX2RIX3A1WVE0WXNHQTBPd2xfeFZGREE5ajZJOEJELVd4UmZUTF9HSkR6cnV1cTMxMkV6S21uRVdFQkdTeW5iX2N5MGZZUQ?oc=5"
+    },
+    {
+      "category": "科学",
+      "title": "AIとロボットだけで研究が進む生命科学の研究室へ - Science Tokyo",
+      "source": "Science Tokyo",
+      "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "summary": "AIとロボットだけで研究が進む生命科学の研究室へ    Science Tokyo",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5feEpYNlI5YUFDN3lmNmE4dXc1RGtpQ19DcFVrVVhuNHdTUTdFbVpRYkRIVEhmRmFwQ2Robzg2Wmd3SFd2dFE1Nk4wX25xNXdYa0Zua1d3?oc=5"
+    },
+    {
+      "category": "科学",
+      "title": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団 - つくばサイエンスニュース",
+      "source": "つくばサイエンスニュース",
+      "published_at": "Mon, 23 Nov 2026 01:05:42 GMT",
+      "summary": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団    つくばサイエンスニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uSjdHRnBSWVgzNmtNYnN4Vk52MTNnc1dYZlBiSmFORzVDTkw1VG1vZ3FZTlk5a1VjU0pLMWY2VTBUM3NNWWdPbGloeDU?oc=5"
+    },
+    {
+      "category": "科学",
+      "title": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送（TVガイドWeb） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "summary": "年末にアガサ・クリスティー最新作とCSI:科学捜査班を含む人気サスペンスが、TVガイドWebで紹介されるように、大量一挙で放送される予定です。",
+      "points": "・アガサ・クリスティー最新作が年末に放送  \n・CSI:科学捜査班も同時に放送  \n・人気サスペンスが大量一挙で年末に放送される予定",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zS21OSU9ZamdaU1VrYmZxMEMzbnJBRUlYZmR4bXc5NVhwYkEybXRYYlc4dDZqV1lzRThzN2tSZFhaMUh0RzU5d2V3RVpCRnpDdkVEN2V4TWVDSE8taklldk5fQWVOZnNfSEZDU09mUG90c1FqaVBLV3lka1haM2c?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "小児・青年期の双極スペクトラムに関する最新レビュー｜CareNet.com - CareNet.com",
+      "source": "CareNet.com",
+      "published_at": "Wed, 09 Dec 2026 19:00:00 GMT",
+      "summary": "小児・青年期の双極スペクトラムに関する最新レビュー｜CareNet.com    CareNet.com",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzYU0weUN4bTZuZUpkaDNVS1ozbVFJRFNDNVBBenpxY0tHdUJlQVJUNWdKbjBmWkdKTFRIVk1DSEhURXpyRVRKaWlWSGtYUU05RHB1R3hOcUFlYmRRNG1z?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "iS 日本株 医療機器・サービス トップ 10 (MSCI)【706A】：ニュース・最新情報 - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Fri, 11 Dec 2026 12:21:52 GMT",
+      "summary": "Yahoo! FinanceがiS日本株医療機器・サービストップ10（MSCI 706A）の最新情報を提供しています。",
+      "points": "・iS日本株医療機器・サービストップ10はMSCI 706A指数に含まれる。  \n・Yahoo! Financeがニュースと最新情報を配信。  \n・金融市場の動向に関する更新情報である。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BMFgtQ1FlY0xkNVhsTFlmOXhuR0RFLTg5aVdZaHBXZEtwWlRGQjhueEZVRGR0WGhmbk42bzFKeUtzWERYbVFkTXdqdi11akpYSV9GOVRRWTY?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "扶養家族人数で医療保険料増額を検討 - ABEMA",
+      "source": "ABEMA",
+      "published_at": "Wed, 09 Dec 2026 18:44:50 GMT",
+      "summary": "扶養家族人数で医療保険料増額を検討    ABEMA",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaeWlJRmFSUG9kWkJ6aEVJWTluZDJDbkxYVFV1OG1hUm5vQnUzTUhTLXhjVmhtVHZ1MVRmWE1ZeG9TYjBRUWpvNVpGdk95X0FGQWhpSWt3RGYtczg?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "物忘れの最新医療を学ぶ市民講座を12月23日開催 - アットプレス",
+      "source": "アットプレス",
+      "published_at": "Thu, 10 Dec 2026 01:00:00 GMT",
+      "summary": "12月23日に物忘れの最新医療を学ぶ市民講座が開催される。専門家が解説し、参加者は治療法や予防策を学べる。",
+      "points": "・12月23日に開催\n・物忘れの最新医療を学ぶ内容\n・専門家が解説し、参加者は治療法や予防策を学べる",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54U3lFMUJYbFVINFNSeHhyeHlCVV9tVWZaRXE5dUE5Wk41a2FaWmJpbkx4Z3hQOVBGN3o2UHdIdkwzUUw4a3Y4S2FwSTNORVE?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "医療従事者向け講演会「食物アレルギーの最新知識について」 - 川崎市",
+      "source": "川崎市",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "summary": "医療従事者向け講演会「食物アレルギーの最新知識について」    川崎市",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00UjlLMHpCVWxxVEN5bjR6ckRycktKUlBNdjMxd2hyTlFKR0xWWFB2dW1wMUFORmNucFExZ3NsMWlUbWlIZ3FraDFLWUlxbFBnaHF6THBtY3l6eFFyM1k4UXY3SQ?oc=5"
+    },
+    {
+      "category": "株式",
+      "title": "シカゴ日本株先物概況・11日 日経平均先物は240円高の5万8570円 - 日本経済新聞",
+      "source": "日本経済新聞",
+      "published_at": "Fri, 11 Dec 2026 21:46:00 GMT",
+      "summary": "シカゴ日本株先物概況・11日 日経平均先物は240円高の5万8570円    日本経済新聞",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hczVvVG9qbVoxdFRYU2d5Nm03WDJQWTgwZ1Fqb0ZyZS1CYzczYnVkMkZ2cHZfYmVCb2p3dkZ5WWtKa3plMF9QRXNUSV9pdWRVcF9CZUF3Q3hDTzA1UEMxUFhoZWNjb1dnYVYwTA?oc=5"
+    },
+    {
+      "category": "株式",
+      "title": "国内株式市場見通し：日米ともに継続利上げへの警戒感が当面の相場の重しに(フィスコ) - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Sat, 12 Dec 2026 06:10:25 GMT",
+      "summary": "国内株式市場見通し：日米ともに継続利上げへの警戒感が当面の相場の重しに(フィスコ)    Yahoo!ファイナンス",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDlPLVNKMjlyRWo1SldtVjVjc2xvTjY3YVkyLXBOa2Roa05iX0hqZjVUMEVQT3hTczVyQlJKUUwyY1ZDV0pvcTR5WnJJY0FjQ2ZvQXlkRzlnb2dmcXlmVmFUcldLWm1JeDFJSDh6eUJ1N0hsV18tNnhFMWJZVjU1LWM5eW1pMzA?oc=5"
+    },
+    {
+      "category": "株式",
+      "title": "タイミーがストップ高 営業益、市場予想上回る（11日の株式市場） - 日本経済新聞",
+      "source": "日本経済新聞",
+      "published_at": "Fri, 11 Dec 2026 07:30:00 GMT",
+      "summary": "タイミーがストップ高 営業益、市場予想上回る（11日の株式市場）    日本経済新聞",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvcnZyV25PNVhfUTBMeG1FSVp3MkxjY2pTVkZod0V0ZDF2bXpYdnVZX1JYZzRVUUZnMElwVHJFSEJVbGYwejdXcEFVUWtYbjB0LW9saWt4cTYzeVpnTHRpbDFNbXpuQVVBalpVOA?oc=5"
+    },
+    {
+      "category": "株式",
+      "title": "日経平均終値2249円安 強まるAI不信、内需株・債券へ逃避 - 日本経済新聞",
+      "source": "日本経済新聞",
+      "published_at": "Fri, 11 Dec 2026 02:48:30 GMT",
+      "summary": "日経平均が2249円安で終値。AIへの不信が強まり、投資家は内需株と債券へ逃避した。",
+      "points": "・日経平均が2249円安で終値。  \n・AIへの不信が強まった。  \n・投資家は内需株・債券へ逃避した。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5Wm1WamlhUEN2dF8tY1d6YWhBNVRncm9Lb2cyQzB0OTRJcC1mTmpHeE1vUEdZQmdHZTc3MHo4d21HQzVKd0JTRkh2c1p2bnlTUl80SkwwNDQ3bWViU3FyMnRnYkpweWxJVlVoeg?oc=5"
+    },
+    {
+      "category": "株式",
+      "title": "来週の相場で注目すべき3つのポイント：G20首脳会議、米オラクル決算、日銀会合(フィスコ) - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Sat, 12 Dec 2026 07:47:00 GMT",
+      "summary": "来週の相場で注目すべき3つのポイント：G20首脳会議、米オラクル決算、日銀会合(フィスコ)    Yahoo!ファイナンス",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbzRzNjNfbXNWSlpHdzhCTzk2YmdxN3hIQVFvX1FNQjJ4YW85bU0tbGpKSG94djM5S0FTajNMRF93S3l4OHFCQVRWQ1VkeS0ta3VwNDNQdEJ2Y0tPSGh5aEhVc2g2MEFqOEVvdEFfQ29zWkM3UDFKb1V3dFF6S2doVzFKc01vdlE?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "月給28万円から2億円超の資産を築いた投資家が《ふつうの会社員が本気で資産を築ける時代》が到来したと感じるワケ - 東洋経済オンライン",
+      "source": "東洋経済オンライン",
+      "published_at": "Wed, 09 Dec 2026 23:00:00 GMT",
+      "summary": "月給28万円から2億円超の資産を築いた投資家が《ふつうの会社員が本気で資産を築ける時代》が到来したと感じるワケ    東洋経済オンライン",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0MmpQSERDeU80SlctSUo3ZWRlSkxMQm9STkd2aXdKTUJJSE92ck8yOUF3T1p1WEQ3cHVJeUt2NHBfWEZIcVZnZEtOWlhNR2dmcnFzRGRPY3BySDQ?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "輸出・投資依存の転換急務 国有企業は利益還元を WTO加盟25年・中国経済学者インタビュー（時事通信） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Fri, 11 Dec 2026 11:33:22 GMT",
+      "summary": "輸出・投資依存の転換急務 国有企業は利益還元を WTO加盟25年・中国経済学者インタビュー（時事通信）    Yahoo!ニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yb21HbHFxbkxkY2tUT00td1FpYlVFUzZUZkJzeEFSQV9VbE8xMkktMzRFZThONXloSzU4MXJQU1lDTE1BMUd3X2l4aFhOV21MMmd5ckk1RWlvdHlNUHRIdkZlRkxGMDJoOHkxaDFaZ29oby1yWDdIVzlQQzlyQkk?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "AIバブル崩壊でリーマン・ショックの再来も？ 金融システムの中枢を脅かし始めた「AIへの巨額投資」 - ニューズウィーク日本版",
+      "source": "ニューズウィーク日本版",
+      "published_at": "Fri, 11 Dec 2026 05:20:00 GMT",
+      "summary": "AIバブル崩壊でリーマン・ショックの再来も？ 金融システムの中枢を脅かし始めた「AIへの巨額投資」    ニューズウィーク日本版",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8weDhVc25aSHFKLUpRUkxVWHhINkRtUVBvYmRYVjdiWUxkOFBJNDJhVGNzdTV2OUJNT09qaXRLUkEycWYtaE5yQnpIT1JVR1NLc2NqUWVpZ1dndw?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "AIブームの行方を握る最終需要 - 第一ライフ資産運用経済研究所",
+      "source": "第一ライフ資産運用経済研究所",
+      "published_at": "Thu, 10 Dec 2026 07:39:30 GMT",
+      "summary": "AIブームの行方を握",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRTV6TUNZT0VWN2xoZ2NGY3J2UjJndmxQVjByYndMdUgtaXFFVHRmWk9sRVdPdVlVQ000OXBZYmRNcWJBZUF5VmpHZzVEMkR6U1Zmc2VUaFB2M2M?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "中国の最高意思決定機関が2027年の経済政策を審議、習近平氏の意図は？ - トウシル",
+      "source": "トウシル",
+      "published_at": "Wed, 09 Dec 2026 22:30:00 GMT",
+      "summary": "中国の最高意思決定機関が2027年の経済政策を審議、習近平氏の意図は？    トウシル",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HZmk2eTdiV0hPblMwZzc2NmxEUUpSbk02ejBUOEJhWl9nbnJYVm9Jc1c3ZUN1MEp1Rlk3c3dWUy1mcXNFeU4yN0ltOGNxSUVlM1NyRjlYQ190QQ?oc=5"
+    }
+  ]
 }
