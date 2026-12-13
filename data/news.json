@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-13T10:37:55.579288+00:00",
+  "updated_at": "2026-12-13T13:18:04.981112+00:00",
   "articles": [
+    {
+      "category": "国内",
+      "title": "約3年ぶり国内復活へ！ トヨタ「新型カムリ」発表！ 2.5リッターハイブリッド搭載＆燃費25.3km／Lの日本仕様とは - carview!",
+      "source": "carview!",
+      "published_at": "Sun, 13 Dec 2026 11:30:00 GMT",
+      "summary": "トヨタが約3年ぶりに国内市場へ復帰する新型カムリを発表。2.5リッターハイブリッド搭載で燃費25.3km/Lを実現した日本仕様車です。",
+      "points": "・約3年ぶりに国内市場へ復帰する新型カムリを発表  \n・2.5リッターハイブリッドエンジンを搭載  \n・日本仕様で燃費25.3km/Lを実現",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamZlN3d0ZExJcVJBZUczWWxvaFRCd3BOczlSaElic3dYMWcwVFpiOWxpc1ZNY2Q4V296Z0hERmRnT3FJS2xIMkVTTGY1VVFfYldwWndON1dBZk9vMWNuV2lYX2hTSC1ITXcxeWI4N2xEUVJ3MWpmQXNEc0o4U3hmVjVrR05mLUdW?oc=5"
+    },
     {
       "category": "国内",
       "title": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース - MONOist",
       "source": "MONOist",
       "published_at": "Fri, 11 Dec 2026 01:00:00 GMT",
-      "summary": "IFSが産業用AIデータを国内で保護するため、日本市場専用クラウドを発表。国内法規制に準拠し、顧客データの安全確保を図る。産業界向けのクラウドサービスとして日本企業のニーズに応え、クラウド導入を促進。今後の拡張計画や業界標準に準拠し、データ転送制限とセキュリティ強化を実現する。",
-      "points": "・IFSが日本市場専用クラウドを発表  \n・産業用AIデータを国内で保護することを目的  \n・日本企業向けに特化したクラウドサービスとして提供される",
+      "summary": "IFSが日本市場専用クラウドを発表し、産業用AIデータを国内で保護する方策を提示。これにより、データの国内保管とセキュリティ強化が図られ、業界標準に準拠した運用が可能となる（詳細は公式発表を参照）。",
+      "points": "・IFSが日本市場専用クラウドを発表  \n・産業用AIデータを国内で保護  \n・データ保管とセキュリティ強化、業界標準準拠が実現予定",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNWtMY1JVbjJhYnBVTUU5VzF4VVdEN3BRRWhiV2xoMGJ2ZjM1NWJySGI5NzZXYlRrUVdDUlRFdTlVa21LdWtLSENPMXRkZ0tWVDN3YjZLVGJPd1lqcFNvU1E3Q19GMVVxcU1XMkkwWQ?oc=5"
-    },
-    {
-      "category": "国内",
-      "title": "米国産ジャガイモ病害 別型が発生 - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "published_at": "Sat, 12 Dec 2026 12:43:30 GMT",
-      "summary": "米国産ジャガイモ病害 別型が発生    Yahoo!ニュース",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0za2wybzg2XzFyS1prdE5DUTZmaUdNWGxEOFFlSnFmQ3BCZVY0ajZKSWdvR1hQVHdwQkMzeWQtQjR3SnNPWnpkdDRBU1FLWDFw?oc=5"
     },
     {
       "category": "国内",
       "title": "２０２６年日本の主なニュース…あなたが選ぶ１０大ニュース - 読売新聞",
       "source": "読売新聞",
       "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "2026年の日本で起きた主要な出来事を読者投票で選んだ10大ニュースを紹介し、社会・経済・政治・文化の動向を解説する。",
-      "points": "・10大ニュースのリストと概要  \n・読者投票で選ばれた理由や背景  \n・2026年の日本の社会・経済・政治・文化の主要トレンド",
+      "summary": "2026年の日本で起きた主なニュースを読者投票で選んだ10件を紹介し、各ニュースの概要と影響を解説する。",
+      "points": "・10大ニュースのリストを掲載  \n・読者投票で選定されたことを明示  \n・各ニュースの概要と社会的影響を簡潔に解説する",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQ00tV3RQSlpLdURYZklBdUliMXd6QVMzOGd2ZWVxLXZEZHREVmpwbXdSUWpuWmZxWmk0QTZHY21Zalp2OWZ5cG9YT2Y1MTdFNFlrVlRLVG5FVHFmN3Z5OEp3ZUQxcF83ZzJNeFNSZ3VDdw?oc=5"
     },
     {
@@ -33,8 +33,8 @@
       "title": "中国車対策のはずが、なぜ日本車まで？EUのEV優遇策で国内メーカーが直面する難題 - ダイヤモンド・オンライン",
       "source": "ダイヤモンド・オンライン",
       "published_at": "Thu, 10 Dec 2026 20:00:00 GMT",
-      "summary": "EUのEV優遇策は中国車対策とされるが、実際には日本車も対象となり、国内メーカーは価格競争や規制適合で新たな課題に直面している。",
-      "points": "・EUのEV優遇策は中国車対策として導入された。  \n・しかし日本車も対象となり、国内メーカーに影響が出ている。  \n・価格競争や規制適合で新たな課題が生じている。",
+      "summary": "EUのEV優遇策が国内メーカーに影響し、中国車対策のはずが日本車も対象に。",
+      "points": "・EUのEV優遇策が国内メーカーに影響。  \n・中国車対策が日本車にも波及。  \n・国内メーカーが直面する難題。",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzVkxtLXpQcHo1VmNyNWZ3dExULTRyNC1EVXJsQXpxUFFaTFBQQjlJZmN3N19md3pSUW5Pb3I5c2xsRHpKTUlaLTI1NG4?oc=5"
     },
     {
@@ -42,17 +42,35 @@
       "title": "ジャガイモ病害、米で別型発生 日本侵入なら被害深刻（共同通信） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Sat, 12 Dec 2026 08:44:28 GMT",
-      "summary": "米で別型のジャガイ",
-      "points": "",
+      "summary": "米で別型が発生し、ジャガイモ病害が日本に侵入すれば被害が深刻になると共同通信が報じた。対策や予防策が検討されている。農家は早期発見と除草、農薬の適切な使用が重要だと指摘している。対策は早急に検討が急務だ。",
+      "points": "・米で別型が発生  \n・日本侵入なら被害が深刻  \n・共同通信が報じた",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Kc3BLVUdzbGJyVW1hcHBObTdyZzBMZzRSZmd6VWxRZVlSNVhwNXc5czNLWm1ETjg5ei1vb2NfOXBhd0FxdmJPaDhEQXlMRjVqZ0p4QUhaWlhKUng1eXhWNFVmLWptQkFtakttSkpOcjlNZ2t2RzFzbTl5dFRYdEU?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "顔パスで世界中を飛び回れる技術 - TVer",
+      "source": "TVer",
+      "published_at": "Sun, 13 Dec 2026 10:20:26 GMT",
+      "summary": "顔パスで世界中を飛び回れる技術    TVer",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHVTd2elBrMUd1VnE3WkhXWFppQ0dXQ3pPUU9tUzRmT2tyeDZseEstbWhLVW8xTkl0LXZzMjd3bTUyYk5Rck9MY3drVQ?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "テクノロジー | 最新テクノロジーニュース | ロイター - Reuters",
+      "source": "Reuters",
+      "published_at": "Tue, 15 Sep 2026 14:02:03 GMT",
+      "summary": "記事概要に具体的な情報がありません。詳細は不明です。内容の要約や重要ポイントを提示できません。ご理解ください。この記事に関する追加情報は提供されていません。今後の更新をお待ちください。ご不便をおかけします。ご協力のほどよろしくお願いいたします。ご理解とご協力をお願いいたします。",
+      "points": "・情報が不足しています  \n・詳細が不明です  \n・追加情報待ちです",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oeldfeVpERlpIU2lncF9zWmtaNGtOcE1faTQ0c0J6cHpfM0xXdlhYZ2VKNVdZM2llVzRBaTlCa3d4QVhJUUUtUHRTcUxzSU5CbFpDTTRIQUE5T0k?oc=5"
     },
     {
       "category": "テクノロジー",
       "title": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた (ギズモード・ジャパン) - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Sat, 12 Dec 2026 03:45:52 GMT",
-      "summary": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた (ギズモード・ジャパン)    Yahoo!ニュース",
-      "points": "",
+      "summary": "20年前にダウン搭載ブーティーが登場し、最新テクノロジーを装備して復活した。ギズモード・ジャパンが報じる。新しい機能やデザインの詳細は記事で紹介されている。今後の市場への影響や消費者の反応も注目される。さらに、環境配慮や耐久性の向上も期待されている。この復活は、アウトドアファッションの新たな潮流を示唆している。注目度は高い。",
+      "points": "・20年前にダウン搭載ブーティーが登場。  \n・最新テクノロジーを装備して復活。  \n・ギズモード・ジャパンが報じる。",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTFoMUVRM3gzb25vWEJ1MUNqSkFlSjdlZ2JjNlFMUUFVSkNOTlJ0WlBueURKQy1Vek5RWExMclJIWEtKeFQ5bzFCN056MnhrTFI1dENvQ3JiNmw0ZFN6WTktVjlrUVFiLUVlVUlyR1NJNXZmQTJLNWpqQV9CSTZRUGp3enpiY3BwVVJjNTV3?oc=5"
     },
     {
@@ -69,35 +87,17 @@
       "title": "TECHFEST Vietnam 2026で最新テクノロジー製品を発見しよう - Vietnam.vn",
       "source": "Vietnam.vn",
       "published_at": "Sun, 13 Dec 2026 01:44:45 GMT",
-      "summary": "来年開催のTECHFEST Vietnam 2026で、最新テクノロジー製品を発見しよう。Vietnam.vnがイベントの詳細を紹介し、業界関係者や一般参加者が集まり最新技術の展示が行われます。ぜひ参加して最新の技術を体験してください。",
-      "points": "・TECHFEST Vietnam 2026で最新テクノロジー製品を発見できる  \n・Vietnam.vnがイベントを紹介し、詳細情報を提供  \n・業界関係者や一般参加者が集まり、最新技術を体験できる場となる",
+      "summary": "Vietnam.vnが紹介するTECHFEST Vietnam 2026で最新テクノロジー製品を発見しよう。",
+      "points": "・TECHFEST Vietnam 2026というイベントが開催される  \n・最新テクノロジー製品の発見がテーマ  \n・Vietnam.vnが情報を提供している",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV003MzRwZXE5Ui1ya3VEUXlPMG53U0FyZXZTaVctMVJUZWpYelJVWTd3dFJfZk1xYlBRbkdna3BjX095Z0hLVFhxTFgwMkNkRGhLRHpWMFVXcFZHcEctOXpra1JwVk4yR2w4bkhPYlk5cHBTejdZd2JqVlJiNVV0emJOQzRnM2M?oc=5"
-    },
-    {
-      "category": "テクノロジー",
-      "title": "▽顔パスで世界中を飛び回れる技術 - TVer",
-      "source": "TVer",
-      "published_at": "Mon, 07 Dec 2026 01:23:57 GMT",
-      "summary": "顔パスで世界中を飛び回れる技術が紹介される。TVerで詳細を解説。",
-      "points": "・顔認証で旅行手続きを簡素化する技術  \n・世界中で利用可能なシステム  \n・TVerで詳細が解説されている",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TOXExOVlaR2pWNUFvQmxQYy1jZmdjU2lCVEk0N0lITnJPZERsM2ZuOUEzWXdFSzNJanlLb1daYmR1Z0hUUVRhV2FFX29sUQ?oc=5"
-    },
-    {
-      "category": "テクノロジー",
-      "title": "テクノロジー | 最新テクノロジーニュース | ロイター - Reuters",
-      "source": "Reuters",
-      "published_at": "Tue, 15 Sep 2026 14:02:03 GMT",
-      "summary": "テクノロジー | 最新テクノロジーニュース | ロイター    Reuters",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oeldfeVpERlpIU2lncF9zWmtaNGtOcE1faTQ0c0J6cHpfM0xXdlhYZ2VKNVdZM2llVzRBaTlCa3d4QVhJUUUtUHRTcUxzSU5CbFpDTTRIQUE5T0k?oc=5"
     },
     {
       "category": "AI",
       "title": "アイスマイリー、1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展 - Newscast.jp",
       "source": "Newscast.jp",
       "published_at": "Wed, 09 Dec 2026 02:00:00 GMT",
-      "summary": "アイスマイリーが1/7（木）から2日間、AI・人工知能EXPO NEOにブース出展します。",
-      "points": "・アイスマイリーがブースを出展  \n・開催は1月7日から2日間  \n・イベント名は「AI・人工知能EXPO NEO」",
+      "summary": "アイスマイリー、1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展    Newscast.jp",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZ1BzODVvMHJjVkV5bHBKYnpvZTRRem1vUkFSU1hRSWNwUW9HaXVpMUVtU043NTUwQkUxX1Z4cTA4dFU1LUJOeVlnTmVKVzg?oc=5"
     },
     {
@@ -105,8 +105,8 @@
       "title": "広島で瀬戸内DXサミット 経営課題の解決に向け、AIなど最新技術の活用法学ぶ - 47NEWS",
       "source": "47NEWS",
       "published_at": "Fri, 11 Dec 2026 08:41:43 GMT",
-      "summary": "広島で瀬戸内DXサミット 経営課題の解決に向け、AIなど最新技術の活用法学ぶ    47NEWS",
-      "points": "",
+      "summary": "広島で開催された瀬戸内DXサミットで、経営課題の解決を目指しAIなど最新技術の活用法を学びました。",
+      "points": "・広島で開催された瀬戸内DXサミット  \n・経営課題の解決を目的に取り組む  \n・AIなど最新技術の活用法を学ぶ場となった",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4aWdrVkJNcDV4QzZvOU8xeGxtLU94dllPZjlWOXBraW1sM29mc3NicmhXSWc2LWZxRGtPNm4weDd5aHBZTksycmRZSQ?oc=5"
     },
     {
@@ -115,8 +115,17 @@
       "source": "CNN.co.jp",
       "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
       "summary": "米オープンAI、最新AIモデルの公開を取りやめ。安全性基準を十分に満たさなかったと判断。",
-      "points": "・最新AIモデルの公開を中止  \n・安全性基準が不十分だったと判断  \n・リリース決定は安全性の再検討を示唆している",
+      "points": "・米オープンAIは最新AIモデルの公開を取りやめた。  \n・取りやめの理由は、安全性基準を十分に満たさなかったと判断したため。  \n・記事には具体的な安全性基準や詳細は記載されていない。",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで - BBC",
+      "source": "BBC",
+      "published_at": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "summary": "オープンAIの主任サイエンティストがブログで、AIがもたらす結果に対し誰も備えていないと警告し、社会的影響への備えが急務だと指摘した。今後の規制や倫理的対策の必要性を強調し、企業や政府への協力を呼びかけた。",
+      "points": "・AIの結果に対して社会全体が未準備であると警告  \n・オープンAIの主任サイエンティストが個人ブログで発表  \n・規制・倫理的対策の強化と企業・政府の協力を要請した",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvWVU2aW5DdXFvVWIteU1TaFNYdE01RkEtaGR1MTBKOU5VdmRDZ2ctOHdNazM3cUhDVWZwM1ZLb2F1VXhlYVdyWENmdTdrSzZmNWdFeXVTelI5cnMyVlRF0gFkQVVfeXFMTlc0Q2RCT25YOG4zcTNuQnRUNER0dXBKbUdpS0l4bTZpYTU3Z3VvU0FvSWwxRExhLTFSMWcyZ3Zac3ZSdU5PRVdtX24yLUlHSXZYVnZtM005U1JIc19XdVRLUlJrQw?oc=5"
     },
     {
       "category": "AI",
@@ -128,30 +137,21 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TDA5cUt0b1NGdGozeWZHaGRjVXY3dHFxZUgxT2xfMXE0LUxRVDVOekpCcUtPZTRTQzNVYklfWnBHNzBtRjR3OUFabW9hbElnaUVkaW5zRUYwYTR1cHVhMHlsVzh5SDRpcGNHdE1Mc2dQTEJoLUcweU5ZaEU0Zw?oc=5"
     },
     {
-      "category": "AI",
-      "title": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで - BBC",
-      "source": "BBC",
-      "published_at": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "summary": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで    BBC",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvWVU2aW5DdXFvVWIteU1TaFNYdE01RkEtaGR1MTBKOU5VdmRDZ2ctOHdNazM3cUhDVWZwM1ZLb2F1VXhlYVdyWENmdTdrSzZmNWdFeXVTelI5cnMyVlRF0gFkQVVfeXFMTlc0Q2RCT25YOG4zcTNuQnRUNER0dXBKbUdpS0l4bTZpYTU3Z3VvU0FvSWwxRExhLTFSMWcyZ3Zac3ZSdU5PRVdtX24yLUlHSXZYVnZtM005U1JIc19XdVRLUlJrQw?oc=5"
-    },
-    {
       "category": "エンタメ",
-      "title": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたPlottの求人情報から広告チーム制作進行、ゲームディレクターなどの職種を紹介 | gamebiz - Howl.Link",
-      "source": "Howl.Link",
-      "published_at": "Sun, 13 Dec 2026 06:00:00 GMT",
-      "summary": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたPlottの求人情報から広告チーム制作進行、ゲームディレクターなどの職種を紹介 | gamebiz    Howl.Link",
+      "title": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたPlottの求人情報から広告チーム制作進行、ゲームディレクターなどの職種を紹介 - gamebiz【ゲームビズ】",
+      "source": "gamebiz【ゲームビズ】",
+      "published_at": "Sun, 13 Dec 2026 05:30:00 GMT",
+      "summary": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたPlottの求人情報から広告チーム制作進行、ゲームディレクターなどの職種を紹介    gamebiz【ゲームビズ】",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42T1RMemFBd0VNSnpHRG9LVGJUUU1nZ29WbXh4WW5lV2ZMTEVRaFFyeEtYM2IxMTM2SzUw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZZHJxQ0ZrMkdKaXJFWVJUSzMwbVFEQlBYbWF3dkJ6dHYzWGZ6dERiV0F1Y2tleG5Pc3pGS0tKbGhwM0VQ?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！ - ABEMA",
       "source": "ABEMA",
       "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "summary": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！    ABEMA",
-      "points": "",
+      "summary": "ABEMAが最新の芸能・エンタメニュースを厳選し、公式サイトで閲覧できるページです。多彩なジャンルの情報をまとめ、エンタメ好きにおすすめです。",
+      "points": "・最新の芸能・エンタメニュースを厳選して掲載  \n・ABEMAの公式サイトで閲覧可能  \n・多様なエンタメ情報を提供している点が特徴",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nb0ZlV09jdVdqdzNsR1hvaEVtcHRPcUtPWVZqTUFrdzVRanQ5MHBxMC1pblJQeUx1UVFCNlFZRVBtUXBJV2JMUmJxanNybElPS2ZGYlBuNjYtU1V0RGlTek5BVEpwWEJO?oc=5"
     },
     {
@@ -174,12 +174,12 @@
     },
     {
       "category": "エンタメ",
-      "title": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたDMM Groupの求人情報からStudio KUMASANやEXNOAの求人を紹介 - gamebiz【ゲームビズ】",
-      "source": "gamebiz【ゲームビズ】",
-      "published_at": "Tue, 08 Dec 2026 08:30:00 GMT",
-      "summary": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたDMM Groupの求人情報からStudio KUMASANやEXNOAの求人を紹介    gamebiz【ゲームビズ】",
+      "title": "俺ならiPadよりこっち！スピーカー9個の新型タブレット「Lenovo Tab Plus Gen 2」を試して分かったエンタメ性能 (1/5) - ASCII.jp",
+      "source": "ASCII.jp",
+      "published_at": "Fri, 11 Dec 2026 01:30:00 GMT",
+      "summary": "俺ならiPadよりこっち！スピーカー9個の新型タブレット「Lenovo Tab Plus Gen 2」を試して分かったエンタメ性能 (1/5)    ASCII.jp",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE56RW90RktIc0E1VjB1T3d0TTVNWEpMZ1UtdnlrTGR3RUhhNk9oNXBvRDVsUDM5VDJjcTRQMnJ2TkpWRFhi?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QMlAyTjFjdU5jaVJKMVNjeUY4RUR3cXNYVGxSYVNnVXM3WGtfN2kyQ3BkVk9ITTRyeEoxOEJvNUszVi04WGI1dkNQYTdIMHhobHlVVQ?oc=5"
     },
     {
       "category": "科学",
@@ -204,8 +204,8 @@
       "title": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団 - つくばサイエンスニュース",
       "source": "つくばサイエンスニュース",
       "published_at": "Mon, 23 Nov 2026 01:05:42 GMT",
-      "summary": "つくばサイエンスニュースが創刊20周年を迎え、記念発表が行われました。公財つくば科学万博記念財団が主催です。",
-      "points": "・創刊20周年を迎えたこと  \n・公財つくば科学万博記念財団が主催  \n・記念発表が行われたこと",
+      "summary": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団    つくばサイエンスニュース",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uSjdHRnBSWVgzNmtNYnN4Vk52MTNnc1dYZlBiSmFORzVDTkw1VG1vZ3FZTlk5a1VjU0pLMWY2VTBUM3NNWWdPbGloeDU?oc=5"
     },
     {
@@ -264,12 +264,12 @@
     },
     {
       "category": "医療",
-      "title": "物忘れの最新医療を学ぶ市民講座を12月23日開催 - アットプレス",
-      "source": "アットプレス",
-      "published_at": "Thu, 10 Dec 2026 01:00:00 GMT",
-      "summary": "12月23日に物忘れ対策の最新医療を学ぶ市民講座が開催される。",
-      "points": "・12月23日に開催\n・物忘れ対策の最新医療を学ぶ\n・市民講座で参加者が情報を得る",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54U3lFMUJYbFVINFNSeHhyeHlCVV9tVWZaRXE5dUE5Wk41a2FaWmJpbkx4Z3hQOVBGN3o2UHdIdkwzUUw4a3Y4S2FwSTNORVE?oc=5"
+      "title": "医療 変形性膝関節症の予防と最新治療法 - NHK",
+      "source": "NHK",
+      "published_at": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "summary": "医療 変形性膝関節症の予防と最新治療法    NHK",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XUXJTT3J5Zk1RTHFRUFlvVmJHbER1Y1RvZWdZcDNYSWZEQVYwY2NRQWZuWHh3NXcwMU51QzhCRUFtZm1EMWlFeWNuV3RqTVRzblNMZk53NTd6SklYdTBRWm11SlBwcHZmcnMxZGwyOF9RUUppOWZZ?oc=5"
     },
     {
       "category": "株式",
@@ -282,21 +282,21 @@
     },
     {
       "category": "株式",
-      "title": "鬼も逃げ出すボラ相場 レゾナック、「来期利益3倍」も響かぬ株価 - 日本経済新聞",
+      "title": "米原油先物75ドル台に急落、中東の緊張緩和観測で 航空株は軒並み高 - 日本経済新聞",
       "source": "日本経済新聞",
-      "published_at": "Fri, 11 Dec 2026 08:58:19 GMT",
-      "summary": "鬼も逃げ出すボラ相場 レゾナック、「来期利益3倍」も響かぬ株価    日本経済新聞",
+      "published_at": "Fri, 11 Dec 2026 20:39:09 GMT",
+      "summary": "米原油先物75ドル台に急落、中東の緊張緩和観測で 航空株は軒並み高    日本経済新聞",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9La2lQTk9yd2x5anlzYjFFTE5wWWpOYk05UHhidUhheWdQeVJHUlJYU1hLSXl3akIwaTZFTHdCd3VyXzJUNHk5bVRmMDUzVGdLbnBIVHlxVHR5UDVfbXFBMVZiWXc3ODBqYXBhZg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yVXZaSlZiR2hlZVU5bm5yNURBR1FSRVdLTEZ6VHpWeXlGTlhWcmpSVHBVZ3BEYkdwWGVHandaZjdEdU5hTnp0RXUzWmNvSnpPdHZNRlhpbkJqTGdHS3oyaVlNbmtDY1pwMmF4bQ?oc=5"
     },
     {
       "category": "株式",
-      "title": "国内株式市場見通し：日米ともに継続利上げへの警戒感が当面の相場の重しに(フィスコ) - Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "published_at": "Sat, 12 Dec 2026 06:10:25 GMT",
-      "summary": "国内株式市場見通し：日米ともに継続利上げへの警戒感が当面の相場の重しに(フィスコ)    Yahoo!ファイナンス",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDlPLVNKMjlyRWo1SldtVjVjc2xvTjY3YVkyLXBOa2Roa05iX0hqZjVUMEVQT3hTczVyQlJKUUwyY1ZDV0pvcTR5WnJJY0FjQ2ZvQXlkRzlnb2dmcXlmVmFUcldLWm1JeDFJSDh6eUJ1N0hsV18tNnhFMWJZVjU1LWM5eW1pMzA?oc=5"
+      "title": "【日本株】オンコリス8連騰で注目！日本の医薬品セクター復権と創薬・バイオ関連株3選 - マネクリ",
+      "source": "マネクリ",
+      "published_at": "Thu, 10 Dec 2026 07:40:00 GMT",
+      "summary": "オンコリス株が8連騰し、医薬品セクターが復権。創薬・バイオ関連株3銘柄を紹介し、市場で注目されている。",
+      "points": "・オンコリス株が8連騰し、注目を集めている。  \n・医薬品セクターが復権し、成長性と安定性が評価されている。  \n・創薬・バイオ関連株3銘柄を選定し、投資家の関心を高めている。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwZVhFcjlhX0VyWk4yMVllcGpUNmVkQXFCZlVLYnJEQVBSb3RqYzB3SVQyTm5PdEU3dFJxSGp3NlI0VXFkOXdRdHV3RDRCbmVCSV9DNNIBV0FVX3lxTFBDSUlqV1lTRDdSVjJjaXpaeVJXQmxRdHMxLTJjbTg4T25fbVRNMUpIR2w3S3RqTHg2c1pZNXdhM2JwWWJVV05Yd2RvTzZNamNSb09zMllLSQ?oc=5"
     },
     {
       "category": "株式",
@@ -309,12 +309,12 @@
     },
     {
       "category": "株式",
-      "title": "タイミーがストップ高 営業益、市場予想上回る（11日の株式市場） - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Fri, 11 Dec 2026 07:30:00 GMT",
-      "summary": "タイミーがストップ高 営業益、市場予想上回る（11日の株式市場）    日本経済新聞",
+      "title": "国内株式市場見通し：日米ともに継続利上げへの警戒感が当面の相場の重しに(フィスコ) - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Sat, 12 Dec 2026 06:10:25 GMT",
+      "summary": "国内株式市場見通し：日米ともに継続利上げへの警戒感が当面の相場の重しに(フィスコ)    Yahoo!ファイナンス",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvcnZyV25PNVhfUTBMeG1FSVp3MkxjY2pTVkZod0V0ZDF2bXpYdnVZX1JYZzRVUUZnMElwVHJFSEJVbGYwejdXcEFVUWtYbjB0LW9saWt4cTYzeVpnTHRpbDFNbXpuQVVBalpVOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDlPLVNKMjlyRWo1SldtVjVjc2xvTjY3YVkyLXBOa2Roa05iX0hqZjVUMEVQT3hTczVyQlJKUUwyY1ZDV0pvcTR5WnJJY0FjQ2ZvQXlkRzlnb2dmcXlmVmFUcldLWm1JeDFJSDh6eUJ1N0hsV18tNnhFMWJZVjU1LWM5eW1pMzA?oc=5"
     },
     {
       "category": "投資",
@@ -330,8 +330,8 @@
       "title": "2027年「日本の景気」を専門家10人が大予測！成長率は「0.8％」で小幅減速、AI投資が下支えも高市政策の評価は二分 - ダイヤモンド・オンライン",
       "source": "ダイヤモンド・オンライン",
       "published_at": "Fri, 11 Dec 2026 19:50:00 GMT",
-      "summary": "専門家10人が2027年日本経済を予測。成長率は0.8％で小幅減速。AI投資が支え、高市政策は評価分かれる。",
-      "points": "・2027年の成長率は0.8％で小幅減速と予測  \n・AI投資が景気の下支えになると専門家が指摘  \n・高市政権の政策評価は賛否両論で分かれる。",
+      "summary": "2027年「日本の景気」を専門家10人が大予測！成長率は「0.8％」で小幅減速、AI投資が下支えも高市政策の評価は二分    ダイヤモンド・オンライン",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZeDdDemZnWHh6SHpVSUpCQWFaSGFSTGU4Qi0zbTZaNEFxWWEwRGw4MndFMkVEU05EUHdqemNrVkI5eDhvbHVadk1CZFo?oc=5"
     },
     {
