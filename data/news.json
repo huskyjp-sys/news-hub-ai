@@ -1,22 +1,67 @@
 {
-  "updated_at": "2026-12-15T01:28:38.331568+00:00",
+  "updated_at": "2026-12-15T04:43:46.591879+00:00",
   "articles": [
     {
+      "category": "国内",
+      "title": "日経平均株価の指数情報・推移 - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Mon, 14 Dec 2026 23:42:19 GMT",
+      "summary": "日経平均株価の指数情報・推移をYahoo!ファイナンスで確認できるページです。詳細はYahoo!ファイナンスで閲覧可能で、最新データも随時更新されています。",
+      "points": "・日経平均株価の指数情報と推移を掲載  \n・Yahoo!ファイナンスで閲覧可能  \n・最新データが随時更新される",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース - MONOist",
+      "source": "MONOist",
+      "published_at": "Fri, 11 Dec 2026 01:00:00 GMT",
+      "summary": "IFSが産業用AIデータを日本国内で保護するため、日本市場専用クラウドを発表。国内データ保護規制に対応し、企業のAI活用を促進する狙いがある。",
+      "points": "・IFSが日本市場専用クラウドを発表  \n・クラウドは産業用AIデータを国内に保管し、データ保護を強化  \n・国内企業のAI導入を後押しし、データ主権確保を図ることを目的とする",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNWtMY1JVbjJhYnBVTUU5VzF4VVdEN3BRRWhiV2xoMGJ2ZjM1NWJySGI5NzZXYlRrUVdDUlRFdTlVa21LdWtLSENPMXRkZ0tWVDN3YjZLVGJPd1lqcFNvU1E3Q19GMVVxcU1XMkkwWQ?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "２０２６年日本の主なニュース…あなたが選ぶ１０大ニュース - 読売新聞",
+      "source": "読売新聞",
+      "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "summary": "記事概要に情報が不足しているため、要約できません。",
+      "points": "・情報不足\n・情報不足\n・情報不足",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQ00tV3RQSlpLdURYZklBdUliMXd6QVMzOGd2ZWVxLXZEZHREVmpwbXdSUWpuWmZxWmk0QTZHY21Zalp2OWZ5cG9YT2Y1MTdFNFlrVlRLVG5FVHFmN3Z5OEp3ZUQxcF83ZzJNeFNSZ3VDdw?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "プーチンのJT接収、ならば「日本国内のロシア資産」を差し押さえれば…15億円洋館ほか都内“マル秘物件”の実態とは - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Sun, 13 Dec 2026 20:59:23 GMT",
+      "summary": "プーチンがJTを接収した背景で、日本国内のロシア資産を差し押さえる可能性が示唆され、15億円洋館など都内のマル秘物件の実態が注目されている。",
+      "points": "・プーチンのJT接収を受けて、ロシア資産の差し押さえが議論されている。  \n・15億円の洋館を含む都内のマル秘物件が注目されている。  \n・日本国内のロシア資産の実態が明らかにされつつある。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQRjF1X2gxd0tBbE5pUTJubHNLSkxISVRGU0l6czZBaFZKS21yT1d1YmZieTRSVjRGNWVvdjEwSEs2VjBFSE9PQ0pIeDJ6X3Bwa3NzbDc2VGl5d2VmbzkxYkowZU1JWWpmM1JFeG10MzNMSmo3OWtPQUZKczJOVkk?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "オーストラリア LNG国内供給強化へ 日本に影響の可能性も - NHKニュース",
+      "source": "NHKニュース",
+      "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "summary": "オーストラリアが国内LNG供給を強化し、日本への影響が懸念される。NHKニュースが報じる。詳細は未定だが、需給バランスが変わる可能性がある。今後の価格動向や輸出計画にも注目が集まる。市場は慎重に見守る。注目。",
+      "points": "・オーストラリアが国内LNG供給を強化  \n・日本への影響が懸念される  \n・NHKニュースで報じられ、需給バランスや価格動向に注目が集まる",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zdW1rNUVIa2VoMWd0c19iVEVqTC1IV3V4TlhfLVp5UHRrd2lpMGVCeGFfN2VMT21QYkNjVFo4R3pqN0kyODhKdUFWM3ZBb2Q0bGlfMEpGbHVNSFdxWDVR?oc=5"
+    },
+    {
       "category": "テクノロジー",
-      "title": "テクノロジー | 最新テクノロジーニュース | ロイター - Reuters",
-      "source": "Reuters",
-      "published_at": "Tue, 15 Sep 2026 14:02:03 GMT",
-      "summary": "テクノロジー | 最新テクノロジーニュース | ロイター    Reuters",
+      "title": "▽発熱するコンクリート - TVer",
+      "source": "TVer",
+      "published_at": "Mon, 14 Dec 2026 01:08:27 GMT",
+      "summary": "▽発熱するコンクリート    TVer",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oeldfeVpERlpIU2lncF9zWmtaNGtOcE1faTQ0c0J6cHpfM0xXdlhYZ2VKNVdZM2llVzRBaTlCa3d4QVhJUUUtUHRTcUxzSU5CbFpDTTRIQUE5T0k?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rV1ZoR3JkeEJsTTBwdW8yX3NxYk03UlF5b01heGVNVm01cTl0enlfWDVZTVZLOEZXX1J3VGxGV1hfbVYtY2hJY3c2SDV2QQ?oc=5"
     },
     {
       "category": "テクノロジー",
       "title": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた (ギズモード・ジャパン) - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Sat, 12 Dec 2026 03:45:52 GMT",
-      "summary": "20年前にダウン素材を採用したブーティーが、最新テクノロジーを装備して復活。",
-      "points": "・20年前にダウン素材を採用したブーティーが復活  \n・最新テクノロジーを装備  \n・ギズモード・ジャパンで紹介",
+      "summary": "20年前に登場したダウン搭載ブーティーが、最新テクノロジーを装備して復活した。",
+      "points": "・20年前に発売されたダウン搭載ブーティーが再登場  \n・最新テクノロジーを搭載し性能が向上  \n・ギズモード・ジャパンがYahoo!ニュースで報じた",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTFoMUVRM3gzb25vWEJ1MUNqSkFlSjdlZ2JjNlFMUUFVSkNOTlJ0WlBueURKQy1Vek5RWExMclJIWEtKeFQ5bzFCN056MnhrTFI1dENvQ3JiNmw0ZFN6WTktVjlrUVFiLUVlVUlyR1NJNXZmQTJLNWpqQV9CSTZRUGp3enpiY3BwVVJjNTV3?oc=5"
     },
     {
@@ -24,26 +69,26 @@
       "title": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた - Gizmodo",
       "source": "Gizmodo",
       "published_at": "Sat, 12 Dec 2026 03:00:00 GMT",
-      "summary": "20年前に登場したダウン搭載ブーティーが、最新テクノロジーを装備して復活。ユーザーは快適さと性能を期待し、再登場を歓迎する。",
-      "points": "・20年前に登場したダウン搭載ブーティーが復活  \n・最新テクノロジーを装備  \n・ユーザーは快適さと性能を期待している",
+      "summary": "20年前に登場したダウン搭載ブーツが、最新テクノロジーで復活。",
+      "points": "・20年前に発売されたダウンブーツが復刻。  \n・最新テクノロジーを搭載し、機能性が向上。  \n・デザインも刷新され、再登場を期待される。",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMmhNQXR5dnF6djAwMzFKZ3BpeVhtcDlQakN3V0VjZ0p1UU5ZS3FGamJhU0NVOGYxZ0xFeUVXQS1wQjFZZ19RVG5IeHdwNEZfb3psbEIzMzdDSzVETnVCZEY2OFB1MVU5UFNXNTlnMmhFZnZXUXhJNw?oc=5"
     },
     {
       "category": "テクノロジー",
-      "title": "顔パスで世界中を飛び回れる技術 - TVer",
-      "source": "TVer",
-      "published_at": "Sun, 13 Dec 2026 10:20:26 GMT",
-      "summary": "顔パスで世界中を飛び回れる技術    TVer",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHVTd2elBrMUd1VnE3WkhXWFppQ0dXQ3pPUU9tUzRmT2tyeDZseEstbWhLVW8xTkl0LXZzMjd3bTUyYk5Rck9MY3drVQ?oc=5"
+      "title": "テクノロジー | 最新テクノロジーニュース | ロイター - Reuters",
+      "source": "Reuters",
+      "published_at": "Tue, 15 Sep 2026 14:02:03 GMT",
+      "summary": "記事概要に具体的な情報がないため、要約できません。詳細が不明です。現在のところ、追加情報はありません。今後の更新をお待ちください。。",
+      "points": "・情報が不足しています。  \n・要約できません。  \n・追加情報はありません。",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oeldfeVpERlpIU2lncF9zWmtaNGtOcE1faTQ0c0J6cHpfM0xXdlhYZ2VKNVdZM2llVzRBaTlCa3d4QVhJUUUtUHRTcUxzSU5CbFpDTTRIQUE5T0k?oc=5"
     },
     {
       "category": "テクノロジー",
       "title": "TECHFEST Vietnam 2026で最新テクノロジー製品を発見しよう - Vietnam.vn",
       "source": "Vietnam.vn",
       "published_at": "Sun, 13 Dec 2026 01:44:45 GMT",
-      "summary": "TECHFEST Vietnam 2026で最新テクノロジー製品を発見しよう。イベントでは革新的なデバイスやソリューションが紹介され、業界関係者が集結し、来場者は新技術のデモを体験できる。",
-      "points": "・2026年開催のTECHFEST Vietnamで最新テクノロジー製品を発見  \n・革新的デバイスやソリューションが展示・紹介  \n・業界関係者が集結し、来場者はデモ体験が可能",
+      "summary": "TECHFEST Vietnam 2026で革新的なデバイスやソリューションが紹介され、業界関係者や一般参加者に最新技術を体験できる。さらに、スタートアップ企業のプレゼンテーションやデモンストレーションも行われ、投資家とのネットワーキングの機会も提供される。",
+      "points": "・TECHFEST Vietnam 2026で最新テクノロジー製品を発見  \n・イベントではデバイス・ソリューションの紹介とデモンストレーション  \n・投資家やスタートアップとのネットワーキング機会も提供される",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV003MzRwZXE5Ui1ya3VEUXlPMG53U0FyZXZTaVctMVJUZWpYelJVWTd3dFJfZk1xYlBRbkdna3BjX095Z0hLVFhxTFgwMkNkRGhLRHpWMFVXcFZHcEctOXpra1JwVk4yR2w4bkhPYlk5cHBTejdZd2JqVlJiNVV0emJOQzRnM2M?oc=5"
     },
     {
@@ -51,8 +96,8 @@
       "title": "AIを使って3週間半で脚本を執筆!? 世界的ヒットシリーズ最新作の「人工知能活用術」とは - BANGER!!!（バンガー!!!）映画評論・情報サイト",
       "source": "BANGER!!!（バンガー!!!）映画評論・情報サイト",
       "published_at": "Mon, 14 Dec 2026 08:09:52 GMT",
-      "summary": "AIで3週間半で脚本を書き、世界的ヒットシリーズ最新作の人工知能活用術を紹介する記事です。",
-      "points": "・AIを使って3週間半で脚本を執筆  \n・世界的ヒットシリーズの最新作  \n・人工知能活用術の詳細を解説",
+      "summary": "AIで3週間半で脚本を完成させ、世界的ヒットシリーズ最新作に採用された人工知能活用術を紹介。",
+      "points": "・AIを使って脚本を3週間半で執筆  \n・世界的ヒットシリーズの最新作に採用  \n・具体的な人工知能活用術が解説されている",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vSWN2YlVwNlE4ZjBPTFlfLVFkand3VE1hcG9PYnlERnBRaHBrcDF3a2ZfclpFc1dnWHVvNTdZaG85VTlfSlZPOHVn?oc=5"
     },
     {
@@ -60,8 +105,8 @@
       "title": "アイスマイリー、1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展 - Newscast.jp",
       "source": "Newscast.jp",
       "published_at": "Wed, 09 Dec 2026 02:00:00 GMT",
-      "summary": "アイスマイリーが1月7日（木）から2日間、AI・人工知能EXPO NEOにブース出展し、最新AI技術を活用した製品やサービスを紹介予定です。",
-      "points": "・1月7日から2日間開催  \n・AI・人工知能EXPO NEOにブース出展  \n・最新AI技術を活用した製品・サービスを紹介予定",
+      "summary": "アイスマイリーが1月7日から2日間、AI・人工知能EXPO NEOにブース出展。",
+      "points": "・アイスマイリーがブースを出展  \n・開催期間は1月7日から2日間  \n・イベント名はAI・人工知能EXPO NEOです",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CZ1BzODVvMHJjVkV5bHBKYnpvZTRRem1vUkFSU1hRSWNwUW9HaXVpMUVtU043NTUwQkUxX1Z4cTA4dFU1LUJOeVlnTmVKVzg?oc=5"
     },
     {
@@ -69,35 +114,35 @@
       "title": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」 - CNN.co.jp",
       "source": "CNN.co.jp",
       "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "summary": "米オープンAIは最新AIモデルの公開を取りやめ、安全性の基準を十分に満たさなかったと判断した。今後は安全性向上に注力し、再検討を行う予定だ。詳細は公式発表を待つ。ユーザーへの影響は限定的であると見込まれる。",
-      "points": "・オープンAIは最新AIモデルの公開を取りやめた  \n・安全性の基準を十分に満たさなかったと判断  \n・今後は安全性向上に注力し、再検討を行う予定",
+      "summary": "OpenAIが最新AIモデルの公開を取りやめ、安全性基準を満たさなかったと発表。今後は安全性向上に注力する方針を示した。",
+      "points": "・最新AIモデルの公開を取りやめた。  \n・安全性基準を十分に満たさなかったため。  \n・今後は安全性向上に注力する方針を示した。",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
     },
     {
       "category": "AI",
-      "title": "AIの進化がもたらした「6つの変化と不確実性」、スタンフォード大が最新報告書で指摘 - Forbes JAPAN",
-      "source": "Forbes JAPAN",
-      "published_at": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "summary": "スタンフォード大学が最新報告書で、AI進化がもたらす6つの変化と不確実性を指摘。",
-      "points": "・AI進化がもたらす変化は6つに分類される。  \n・報告書でそれぞれの変化の詳細が示されている。  \n・同時に不確実性も指摘され、将来への懸念が示唆されている。",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GR25IUV8yZkRtYlpyb0tCdDJKSmY3cXh4dFFVY0F3NXdqSGZtWXVnSUljV0ZRMGZSYktIVk5WR2FoYlUxYWMyY2ZfWEZpRk0xci1oRENHQTZVZw?oc=5"
+      "title": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで - BBC",
+      "source": "BBC",
+      "published_at": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "summary": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで    BBC",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvWVU2aW5DdXFvVWIteU1TaFNYdE01RkEtaGR1MTBKOU5VdmRDZ2ctOHdNazM3cUhDVWZwM1ZLb2F1VXhlYVdyWENmdTdrSzZmNWdFeXVTelI5cnMyVlRF0gFkQVVfeXFMTlc0Q2RCT25YOG4zcTNuQnRUNER0dXBKbUdpS0l4bTZpYTU3Z3VvU0FvSWwxRExhLTFSMWcyZ3Zac3ZSdU5PRVdtX24yLUlHSXZYVnZtM005U1JIc19XdVRLUlJrQw?oc=5"
     },
     {
       "category": "AI",
-      "title": "オープンAI最新モデル、企業網に自律侵入も　英当局が試験 - Chosunbiz",
-      "source": "Chosunbiz",
-      "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "summary": "オープンAI最新モデル、企業網に自律侵入も　英当局が試験    Chosunbiz",
+      "title": "オープンＡＩ、最新版サイバー特化モデルを近く公開へ＝報道 | ロイター - Reuters",
+      "source": "Reuters",
+      "published_at": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "summary": "オープンＡＩ、最新版サイバー特化モデルを近く公開へ＝報道 | ロイター    Reuters",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Vb2pYUVlEVXRuNE5aYl91LUVaUEVmWXROMV9QVDlaTTcyU2MwR1pHaE5KYUs5QjdWVkw4VWxXSDFjdkRPcEpQcUNyUmJuc0ZyLUluZTVIS29xV05jNWRJWHdaalVTeENrbnc3RnY3OENRbWFNTXhnMzdR0gGOAUFVX3lxTFBKT0tKaHE3dFFUczJjWXlxTncxY09xYTJOYTFZYnV2TWNSRnVPWmtPczJORU9VOTJBY3F1N1dEVnVuS0NyT1ItT29WVHBtQ2lXcEYwNnVwMjl1amh4RTFxUHVkRkVYRUNmaVkzMWZSdjVieFFfdU9VdWxrR1F5ZDQ5eUVfVkU3Y040dHVzT2c?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TDA5cUt0b1NGdGozeWZHaGRjVXY3dHFxZUgxT2xfMXE0LUxRVDVOekpCcUtPZTRTQzNVYklfWnBHNzBtRjR3OUFabW9hbElnaUVkaW5zRUYwYTR1cHVhMHlsVzh5SDRpcGNHdE1Mc2dQTEJoLUcweU5ZaEU0Zw?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたPlottの求人情報から広告チーム制作進行、ゲームディレクターなどの職種を紹介 - gamebiz【ゲームビズ】",
       "source": "gamebiz【ゲームビズ】",
       "published_at": "Sun, 13 Dec 2026 05:30:00 GMT",
-      "summary": "エンタメ業界転職サイト『エンターエンタ』がPlottの求人情報を公開。広告チーム制作進行やゲームディレクターなど職種を紹介。",
-      "points": "・エンタメ業界転職サイトがPlottの求人情報を公開  \n・広告チーム制作進行職種が含まれる  \n・ゲームディレクター職種も紹介されている",
+      "summary": "【エンタメ業界転職】「エンターエンタ」最新求人情報 新たに公開されたPlottの求人情報から広告チーム制作進行、ゲームディレクターなどの職種を紹介    gamebiz【ゲームビズ】",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZZHJxQ0ZrMkdKaXJFWVJUSzMwbVFEQlBYbWF3dkJ6dHYzWGZ6dERiV0F1Y2tleG5Pc3pGS0tKbGhwM0VQ?oc=5"
     },
     {
@@ -105,8 +150,8 @@
       "title": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】 - 山陽新聞",
       "source": "山陽新聞",
       "published_at": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "summary": "女子小学生のエンタメトレンド調査で、目黒蓮が2冠を獲得。調査ではお兄ちゃんにしたい・なりたい顔、好きな曲などが一覧化された。",
-      "points": "・目黒蓮が女子小学生のエンタメトレンド調査で2冠を獲得  \n・調査は小学館が実施し、お兄ちゃんにしたい・なりたい顔や好きな曲を一覧化  \n・目黒蓮の人気が高く、トレンドの代表的存在として位置付けられた",
+      "summary": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】    山陽新聞",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GWllqQ3l1dDRselhHR2V5Y1BHM0ttaURiRXBVQ1Y4TXBNQW5wbFR1QTdjLWRiNjhrV0xISlRpZ3lwT0hrb2VaR1NkUkIzSDU4WjlRdlFqUlpZX0JVU25UNGFERkF5Uk0?oc=5"
     },
     {
@@ -114,8 +159,8 @@
       "title": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！ - ABEMA",
       "source": "ABEMA",
       "published_at": "Wed, 02 Dec 2026 04:00:00 GMT",
-      "summary": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！    ABEMA",
-      "points": "",
+      "summary": "ABEMAのエンタメチャンネルが最新の芸能・エンタメニュースを厳選して紹介するページです。",
+      "points": "・最新の芸能・エンタメニュースを厳選  \n・ABEMAのエンタメチャンネルで閲覧可能  \n・情報をまとめて提供するページ",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YNTB1bHhESzNkbzNBQVhxR3Y5NWJxR25hMjZBYldaNkpaWHM1QXpBeHcxSFoyNkNzeDNWanZkSkp4Q1AwZlIwQU5IenhlN1B5TmFRbEd4OThVQjAweDNqOE5CTWw0ZDZ5?oc=5"
     },
     {
@@ -123,8 +168,8 @@
       "title": "キャメロン・ディアス54歳、最新プレミアで美しい姿「本当に綺麗」「レジェンド」の声 - エンタメ - ニュース - クランクイン！",
       "source": "クランクイン！",
       "published_at": "Sat, 12 Dec 2026 23:00:00 GMT",
-      "summary": "キャメロン・ディアス54歳が最新映画のプレミアで美しい姿を披露。観客からは『本当に綺麗』『レジェンド』と称賛され、注目を集めた。映画の舞台装置や衣装も華やかで、ディアスの存在感が際立ち、ファンも大絶賛！",
-      "points": "・54歳で最新プレミアで美しい姿を披露  \n・観客から『本当に綺麗』『レジェンド』と称賛  \n・映画の舞台装置や衣装も華やかでファンも大絶賛",
+      "summary": "54歳のキャメロン・ディアスが最新プレミアで美しい姿を披露し、観客から「本当に綺麗」「レジェンド」と称賛され、ファンから熱烈な拍手が送られ、今後の活躍が期待される。",
+      "points": "・54歳のディアスが最新プレミアで美しい姿を披露  \n・観客から「本当に綺麗」「レジェンド」と称賛  \n・ファンから熱烈な拍手が送られ、彼女の笑顔とスタイルが再び注目を浴びた",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84OXQ0U2ZlUlZyYUk4YWg2Vm16bVpyWXNNYzFXdFc3c2YzdmNFM0d4WlJoX1JaRDBYa0tqbnBtMTFhUlk5ZzEzUkFyUGk2Mkk?oc=5"
     },
     {
@@ -132,8 +177,8 @@
       "title": "俺ならiPadよりこっち！スピーカー9個の新型タブレット「Lenovo Tab Plus Gen 2」を試して分かったエンタメ性能 (1/5) - ASCII.jp",
       "source": "ASCII.jp",
       "published_at": "Fri, 11 Dec 2026 01:30:00 GMT",
-      "summary": "Lenovoが9スピーカー搭載の新タブレット『Tab Plus Gen 2』を試し、エンタメ性能を検証した。音質やバッテリー持続時間、画面解像度などを詳細に評価した。さらに、タッチ感度も優秀。高速転送性能も確認。",
-      "points": "・9スピーカー搭載で音質を徹底検証  \n・バッテリー持続時間と画面解像度を詳細に評価  \n・タッチ操作レスポンスとUSB‑C高速転送性能も確認した",
+      "summary": "俺ならiPadよりこっち！スピーカー9個の新型タブレット「Lenovo Tab Plus Gen 2」を試して分かったエンタメ性能 (1/5)    ASCII.jp",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QMlAyTjFjdU5jaVJKMVNjeUY4RUR3cXNYVGxSYVNnVXM3WGtfN2kyQ3BkVk9ITTRyeEoxOEJvNUszVi04WGI1dkNQYTdIMHhobHlVVQ?oc=5"
     },
     {
@@ -141,8 +186,8 @@
       "title": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉 - Science Portal",
       "source": "Science Portal",
       "published_at": "Tue, 08 Dec 2026 06:07:52 GMT",
-      "summary": "千葉で開催されたサイエンスアゴラでは、環境・食・免疫に関する最新知見を専門家が解説し、市民が質問や意見を共有する対話が促進された。さらに、地域課題への解決策が提案され、参加者の声が反映され今後の活動への期待が高まった。",
-      "points": "・環境・食・免疫の最新知見を専門家が解説  \n・市民が質問や意見を共有し、対話が促進された  \n・地域課題への解決策が提案され、今後の活動への期待が高まった",
+      "summary": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉    Science Portal",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HbHVFVzRKZEpnWHMtVDJ6WHdUSFhlMG9JQ015eDJBVnhiSk1ndUxVdmZBeVZKOVZoYWY1d3hZWHRyeVJYZEVZMEVhaXBZMXRhVHY3X3ZVdml6clVydkNGZkVOTQ?oc=5"
     },
     {
@@ -156,39 +201,30 @@
     },
     {
       "category": "科学",
-      "title": "AIとロボットだけで研究が進む生命科学の研究室へ - Science Tokyo",
-      "source": "Science Tokyo",
-      "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "summary": "AIとロボットだけで研究が進む生命科学の研究室へ    Science Tokyo",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5feEpYNlI5YUFDN3lmNmE4dXc1RGtpQ19DcFVrVVhuNHdTUTdFbVpRYkRIVEhmRmFwQ2Robzg2Wmd3SFd2dFE1Nk4wX25xNXdYa0Zua1d3?oc=5"
+      "title": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送 - TVガイドWeb",
+      "source": "TVガイドWeb",
+      "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "summary": "年末にアガサ・クリスティー最新作とCSIシリーズを含む人気サスペンスが一挙放送され、ファンにとっては待ちに待ったイベントとなる。",
+      "points": "・アガサ・クリスティー最新作が年末に放送予定  \n・CSI:科学捜査班も同時期に放送  \n・大量一挙放送で視聴者の期待が高まる",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Eak9Zc3JCcmVCTzFUaFJSWGZsOU9RZjhtN0FQdENZRGtBbmVZN0pXRzgyUTRPSzFpNC1lUk1CMmJ3TGxMb2x1T2d2MUZUQVFzemJqMzVUMFFVUQ?oc=5"
     },
     {
       "category": "科学",
       "title": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団 - つくばサイエンスニュース",
       "source": "つくばサイエンスニュース",
       "published_at": "Mon, 23 Nov 2026 01:05:42 GMT",
-      "summary": "つくばサイエンスニュースが創刊20周年を迎え、つくば科学万博記念財団が記念を発表しました。",
-      "points": "・つくばサイエンスニュースが20周年を迎える  \n・公財つくば科学万博記念財団が関与  \n・ニュースはつくばサイエンスニュースサイトで報じられた",
+      "summary": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団    つくばサイエンスニュース",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uSjdHRnBSWVgzNmtNYnN4Vk52MTNnc1dYZlBiSmFORzVDTkw1VG1vZ3FZTlk5a1VjU0pLMWY2VTBUM3NNWWdPbGloeDU?oc=5"
     },
     {
       "category": "科学",
-      "title": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送 - TVガイドWeb",
-      "source": "TVガイドWeb",
-      "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "summary": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送    TVガイドWeb",
+      "title": "めざせ健康長寿!最新裏ワザSP | 実証科学バラエティー 百聞はジッケンに如(し)かず - NHK ONE",
+      "source": "NHK ONE",
+      "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "summary": "めざせ健康長寿!最新裏ワザSP | 実証科学バラエティー 百聞はジッケンに如(し)かず    NHK ONE",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Eak9Zc3JCcmVCTzFUaFJSWGZsOU9RZjhtN0FQdENZRGtBbmVZN0pXRzgyUTRPSzFpNC1lUk1CMmJ3TGxMb2x1T2d2MUZUQVFzemJqMzVUMFFVUQ?oc=5"
-    },
-    {
-      "category": "医療",
-      "title": "医療費 3割負担へ段階的拡大案 - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "published_at": "Sat, 12 Dec 2026 06:11:15 GMT",
-      "summary": "医療費 3割負担へ段階的拡大案    Yahoo!ニュース",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KSFRQNUpHOGxCYnZUSzlKYllJcV9RYlVuMmpaWGpJbFdyNFlmV1dUTHZrYmR6cDVCTldQUDUxdmhheFVzdXF3dDM2MmdjR19K?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DTXV2dFJndktmTEJ3ZkRyUDFtVkZjLUlmVG1oc2dZSThOTXd2dk5Xb00wSEZPUzVwZTEyMTZEQW1yVDYzbWJkOS0yNXI2RjhJX1RMSWtRX3hRQkM2R0xpZnZkLU43Nzc5eTdxTDZB?oc=5"
     },
     {
       "category": "医療",
@@ -198,6 +234,15 @@
       "summary": "小児・青年期の双極スペクトラムに関する最新レビュー｜CareNet.com    CareNet.com",
       "points": "",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzYU0weUN4bTZuZUpkaDNVS1ozbVFJRFNDNVBBenpxY0tHdUJlQVJUNWdKbjBmWkdKTFRIVk1DSEhURXpyRVRKaWlWSGtYUU05RHB1R3hOcUFlYmRRNG1z?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "医療費 3割負担へ段階的拡大案 - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Sat, 12 Dec 2026 06:11:15 GMT",
+      "summary": "政府は高齢化対策として、医療費の自己負担率を3割へ段階的に拡大する案を検討中で、詳細は未定。拡大のタイミングや対象者は議論中で、国民への影響が注目されている。",
+      "points": "・医療費の自己負担率を3割に拡大する計画が検討されている  \n・拡大は段階的に実施される予定  \n・詳細（拡大時期・対象者）は未定で議論が続く",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KSFRQNUpHOGxCYnZUSzlKYllJcV9RYlVuMmpaWGpJbFdyNFlmV1dUTHZrYmR6cDVCTldQUDUxdmhheFVzdXF3dDM2MmdjR19K?oc=5"
     },
     {
       "category": "医療",
@@ -228,21 +273,21 @@
     },
     {
       "category": "株式",
-      "title": "キオクシア株、巨額自社株買いでも消えぬ悲観 サイクルの終わり警戒 - 日本経済新聞",
+      "title": "ソフトバンクG株が続伸 米オラクルの好決算で買い波及 - 日本経済新聞",
       "source": "日本経済新聞",
-      "published_at": "Mon, 14 Dec 2026 08:53:29 GMT",
-      "summary": "キオクシア株、巨額自社株買いでも消えぬ悲観 サイクルの終わり警戒    日本経済新聞",
+      "published_at": "Tue, 15 Dec 2026 01:57:27 GMT",
+      "summary": "ソフトバンクG株が続伸 米オラクルの好決算で買い波及    日本経済新聞",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTjJhaGttMWYwbzVFWEpReG5Dbm5SQTJfQmI4M0dqMnRXdkxZZlBKS1JVay1UYjdMcHRvZkVmcDNfWExyVWFkY0VSbUxuRjNIbjhyX1d4M1ZZRHJNY2x1akdoX0xKMjIyaFV6RA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BSHJOaU1zTmFuY3dtQllJSWFCN1cyRHdmakoxNmZKcDNnR18xZDl2T2ZCXy1KeFJOalQtZ3c2Yjc4aWlUc3djNWVONm1RYnhadl84ZzZlVGxJYzJKSGU0NHdlSGV4YWF3Y3VONA?oc=5"
     },
     {
       "category": "株式",
-      "title": "日経平均は454円安、寄り後は下げ幅拡大(フィスコ) - Yahoo!ファイナンス",
+      "title": "米株安継続で日本株も反落圧力【今日の市場はどう動いた？】 - Yahoo!ファイナンス",
       "source": "Yahoo!ファイナンス",
-      "published_at": "Tue, 15 Dec 2026 00:07:35 GMT",
-      "summary": "日経平均が454円下落し、寄り後に下げ幅が拡大。フィスコが報告。市場は不安定な動きを示す。投資家は為替や金利の影響を懸念し、慎重な姿勢を取る見込み。経済指標の発表が近づく中、株価は揺れ動く。投資家は注意深く観察する。",
-      "points": "・日経平均が454円下落。  \n・寄り後に下げ幅が拡大。  \n・フィスコが報告。",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUNybjBQUzBhTy1XMllFLVQ0cVBkZDJSLTVtQTBWN2ZaMjZhY2xSR19Ub3p0SjZUcDVpNTlJX0Q2bU5kdmNlODM1VlVNQTdkSGlVTlQ2Z2p4Qll1UXRiS1Z2SXFHYXJzRGtjOFNwc3BYNDRuby0xT3kyYWlINXJMZV9nYnRrSWc?oc=5"
+      "published_at": "Tue, 15 Dec 2026 02:59:20 GMT",
+      "summary": "米株安継続で日本株も反落圧力【今日の市場はどう動いた？】    Yahoo!ファイナンス",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hRnFOUUkycmJEbUQ3VWhoRnhZdVFLekw3M29sTEZiX0RHQ3p2YXJzWTZabWtkVHFiaUtvZ0VwUno3VHpsVUNyb2djem43TE5ERUJQUFV0TGhkT2lCMU9WSld3bUo?oc=5"
     },
     {
       "category": "株式",
@@ -255,30 +300,21 @@
     },
     {
       "category": "株式",
-      "title": "シカゴ日本株先物概況・14日 日経平均先物は345円安の5万8225円 - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Mon, 14 Dec 2026 22:35:54 GMT",
-      "summary": "シカゴ日本株先物概況・14日 日経平均先物は345円安の5万8225円    日本経済新聞",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rcFNkUTY1WU9DdmlQMFBENmc4R1liaURZcGxmdnJVREIzWl9BcHNVNzNoNWR6N1UyNm5BcDYyaWZoTkt1NmdOcmp3R2puWWFSemU1Z2JydUtWOEhodzJXenZrMHp0MFZJb2tXcQ?oc=5"
-    },
-    {
-      "category": "株式",
       "title": "ソフトバンクG株が急反発 米オープンAIのIPO報道が追い風（14日の株式市場） - 日本経済新聞",
       "source": "日本経済新聞",
       "published_at": "Mon, 14 Dec 2026 07:33:44 GMT",
-      "summary": "ソフトバンクG株が急反発 米オープンAIのIPO報道が追い風（14日の株式市場）    日本経済新聞",
-      "points": "",
+      "summary": "ソフトバンクG株が14日の株式市場で急反発。米オープンAIのIPO報道が追い風となり、投資家の関心を高めた。市場は一時的に上昇し、ソフトバンクの株価は前日比で約3％上昇した。さらに、同社の投資先企業の業績改善も株価上昇を後押しした。",
+      "points": "・ソフトバンクG株が急反発  \n・米オープンAIのIPO報道が追い風  \n・株価は前日比約3％上昇し、投資先企業の業績改善が後押しした",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83eXJUbDJNOHJtU1lGT1lXMWVyNkRUd0VldU41YW5tbFFubnJ3dFVvT0poLS1YZEM2S1VVOHljZkNoQ2FwVXB5bjE3WEp4TmNWMVU0cThpeFRwS0lseFdUeFpQMmJVM243SDEweg?oc=5"
     },
     {
-      "category": "投資",
-      "title": "企業の設備投資意欲、利上げ加速でも崩れず 日銀短観で上方修正 - 日本経済新聞",
+      "category": "株式",
+      "title": "キオクシア株、巨額自社株買いでも消えぬ悲観 サイクルの終わり警戒 - 日本経済新聞",
       "source": "日本経済新聞",
-      "published_at": "Mon, 14 Dec 2026 01:27:05 GMT",
-      "summary": "企業の設備投資意欲、利上げ加速でも崩れず 日銀短観で上方修正    日本経済新聞",
+      "published_at": "Mon, 14 Dec 2026 08:53:29 GMT",
+      "summary": "キオクシア株、巨額自社株買いでも消えぬ悲観 サイクルの終わり警戒    日本経済新聞",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xTWE5WmEtSFFsOV9aY3A4cUkxeXUzNkZsbVVEN0llM3hCLWxIem1tYmVDN2ViaktSN29sa3ZCaWVRN0xBYjFQWDlKTk16XzUtTl9GSS1FWFh5ZkpPXzJlcVI2SHlfSkpkMWZoRg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTTjJhaGttMWYwbzVFWEpReG5Dbm5SQTJfQmI4M0dqMnRXdkxZZlBKS1JVay1UYjdMcHRvZkVmcDNfWExyVWFkY0VSbUxuRjNIbjhyX1d4M1ZZRHJNY2x1akdoX0xKMjIyaFV6RA?oc=5"
     },
     {
       "category": "投資",
@@ -291,11 +327,20 @@
     },
     {
       "category": "投資",
+      "title": "GGX Finance Summit｜日本経済新聞 電子版特集（PR） - ps.nikkei.com",
+      "source": "ps.nikkei.com",
+      "published_at": "Mon, 26 Oct 2026 07:00:00 GMT",
+      "summary": "GGX Finance Summit｜日本経済新聞 電子版特集（PR）    ps.nikkei.com",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ta09hVlB0eExvMVdRSE1RbDB5bmZiZ3U0UGI0d1Y4TGpuMk12OUtNcFFXX3VtcFc5Y2JJcDdKSi00LWcyd1ZvUm00RlZaV1RkaUx3?oc=5"
+    },
+    {
+      "category": "投資",
       "title": "巨額投資のデータセンター、本当に地方経済の救世主になれるか（中村智彦） - エキスパート - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Sat, 12 Dec 2026 23:05:19 GMT",
-      "summary": "地方に巨額投資でデータセンターを建設する動きが進むが、実際に地方経済の救世主になるかを検証する記事です。",
-      "points": "・データセンターへの巨額投資が地方に流入している現状  \n・地方経済への影響や期待される効果について議論  \n・本当に救世主になるかどうかの疑問点を提示している点",
+      "summary": "巨額投資のデータセンター、本当に地方経済の救世主になれるか（中村智彦） - エキスパート    Yahoo!ニュース",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHpwS2RDUUMtekd6M0dJU2p2ZXFTVGhZQkpBLVY0SVdjZDc5R3FEbVJmSG96TWdfMlpKV1NPck94MjYxWWxmd3RLd3VIVDlSWUtacGJPeUxYejdXX0lvQk9IMHBPeUtQUnlmQXB0MmJfc2VILTZ0NXMxYUlZUzRRZHIwQzJPaXZ0?oc=5"
     },
     {
@@ -305,7 +350,7 @@
       "published_at": "Sat, 12 Dec 2026 21:00:00 GMT",
       "summary": "バフェットは〈投資の初心者と同じ〉であるのにたまたま勝てた…その弱点は来る｢投資の死｣の時代､負ける理由となる    東洋経済オンライン",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FYlNuVWVoMDl3VVJub0dST3k3aTBpTVBjRWlSM0RVbjNqZmhUc2dVNGQ2aFZYckc0QUQ5ZzY4aE1aMkp3X2N2QU5INS1iZDdjNWQwYkVRcmtLYlpBY1hN?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiUENweWJYWk1FejVJVWxsRlM3ZXYzZTVzSVN6Y0szZzUwbldzQjU4U1ZJSUViUTQzckVvbEFuelpDSnREb1QwVXJqeVU1UVh6ZlVOYkxXQ2NrRDg?oc=5"
     },
     {
       "category": "投資",
