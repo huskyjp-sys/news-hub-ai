@@ -1,67 +1,76 @@
 {
-  "updated_at": "2026-12-19T04:01:53.039747+00:00",
+  "updated_at": "2026-12-19T11:40:06.149027+00:00",
   "articles": [
-    {
-      "category": "国内",
-      "title": "日経平均株価の指数情報・推移 - Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "published_at": "Thu, 01 Jan 1970 00:00:00 GMT",
-      "summary": "日経平均株価の指数情報・推移をYahoo!ファイナンスで確認できる。最新株価データ、過去の推移、チャート表示などを提供しており、さらに時系列データのダウンロードや比較機能も備えて投資判断に役立つ。",
-      "points": "・日経平均株価の指数情報・推移を閲覧できる  \n・最新株価データと過去の推移をチャートで表示  \n・データダウンロードや比較機能が利用可能",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5"
-    },
     {
       "category": "国内",
       "title": "２０２６年日本の主なニュース…あなたが選ぶ１０大ニュース - 読売新聞",
       "source": "読売新聞",
       "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "読売新聞が2026年の主なニュースを読者投票で選んだ10大ニュースを紹介し、社会・経済・政治・文化など多岐にわたるトピックを網羅している。",
-      "points": "・読者投票で選定された10項目  \n・2026年の主要ニュースをまとめた一覧  \n・社会・経済・政治・文化など幅広い分野を網羅している",
+      "summary": "読売新聞が2026年の日本の主なニュースを10件に絞り、読者が選んだ内容を紹介する記事です。",
+      "points": "・2026年の主要ニュースをまとめている。  \n・読者投票で選ばれた10件を掲載。  \n・読売新聞の視点で解説されている。",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQ00tV3RQSlpLdURYZklBdUliMXd6QVMzOGd2ZWVxLXZEZHREVmpwbXdSUWpuWmZxWmk0QTZHY21Zalp2OWZ5cG9YT2Y1MTdFNFlrVlRLVG5FVHFmN3Z5OEp3ZUQxcF83ZzJNeFNSZ3VDdw?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "レクサス初の3列シートBEV「TZ」日本国内で発売。1250万円からで航続距離は最長707km（WEB CARTOP） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Thu, 17 Dec 2026 12:10:45 GMT",
+      "summary": "レクサス初の3列シートBEV「TZ」日本国内で発売。1250万円からで航続距離は最長707km（WEB CARTOP）    Yahoo!ニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IR0lkQk9kZ1Q0dFphYjlkZ3JQZWpoMWNSY2xwQmZuYWVjU19ZRlo2WFBnSGtKWGd4QXNrLWZtUHJoYm02NGpVQ2ZWUUJqeEthTlJZRjBKdnB6N3F2d0xGVTdJSC1vRVVDeFFHZ1hZa2FPaUJDRjJ4U01Oa2FPNGM?oc=5"
     },
     {
       "category": "国内",
       "title": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース - MONOist",
       "source": "MONOist",
       "published_at": "Fri, 11 Dec 2026 01:00:00 GMT",
-      "summary": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース    MONOist",
-      "points": "",
+      "summary": "IFSが日本市場向け専用クラウドを発表し、産業用AIデータを国内で保護する。データ安全性と法規制遵守が強化され、既存IFSソリューションと統合可能で、導入は2024年から開始予定。",
+      "points": "・IFSが日本市場専用クラウドを発表  \n・産業用AIデータを国内で保護し、データ安全性と法規制遵守を強化  \n・既存IFSソリューションと統合可能で、2024年から導入予定",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNWtMY1JVbjJhYnBVTUU5VzF4VVdEN3BRRWhiV2xoMGJ2ZjM1NWJySGI5NzZXYlRrUVdDUlRFdTlVa21LdWtLSENPMXRkZ0tWVDN3YjZLVGJPd1lqcFNvU1E3Q19GMVVxcU1XMkkwWQ?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "アステラス、AML薬「オヌレグ」の国内権利取得／日本新薬、ナノスコープと網膜ジストロフィー薬の販売提携 など｜製薬業界きょうのニュースまとめ読み（2026年11月24日） - Answers（アンサーズ）",
+      "source": "Answers（アンサーズ）",
+      "published_at": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "summary": "アステラス、AML薬「オヌレグ」の国内権利取得／日本新薬、ナノスコープと網膜ジストロフィー薬の販売提携 など｜製薬業界きょうのニュースまとめ読み（2026年11月24日）    Answers（アンサーズ）",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIWmROVWJSSFFNOGZva3EzM2pTRU9WUG1iWHlNY1FqcnlqOHExVm1fYzVhQnlQekZVdExLd1VmSElvald0Q2VmWFNvdDhpR25leWlpTHR0NA?oc=5"
     },
     {
       "category": "国内",
       "title": "ベルギー発のショコラブランド「プラリベル」が遠鉄百貨店に登場！ドーナツやアイスをかたどったかわいいチョコも 1月20日から 日本国内に常設店なし（テレビ静岡NEWS） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Fri, 18 Dec 2026 03:00:01 GMT",
-      "summary": "ベルギー発のショコラブランド「プラリベル」が遠鉄百貨店に1月20日から登場。ドーナツやアイスを模したかわいいチョコが販売されるが、日本国内に常設店はない。",
-      "points": "・ベルギー発のショコラブランド「プラリベル」が遠鉄百貨店に1月20日から登場。  \n・ドーナツやアイスを模したかわいいチョコレートが販売される。  \n・日本国内には常設店がなく、遠鉄百貨店限定の販売となる。",
+      "summary": "ベルギー発のショコラブランド『プラリベル』が1月20日から遠鉄百貨店に登場。ドーナツやアイスを模したかわいいチョコが販売されるが、国内に常設店はない。",
+      "points": "・プラリベルが遠鉄百貨店に1月20日から登場  \n・ドーナツやアイスをかたどったかわいいチョコが販売  \n・日本国内に常設店はない",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96aHA2U0dqem5qY25JOXg5cWJfSzZTNG5Nd1pSSV9XbkVFNWNYYlQ3c1V0ZHc3YTBYSGdWVmU5UDFzY3FqVFkzdVJmZUdyQ3Z6R3ZhMmNaZ1VLY2U0ZWF0X3ZZcWJWZEN1WWFYSHdld2t5dUNhaVpCNzF2RzRnZG8?oc=5"
-    },
-    {
-      "category": "国内",
-      "title": "日本の3大メガバンク（MUFG・SMBC・みずほ）、国内初のステーブルコイン取引業者へ 承認が間近に - NEXTMONEY",
-      "source": "NEXTMONEY",
-      "published_at": "Fri, 18 Dec 2026 04:01:43 GMT",
-      "summary": "日本の3大メガバンク（MUFG・SMBC・みずほ）が、国内初のステーブルコイン取引業者への承認が間近に迫っていることを報じるNEXTMONEY。",
-      "points": "・MUFG・SMBC・みずほが対象の取引業者  \n・国内初のステーブルコイン取引業者への承認が近づいている  \n・NEXTMONEYがその情報を報じた。",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5GTk9wTldpLThCbzlSb2xMRTZmRnZtY2hsV3h1NVNpRzdXQ3RDekRnTi10QmktU2lGcmVuR2piM1U3ZjA?oc=5"
     },
     {
       "category": "テクノロジー",
       "title": "博士は今日も嫉妬する～人生が楽しくなる最新テクノロジー～ - TVer",
       "source": "TVer",
       "published_at": "Thu, 17 Dec 2026 10:04:44 GMT",
-      "summary": "TVerで放送される「博士は今日も嫉妬する～人生が楽しくなる最新テクノロジー～」は、博士が最新テクノロジーを紹介し、視聴者に楽しい生活のヒントを提供",
-      "points": "",
+      "summary": "博士は今日も嫉妬する～人生が楽しくなる最新テクノロジー～は、TVerで配信されるエンタメ番組で、最新テクノロジーを紹介しながら、博士が日常の小さな嫉妬を語ります。毎回の放送で",
+      "points": "・タイトルに「博士は今日も嫉妬する」とあり、毎回の放送で博士の嫉妬がテーマになる  \n・「人生が楽しくなる最新テクノロジー」と題され、最新技術の紹介が主題  \n・TVerで配信されるため、視聴者はオンラインで視聴可能な番組である",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rV1ZoR3JkeEJsTTBwdW8yX3NxYk03UlF5b01heGVNVm01cTl0enlfWDVZTVZLOEZXX1J3VGxGV1hfbVYtY2hJY3c2SDV2QQ?oc=5"
+    },
+    {
+      "category": "テクノロジー",
+      "title": "空気を味方につける新発想。ザ・ノース・フェイスの最新テクノロジーを駆使した、ハイエンドなベスト2型が登場。 - ニコニコニュース",
+      "source": "ニコニコニュース",
+      "published_at": "Sat, 19 Dec 2026 11:03:18 GMT",
+      "summary": "空気を味方につける新発想。ザ・ノース・フェイスの最新テクノロジーを駆使した、ハイエンドなベスト2型が登場。    ニコニコニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBURDZIQkNnQjJMZnR3RUNLakYwaXhUeTZzb3RfbEQ0U2ZQWndWQW1Xb3pETl9PMXVuUTlHR0Znc3pnREpudHl3dDlrTmZSMWJoSmRiZXU0ajRRVUVfVHlEUVlya0MwRkJEazJ5Uk12eWhNUXo2WE55NnU2aw?oc=5"
     },
     {
       "category": "テクノロジー",
       "title": "最新テクノロジーによるリスクマネジメント - リスク対策.com",
       "source": "リスク対策.com",
       "published_at": "Wed, 16 Dec 2026 01:51:16 GMT",
-      "summary": "最新テクノロジーによるリスクマネジメント    リスク対策.com",
-      "points": "",
+      "summary": "最新テクノロジーによるリスクマネジメントの重要性と実践方法を、リスク対策.comが解説する記事です。最新テクノロジーによるリスクマネジメントの概要を紹介しています。",
+      "points": "・最新テクノロジーを活用したリスクマネジメントの重要性を解説  \n・実践的なリスク対策方法を紹介  \n・リスク対策.comの専門的視点を提供",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LT1lMaDV6TUZCdThrZ09wRXl2Y0UzcWxFYXVObG1VNThhM0pzUUlsNl83a1BXdDJQemlZaEdLd1dtY0VvOUZJT0JHdzFXZHJCeU9aeFlSSk5GMV9Kcmc?oc=5"
     },
     {
@@ -69,8 +78,8 @@
       "title": "韓国の核融合炉が新記録、テクノロジー最新ニュース - World Economic Forum",
       "source": "World Economic Forum",
       "published_at": "Tue, 20 Oct 2026 04:38:32 GMT",
-      "summary": "韓国の核融合炉が新記録を達成し、世界経済フォーラムで報じられた。これにより、クリーンエネルギーの実用化への期待が高まった。",
-      "points": "・韓国の核融合炉が新記録を達成  \n・世界経済フォーラムで注目された最新テクノロジーとして報じられた  \n・クリーンエネルギーの実用化への期待が高まった",
+      "summary": "韓国の核融合炉が新記録、テクノロジー最新ニュース    World Economic Forum",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVFEdVNkMDA4azJOdzZDRk4wQ191d1Rjbm9fV2tGRHl2bTlaOXd2eC0wMG9JTVhFZS1lVHB5UWN5YmtzZjBTZFl3S1pVMTZIYnM0WDMtM3luY09qVUdDN3AwdExQNkQ4SXRDeTV2ck0zcTBkLXhuQldoSmNNRnMxRXJsX2w2UEhIWGVLQ3E3Z0NEMjFrcXZsRUpYcjlPcVFPWDJN?oc=5"
     },
     {
@@ -78,26 +87,17 @@
       "title": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた (ギズモード・ジャパン) - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Sat, 12 Dec 2026 03:45:52 GMT",
-      "summary": "20年前に登場したダウン搭載ブーティーが、最新テクノロジーを装備して復活したという内容です。",
-      "points": "・20年前のダウン搭載ブーティーが再登場  \n・最新テクノロジーを搭載している  \n・ギズモード・ジャパンが報じたニュースです",
+      "summary": "20年前に登場したダウン搭載ブーツが、最新テクノロジーを装備して復活した。",
+      "points": "・20年前に発売されたダウンブーツが再登場。  \n・最新テクノロジーを搭載し、機能性が向上。  \n・詳細な仕様やデザイン変更は記事に記載なし。",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYTFoMUVRM3gzb25vWEJ1MUNqSkFlSjdlZ2JjNlFMUUFVSkNOTlJ0WlBueURKQy1Vek5RWExMclJIWEtKeFQ5bzFCN056MnhrTFI1dENvQ3JiNmw0ZFN6WTktVjlrUVFiLUVlVUlyR1NJNXZmQTJLNWpqQV9CSTZRUGp3enpiY3BwVVJjNTV3?oc=5"
-    },
-    {
-      "category": "テクノロジー",
-      "title": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた - Gizmodo",
-      "source": "Gizmodo",
-      "published_at": "Sat, 12 Dec 2026 03:00:00 GMT",
-      "summary": "20年前の「ダウン」搭載のブーティー、最新テクノロジーを搭載して帰ってきた    Gizmodo",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMmhNQXR5dnF6djAwMzFKZ3BpeVhtcDlQakN3V0VjZ0p1UU5ZS3FGamJhU0NVOGYxZ0xFeUVXQS1wQjFZZ19RVG5IeHdwNEZfb3psbEIzMzdDSzVETnVCZEY2OFB1MVU5UFNXNTlnMmhFZnZXUXhJNw?oc=5"
     },
     {
       "category": "AI",
       "title": "顧客対応・企業教育の課題を最新ＡＩで解決「第２回 ＡＩ・人工知能 EXPO NEO」出展のお知らせ - Digital PR Platform",
       "source": "Digital PR Platform",
       "published_at": "Thu, 17 Dec 2026 05:00:34 GMT",
-      "summary": "顧客対応・企業教育の課題を最新ＡＩで解決「第２回 ＡＩ・人工知能 EXPO NEO」出展のお知らせ    Digital PR Platform",
-      "points": "",
+      "summary": "Digital PR Platformが第2回AI・人工知能EXPO NEOに出展し、顧客対応・企業教育の課題を最新AIで解決することを発表しました。",
+      "points": "・第2回AI・人工知能EXPO NEOに出展予定  \n・顧客対応と企業教育の課題を最新AIで解決する取り組み  \n・Digital PR Platformがその解決策を展示することを知らせた。",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92UjFFLUtkTHdvRWpPNzRiam1weVpwUUtJNVh3Y29WeXBkWnNpa1E2RW8ybUl2RHdiLWxpZno2S09EUm8?oc=5"
     },
     {
@@ -105,89 +105,89 @@
       "title": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」 - CNN.co.jp",
       "source": "CNN.co.jp",
       "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "summary": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」    CNN.co.jp",
+      "summary": "米オープンAIは最新AIモデルの公開を",
       "points": "",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "AIの進化がもたらした「6つの変化と不確実性」、スタンフォード大が最新報告書で指摘 - Forbes JAPAN",
+      "source": "Forbes JAPAN",
+      "published_at": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "summary": "AIの進化がもたらした「6つの変化と不確実性」、スタンフォード大が最新報告書で指摘    Forbes JAPAN",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GR25IUV8yZkRtYlpyb0tCdDJKSmY3cXh4dFFVY0F3NXdqSGZtWXVnSUljV0ZRMGZSYktIVk5WR2FoYlUxYWMyY2ZfWEZpRk0xci1oRENHQTZVZw?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "中国ムーンショット、最新ＡＩモデルのサイバー攻撃能力を制限（ロイター） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "summary": "中国はムーンショット計画の一環として、最新AIモデルのサイバー攻撃能力を制限する方針を示し、ロイターが報じた。",
+      "points": "・中国がムーンショット計画でAIモデルのサイバー攻撃能力を制限する方針を発表  \n・ロイターがその内容を報じた  \n・具体的な制限方法や対象は未だ明らかにされていない",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mYkJqVlVmTENDcVU1TXc1cUY3OUNfQ0w3NEZBSVVGSHVvTHNDZ3AtQWpSbW9YckY4ZWYwb0ZmNGlzbWNzOUtZNFRzNGxJa2xpOHo2b1E5b3ptOFNuU0NCYWJWclNtU1pqQTExUWhEQlBEYjFDUDF5WktPQVktX2M?oc=5"
     },
     {
       "category": "AI",
       "title": "オープンＡＩ、最新版サイバー特化モデルを近く公開へ＝報道 | ロイター - Reuters",
       "source": "Reuters",
       "published_at": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "summary": "オープンAIがサイバーセキュリティに特化した最新版モデルを近日公開予定で、脅威検知や対策支援を目的とした高度なAIを開発中。さらに、業界標準に合わせた安全性評価も進めていると報じられた。",
-      "points": "・オープンAIがサイバーセキュリティ特化モデルを近日公開予定  \n・モデルは脅威検知・対策支援を目的とした高度なAI  \n・同社は業界標準に合わせた安全性評価を進めている",
+      "summary": "オープンＡＩ、最新版サイバー特化モデルを近く公開へ＝報道 | ロイター    Reuters",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TDA5cUt0b1NGdGozeWZHaGRjVXY3dHFxZUgxT2xfMXE0LUxRVDVOekpCcUtPZTRTQzNVYklfWnBHNzBtRjR3OUFabW9hbElnaUVkaW5zRUYwYTR1cHVhMHlsVzh5SDRpcGNHdE1Mc2dQTEJoLUcweU5ZaEU0Zw?oc=5"
-    },
-    {
-      "category": "AI",
-      "title": "AIがもたらす結果に誰も備えていないと警告、オープンAIの主任サイエンティストがブログで - BBC",
-      "source": "BBC",
-      "published_at": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "summary": "オープンAIの主任サイエンティストがブログで、AIがもたらす結果に誰も備えていないと警告し、社会的影響を懸念しつつ、対策の必要性を訴えた。",
-      "points": "・オープンAIの主任サイエンティストがブログで警告を発表  \n・AIの結果に対して誰も準備ができていないと指摘  \n・社会的影響への懸念と対策の必要性を訴える内容だった",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvWVU2aW5DdXFvVWIteU1TaFNYdE01RkEtaGR1MTBKOU5VdmRDZ2ctOHdNazM3cUhDVWZwM1ZLb2F1VXhlYVdyWENmdTdrSzZmNWdFeXVTelI5cnMyVlRF0gFkQVVfeXFMTlc0Q2RCT25YOG4zcTNuQnRUNER0dXBKbUdpS0l4bTZpYTU3Z3VvU0FvSWwxRExhLTFSMWcyZ3Zac3ZSdU5PRVdtX24yLUlHSXZYVnZtM005U1JIc19XdVRLUlJrQw?oc=5"
-    },
-    {
-      "category": "AI",
-      "title": "米国驚かせた中国新興の最新AI 上海の｢世界大会｣で見せた自信 [AIの時代] - 朝日新聞",
-      "source": "朝日新聞",
-      "published_at": "Mon, 20 Jul 2026 07:00:00 GMT",
-      "summary": "米国を驚かせた中国の新興AIが、上海で開催された世界大会で自信を示し、AIの時代の進展を示したと朝日新聞が報じた。今後の技術革新への期待も高まる。",
-      "points": "・中国の新興AIが米国を驚かせた。  \n・上海で開催された世界大会で自信を示した。  \n・朝日新聞がAIの時代の進展を報じた。",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QdGtIUmtSSktmOEgzY25NNXZzSWVaTjhjRDVYS1ZheGZ6YkRpdnNKT0JkMXowbkhBbXE0VU9wby1vN2VBZ05xcXRlOVYyekFCamZpT1NGVV9ZcElmSm9EM1BNYVQwcGM?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！ - ABEMA",
       "source": "ABEMA",
-      "published_at": "Fri, 18 Dec 2026 05:14:31 GMT",
+      "published_at": "Fri, 18 Dec 2026 04:19:13 GMT",
       "summary": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！    ABEMA",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00SVExckNTd2wtaEJheEYxeW82Y2pPNmlEbmJnRUt1RHFJUXlmcTVTYkJfb3BROVdwbWRvVy1xZm9IbllnWmROUElkdHBuTDdpMThFVFUzcFZ4SFJFR0pwX2dtczNHZW1S?oc=5"
-    },
-    {
-      "category": "エンタメ",
-      "title": "羽生結弦は『エストポリス伝記II』RTA走者だった。世界的フィギュアスケーターは同志に「おれはやったぞ！」と伝えたい - ファミ通",
-      "source": "ファミ通",
-      "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "summary": "羽生結弦が『エストポリス伝記II』のRTA走者だったことを明かし、仲間に「おれはやったぞ！」と伝えたいと語った。",
-      "points": "・羽生結弦はRTA走者だった。  \n・ゲーム『エストポリス伝記II』で活躍。  \n・仲間に「おれはやったぞ！」と伝えたいと語った。",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IbVo4ZWlQbmdmb3RPYlJqMVJsdUp1MkJwT1kxeWdycVBtVjFHbk9IUDBvanRMZVBCWk5LT0tHTl95Q1dhdDBPN05oUmdxNzdpQy1HNUtZWQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BeWdTb1lTbHdIbkNvbnlDczlVN1c5d0pPUHBvYVZtNDV1cDEzZ3drNHFyZDBkcW1EMVFyTmJBT1prbDJIaGlKeXlLeldQN0loSDdTUTJzMUY3c05Db0E1U2pYdXBvWGd0?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "ウチらと世界とエンタメと - NHK",
       "source": "NHK",
       "published_at": "Mon, 14 Dec 2026 08:00:00 GMT",
-      "summary": "ウチらと世界とエンタメと    NHK",
+      "summary": "NHKが放送する番組『ウチら",
       "points": "",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yd0VaakpzRHNIR2lPeHhmQUQ4cmlqUEtQWG9YYmx2X2JNRklFMHZmLXRPbjB1dDRRSGZVd0tfdGFSWkdYRFFEc3lFUQ?oc=5"
-    },
-    {
-      "category": "エンタメ",
-      "title": "テイラー・スウィフト、ブルーのミニドレスで37歳の誕生日パーティー！ 最新の仲良しメンバーが明らかに - クランクイン！",
-      "source": "クランクイン！",
-      "published_at": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "summary": "テイラー・スウィフトが37歳の誕生日パーティーでブルーのミニドレスを着用し、最新の仲良しメンバーが明らかにされた。",
-      "points": "・37歳誕生日パーティーでブルーのミニドレスを着用  \n・最新の仲良しメンバーが明らかに  \n・クランクインが報道内容を発信した",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5valFxeUtzRjZ4TE9VVUdqRFp6M3FhYk9HVmtnS05UbzNXM3RFbU9oRGM5N05KY3ljRG9Tb3VFYnNRQWlHZXFkR1poSVZQOU0?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】 - 山陽新聞",
       "source": "山陽新聞",
       "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "summary": "女子小学生のエンタメトレンド調査で目黒蓮が『お兄ちゃんにしたい・なりたい顔』と『好きな曲』の2冠を獲得。",
-      "points": "・調査は小学館が実施した最新の女子小学生向けエンタメトレンド調査。  \n・目黒蓮が「お兄ちゃんにしたい・なりたい顔」と「好きな曲」の2項目でトップに立った。  \n・記事は山陽新聞で報じられ、調査結果の一覧が掲載されている。",
+      "summary": "女子小学生のエンタメトレンド最新調査結果 目黒蓮が2冠【お兄ちゃんにしたい・なりたい顔・好きな曲など一覧／小学館調べ】    山陽新聞",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GWllqQ3l1dDRselhHR2V5Y1BHM0ttaURiRXBVQ1Y4TXBNQW5wbFR1QTdjLWRiNjhrV0xISlRpZ3lwT0hrb2VaR1NkUkIzSDU4WjlRdlFqUlpZX0JVU25UNGFERkF5Uk0?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "テイラー・スウィフト、ブルーのミニドレスで37歳の誕生日パーティー！ 最新の仲良しメンバーが明らかに - クランクイン！",
+      "source": "クランクイン！",
+      "published_at": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "summary": "テイラー・スウィフトがブルーのミニドレスで37歳の誕生日パーティーを開催。最新の仲良しメンバーが明らかに。彼女は友人たちと楽しい時間を過ごし、特別な瞬間を共有した。彼女の笑顔と音楽が会場を照らし、ファンも大興奮だった。",
+      "points": "・テイラー・スウィフトがブルーのミニドレスで37歳の誕生日パーティーを開催  \n・最新の仲良しメンバーが明らかに  \n・彼女は友人と楽しい時間を過ごし、ファンも大興奮だった",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5valFxeUtzRjZ4TE9VVUdqRFp6M3FhYk9HVmtnS05UbzNXM3RFbU9oRGM5N05KY3ljRG9Tb3VFYnNRQWlHZXFkR1poSVZQOU0?oc=5"
+    },
+    {
+      "category": "エンタメ",
+      "title": "羽生結弦は『エストポリス伝記II』RTA走者だった。世界的フィギュアスケーターは同志に「おれはやったぞ！」と伝えたい - ファミ通",
+      "source": "ファミ通",
+      "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "ファミ通が報じ、世界的フィギュアスケーター羽生結弦が『エストポリス伝記II』でRTA走者として活躍し、同志に「おれはやったぞ！」と自信を示した。",
+      "points": "・羽生結弦は『エストポリス伝記II』でRTA走者だった。  \n・彼は同志に「おれはやったぞ！」と伝えたいと語った。  \n・ファミ通がそのエピソードを報じた。",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IbVo4ZWlQbmdmb3RPYlJqMVJsdUp1MkJwT1kxeWdycVBtVjFHbk9IUDBvanRMZVBCWk5LT0tHTl95Q1dhdDBPN05oUmdxNzdpQy1HNUtZWQ?oc=5"
     },
     {
       "category": "科学",
       "title": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉 - Science Portal",
       "source": "Science Portal",
       "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "summary": "千葉で環境・食・免疫の最新知見を市民と語り合うサイエンスアゴラが開催",
-      "points": "・千葉で開催されるサイエンスアゴラ  \n・環境・食・免疫の最新知見を市民と共有  \n・市民参加型の対話イベント",
+      "summary": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉    Science Portal",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HbHVFVzRKZEpnWHMtVDJ6WHdUSFhlMG9JQ015eDJBVnhiSk1ndUxVdmZBeVZKOVZoYWY1d3hZWHRyeVJYZEVZMEVhaXBZMXRhVHY3X3ZVdml6clVydkNGZkVOTQ?oc=5"
     },
     {
@@ -195,8 +195,8 @@
       "title": "アガサ・クリスティー最新作も「CSI:科学捜査班」も！ 人気サスペンスが年末に大量一挙放送（TVガイドWeb） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "summary": "年末にアガサ・クリスティー最新作やCSI:科学捜査班など人気サスペンスが一挙放送される。各番組はテレビガイドWebで紹介され、視聴者の期待が高まる。さらに、放送スケジュールや視聴率予測も掲載されている。視聴者は各放送の詳細をチェックできる。",
-      "points": "・年末にアガサ・クリスティー最新作とCSI:科学捜査班が一挙放送  \n・テレビガイドWebで放送スケジュールと視聴率予測が掲載  \n・視聴者は詳細情報をチェックできるようになっている",
+      "summary": "年末にアガサ・クリスティー最新作とCSI:科学捜査班を含む人気サスペンス作品が一挙放送される。",
+      "points": "・アガサ・クリスティー最新作が年末放送予定  \n・CSI:科学捜査班も同時に放送  \n・多数の人気サスペンス作品が一挙に放送される予定",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zS21OSU9ZamdaU1VrYmZxMEMzbnJBRUlYZmR4bXc5NVhwYkEybXRYYlc4dDZqV1lzRThzN2tSZFhaMUh0RzU5d2V3RVpCRnpDdkVEN2V4TWVDSE8taklldk5fQWVOZnNfSEZDU09mUG90c1FqaVBLV3lka1haM2c?oc=5"
     },
     {
@@ -204,8 +204,8 @@
       "title": "つくばサイエンスニュースは創刊20周年を迎えました！ ：（公財）つくば科学万博記念財団 - つくばサイエンスニュース",
       "source": "つくばサイエンスニュース",
       "published_at": "Mon, 23 Nov 2026 01:05:42 GMT",
-      "summary": "つくばサイエンスニュースが創刊20周年を迎え、記念の発表が行われました。",
-      "points": "・つくばサイエンスニュースは創刊20周年を迎えた。  \n・公財つくば科学万博記念財団が関与している。  \n・つくばサイエンスニュースという媒体が20年間継続している。",
+      "summary": "つくばサイエンスニュースは創刊20周年を迎え、つくば科学万博記念財団が主催する情報発信を継続しています。",
+      "points": "・創刊20周年を達成  \n・つくば科学万博記念財団が主催  \n・20年間にわたる科学情報発信を継続している",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uSjdHRnBSWVgzNmtNYnN4Vk52MTNnc1dYZlBiSmFORzVDTkw1VG1vZ3FZTlk5a1VjU0pLMWY2VTBUM3NNWWdPbGloeDU?oc=5"
     },
     {
@@ -213,26 +213,26 @@
       "title": "最新の科学世界へ、“赤のミッション” ３代目編集長・板倉龍さん Ｎｅｗｔｏｎ×朝日新聞 - 朝日新聞",
       "source": "朝日新聞",
       "published_at": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "summary": "板倉龍さんが最新科学を紹介し、赤のミッションとNewtonが協力。朝日新聞が特集。科学の未来を探る。読者に新しい知見を提供し、科学への関心を高める。さらに、国際的な研究者との対話も促進。このコラボレーションで科学の壁を越える未来へ進む。",
-      "points": "・板倉龍さんが最新科学を紹介  \n・赤のミッションとNewtonが協力  \n・朝日新聞が特集し、国際的な研究者との対話を促進",
+      "summary": "赤のミッションの3代目編集長・板倉龍氏が、Newtonと朝日新聞の連携を紹介。科学情報の発信力強化を目指し、新たな科学ニュースのフォーマットを提案し、読者へのアクセス向上を図る。共同研究の成果を分かりやすく解説する。",
+      "points": "・赤のミッションの3代目編集長・板倉龍氏が登場  \n・Newtonと朝日新聞の連携で科学情報発信力を強化  \n・共同研究の成果を分かりやすく解説する予定",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13UXFkR2h3TzRMMjZKUmlXdVg5dmcyd2FIN2FuZnBCUlRKd0pqX3podVk1OGlmbmlWVDBYcVVXQkRrLVNHMWpxTUhpYldUYlYzNGJybEVwT1R4bWNM?oc=5"
     },
     {
       "category": "科学",
-      "title": "気候危機について、最新の科学は何を示しているのでしょうか？ - World Economic Forum",
+      "title": "COVID-19：テストステロンとヒドロキシクロロキンの最新科学 - World Economic Forum",
       "source": "World Economic Forum",
-      "published_at": "Thu, 29 Oct 2026 14:01:14 GMT",
-      "summary": "最新の科学が示す気候危機の現状と対策を解説する記事。科学的根拠に基づき、温室効果ガス排出削減の必要性と実践的アプローチを紹介。さらに、国際協力の重要性と政策提言も取り上げ、読者に行動を促すメッセージ含む。",
-      "points": "・最新の科学が示す気候危機の現状  \n・対策と実践的アプローチ  \n・国際協力と政策提言",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VTkxYeXpUcDZSRVM2NGRUN0JKQWZxU2hWUWM5dmFsaUZHUnB1STFVdlBBUnFGMGMzTjNTU2ZsclBGeGpHVUQ0NHF5X2QycW12TS1mem1kTEVnUUxlbWphcjA1RWhUOHFNQmpCUA?oc=5"
+      "published_at": "Thu, 29 Oct 2026 08:55:49 GMT",
+      "summary": "COVID-19：テストステロンとヒドロキシクロロキンの最新科学    World Economic Forum",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYWdjOUFtQlQ0bDZfcjJ2a0ptelI4aVhvQzdHbWNCRGRhVFV1Y2ZkMmhVRk5ka3BsUURuc0QzMXRHcXYzSTVBTWhwck5ubmVQV2xrSjNLeVhodDZEZVFES0NPYjEyZkMwZFZfVjQxSTBIYTVxSU9RMGpLNUo4d1hlMUpxcDYwYy00VU1kU1huc0s2U25UOWdkZDYxOWZyVUFvMWVTRUd3ZElzN0ttTjlWVm5vZng2alZoNmtkdlZrZ3NWdFY3SGxicWk2dE11SlRwNVJGbW1kNVU1SWFJNzZFLXRZWi02dXgtWTZJ?oc=5"
     },
     {
       "category": "医療",
       "title": "再生医療の産業化、神戸で最新の取り組み紹介 産官学の関係者ら70人参加|経済ニュース - 神戸新聞",
       "source": "神戸新聞",
       "published_at": "Wed, 16 Dec 2026 20:10:00 GMT",
-      "summary": "再生医療の産業化、神戸で最新の取り組み紹介 産官学の関係者ら70人参加|経済ニュース    神戸新聞",
-      "points": "",
+      "summary": "神戸で再生医療産業化を推進する最新取り組みが紹介され、産官学の70人が参加した。イベントでは技術動向や協働の可能性、商業化ロードマップ、投資機会、規制緩和の方向性について説明・意見交換が行われた。",
+      "points": "・神戸で再生医療産業化を推進する最新取り組みが紹介された。  \n・産官学の70人が参加し、技術動向や協働の可能性が議論された。  \n・商業化ロードマップや投資機会、規制緩和の方向性についても説明・意見交換が行われた。",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DMHlocnlUY2xHbTR4M0RSTTB3LXdfcFI5dXdIalppd1dRN3ZwS1haYWxrU3pPTm5nOVdoLVVRMWZUTFdyWmxJWEFKQXJHWDRMWS1Kbnl4d0RsSDYxcm5feFllU1M5Nmp3Nm1WNjZn?oc=5"
     },
     {
@@ -249,8 +249,8 @@
       "title": "医療、年金、給付金で損しない！ 最新制度と賢い手続きのすべて - 宝島チャンネル",
       "source": "宝島チャンネル",
       "published_at": "Fri, 07 Aug 2026 02:16:24 GMT",
-      "summary": "医療、年金、給付金で損しない！ 最新制度と賢い手続きのすべて    宝島チャンネル",
-      "points": "",
+      "summary": "医療・年金・給付金の最新制度と賢い手続き方法を紹介。損を防ぐポイントを解説。",
+      "points": "・医療費の最新制度を把握し、適切に申請する。  \n・年金受給条件と手続きのポイントを解説。  \n・各種給付金の申請方法と注意点を紹介。",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91U0ZxZkJSVy1PemQ0SllvYVhMdklDWjRZdE5iWVlfeUExZkUyU0ZzOTJIQnBHQUFEZl9TanQwYlppeVdvR3E5QVN4MjAzWlJpSDZEZzk0TU8?oc=5"
     },
     {
@@ -273,12 +273,21 @@
     },
     {
       "category": "株式",
-      "title": "AI相場「逆転現象」にらむ 過少と過剰のはざま、日本に機会も - 日本経済新聞",
+      "title": "世界に追いつき追い越せ、日本の勝ち筋「フィジカルAI」関連株リスト ＜株探トップ特集＞(株探ニュース) - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Sat, 19 Dec 2026 10:30:29 GMT",
+      "summary": "日本のフィジカルAI関連株を紹介し、世界に追いつき追い越す投資戦略を提示する株探トップ特集です。",
+      "points": "・フィジカルAIが日本の勝ち筋として注目されている  \n・具体的な関連株リストを掲載し投資家に情報提供  \n・世界市場での競争優位を目指す戦略を提案している",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGRwcmg0aWpyZ1JtN21ndnNtM2NlbGZvaTI1QXdGS1ZvbHBpUzNXWXZXVHJSdXRZRW1mbVBjRFVmVkZsbkljYVlqanlxWnVDcERrWXhtM1I0TzJZX0JtQ2VUWjdvWkJVNGpHNThHbTBaeE1QTVNJNnFKUGNDQzFrbXA3QjBGVFU?oc=5"
+    },
+    {
+      "category": "株式",
+      "title": "アドテスト株続伸 米エヌビディア11%高を好感（18日の株式市場） - 日本経済新聞",
       "source": "日本経済新聞",
-      "published_at": "Fri, 18 Dec 2026 09:07:36 GMT",
-      "summary": "AI相場「逆転現象」にらむ 過少と過剰のはざま、日本に機会も    日本経済新聞",
+      "published_at": "Fri, 18 Dec 2026 07:30:00 GMT",
+      "summary": "アドテスト株続伸 米エヌビディア11%高を好感（18日の株式市場）    日本経済新聞",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZTRQeUMzRFFMUFU2cnlHWnB1MkdLNS04VTVyck1Da1dLS1VRWERwNVNxeG8yeFgzRGw2TmVfTHk3bmtXdVdlekp1RkNRampldXNIUTdSaVVBUjZiTm9vOEU3LUVUelFQNDY1eQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02YlREMkxjOXFMb25fVjRTVmFHUDhOWlZ4ZDY2azJROW5tcFRmbzdBa2pDU2ZsZ0VQZnNtdmxzckdxU210RVY1SmtVZHpRNEJQb1JsSWdfZ3E5RzJpbUJCd3NueE1GcDdFSXE3NQ?oc=5"
     },
     {
       "category": "株式",
@@ -291,30 +300,66 @@
     },
     {
       "category": "株式",
-      "title": "米国株式市場は大幅続伸、主要企業の好決算を好感／海外市場動向(フィスコ) - Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "published_at": "Fri, 18 Dec 2026 22:54:30 GMT",
-      "summary": "米国株式市場は大幅続伸、主要企業の好決算を好感／海外市場動向(フィスコ)    Yahoo!ファイナンス",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDJPSFhEb0R0bVFid2g0dWJXRVRSU1BkdVpwc21PSkZQN3dWY2tnU0c1c2NreXBOYjZ4cGk1dnM2QVQyZUt0SEhiVEdNbENNZG5BcHczdlAzVjRyYWxlcFAtVUY4ZkhVU1Q5Vnk3aWE4ZV9fQk9CWmttcE9mTUtTNVNEaFB1Rnc?oc=5"
-    },
-    {
-      "category": "株式",
-      "title": "日経平均はレンジ推移、材料難で手掛けにくさも＝来週の東京株式市場 - Reuters",
+      "title": "今日の株式見通し＝買い先行、米株高受け 日銀会合は無難通過か - Reuters",
       "source": "Reuters",
-      "published_at": "Fri, 18 Dec 2026 07:53:17 GMT",
-      "summary": "日経平均はレンジ推移、材料難で手掛けにくさも＝来週の東京株式市場    Reuters",
+      "published_at": "Thu, 17 Dec 2026 23:06:56 GMT",
+      "summary": "今日の株式見通し＝買い先行、米株高受け 日銀会合は無難通過か    Reuters",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmo3UEd4cVBJMl9TSS1oOFRncElZbzJnSHJjYm1Db0JXTXp5NWJYRWRFM2dtSGx1MlNubVp0bGdPcnZxSGZiOW9OUzJxX3k0eTQ4Y09UU3NhaFNfSHVVTTZWNC1UcEJocjdlM2pWY1BKSzM0X19qeVVqbUR0eGxLYk81bE4zazFjd3dLUDVreXY?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZm93dzlYNXppQUduUW1NbzhXNHE5aW9hb1JVQTJiQU41YmRwNmF2TW9RYTVnOHBiLWV1ckViNFJBMXhMdGhkR1RLaE9JMHA3R1ZTMy15dm9UXzNxa3c2LU9admRKbWgzTjdqVGVMOThOM1EtYmR6UjhVdlpXVExhZFpmMGVZVTNGZzVXZUI4R3k?oc=5"
     },
     {
       "category": "株式",
-      "title": "アドテスト株続伸 米エヌビディア11%高を好感（18日の株式市場） - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Fri, 18 Dec 2026 07:30:00 GMT",
-      "summary": "アドテスト株続伸 米エヌビディア11%高を好感（18日の株式市場）    日本経済新聞",
+      "title": "国内株式市場見通し：市場参加者のクリスマス休暇入りで方向感が乏しくなる展開を想定(フィスコ) - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Sat, 19 Dec 2026 05:57:35 GMT",
+      "summary": "国内株式市場見通し：市場参加者のクリスマス休暇入りで方向感が乏しくなる展開を想定(フィスコ)    Yahoo!ファイナンス",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02YlREMkxjOXFMb25fVjRTVmFHUDhOWlZ4ZDY2azJROW5tcFRmbzdBa2pDU2ZsZ0VQZnNtdmxzckdxU210RVY1SmtVZHpRNEJQb1JsSWdfZ3E5RzJpbUJCd3NueE1GcDdFSXE3NQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzh4QXYwNVNLbDJJRWt5eUlRRWlDOFVEcXFIUWxsOFlKWFA0NlFiVjRXdS03U0VnNG4yMk5meVRWZ3NOY3ROZTFndU5panlkZUtkT0hiaXB6QjJrSHdnT2V5NDBRcUNXcVhzMVp2OXcxWk1jaDluYXY3VW1YSllVS2ljQTVVVEU?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "［動画］【ゆく投資 くる投資】2027年世界経済･市場総予測。米日2大シナリオから解く投資パズル - トウシル",
+      "source": "トウシル",
+      "published_at": "Thu, 17 Dec 2026 08:33:00 GMT",
+      "summary": "［動画］【ゆく投資 くる投資】2027年世界経済･市場総予測。米日2大シナリオから解く投資パズル    トウシル",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vVDlXWnhod1NtQWJCWkxFOXFxc2F3SDl3VzBYWnBkX2l2ZW5uZEtSWjlJamR5SjFBS3VEYy0tQTJWalR4SUdRMXh5ZTcxNXhYY051ZV81VXJvZw?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "米国経済の死角は「AI投資の持続性」 27年は堅調も、28年減速と同時失速リスク（TBS CROSS DIG with Bloomberg） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Sat, 19 Dec 2026 00:30:36 GMT",
+      "summary": "米国経済の死角は「AI投資の持続性」 27年は堅調も、28年減速と同時失速リスク（TBS CROSS DIG with Bloomberg）    Yahoo!ニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xTmU1OGJjRnBMQXd4dHlab3lOeFhuOUdMNTlvTVFyakpZUlppbTNUUjRQY3plQ2xiQWxOVHV3VGNTT0F4MjhCZGxrQjRSTnpLNHd2OGdkRDdxOWl4RjFrclI2RkRqTTR1c0FINFoxNTlqLTY2aG16UXZ2OGM0TjA?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "米国経済の死角は「AI投資の持続性」 27年は堅調も、28年減速と同時失速リスク - TBS NEWS DIG",
+      "source": "TBS NEWS DIG",
+      "published_at": "Sat, 19 Dec 2026 00:30:00 GMT",
+      "summary": "米国経済の死角は「AI投資の持続性」 27年は堅調も、28年減速と同時失速リスク    TBS NEWS DIG",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEa21ieVgyaXdZMFZUenlxT01PcGYtNW16emwyUlFWZlhHZldfU09XcU9vQzh5VFRrUjZ3V2JFQjQzUEdLMW91WVp0WFBWZThiVWZBejFvYjJlMm5PYTFEcHBfSnRYZTQ?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "2027世界経済総予測：米国経済を支え続けるAI投資 インフレ鈍化で実質所得回復へ 高橋尚太郎 - 週刊エコノミスト Online",
+      "source": "週刊エコノミスト Online",
+      "published_at": "Fri, 18 Dec 2026 15:12:24 GMT",
+      "summary": "2027世界経済総予測：米国経済を支え続けるAI投資 インフレ鈍化で実質所得回復へ 高橋尚太郎    週刊エコノミスト Online",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iSWhqdUxPQm9abHBRVk5pdjMwQ3BTQUdIa1djMVk0bm12WmlfdWpKb1hMSHJEMkV0aVFCTXlzV254SXNmSjlLSU5Kd2s0Q205cU9yZzJkejZKb1F6cWtYS0FEOFR5MExrV3pjZ3ZLRUE3ZUs0eDF4aVZ4UmZucVU?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "〈政策金利は1.5％へ〉日銀･植田総裁がタカ派姿勢の裏でにじませた｢AI投資失速｣への警戒感 - 東洋経済オンライン",
+      "source": "東洋経済オンライン",
+      "published_at": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "summary": "〈政策金利は1.5％へ〉日銀･植田総裁がタカ派姿勢の裏でにじませた｢AI投資失速｣への警戒感    東洋経済オンライン",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04S0FubDNNZFM1blFKbEMwTjNqSVJQd3gtLUsyTTJHbzhYZVhZRmpkZVpwSmFDSllyLV8yYUZwMnlPanE1NVZxaTNwS0VEVlFoMnc?oc=5"
     }
   ]
 }
