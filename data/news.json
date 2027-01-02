@@ -1,22 +1,13 @@
 {
-  "updated_at": "2027-01-02T13:09:40.007889+00:00",
+  "updated_at": "2027-01-02T20:03:51.186963+00:00",
   "articles": [
-    {
-      "category": "国内",
-      "title": "日経平均株価の指数情報・推移 - Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "published_at": "Sat, 02 Jan 2027 09:20:02 GMT",
-      "summary": "Yahoo!ファイナンスに掲載されている日経平均株価の指数情報と過去数年の推移、チャート、関連ニュースを閲覧できるページです。最新株価情報や過去データを比較できます。",
-      "points": "・日経平均株価の指数情報が掲載されている。  \n・過去数年の推移やチャートが閲覧できる。  \n・関連ニュースやデータ比較機能が利用できる。",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5"
-    },
     {
       "category": "国内",
       "title": "２０２６年日本の主なニュース…あなたが選ぶ１０大ニュース - 読売新聞",
       "source": "読売新聞",
       "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "summary": "2026年の日本の主要ニュースを読者投票で選んだ10件を紹介し、社会・経済・政治・文化の動向を解説。各ニュースの背景と影響を簡潔にまとめる。",
-      "points": "・読者投票で選ばれた10件のニュースは、2026年の社会・経済・政治・文化の主要トピックを網羅。  \n・それぞれのニュースは、背景と影響を簡潔に解説。  \n・記事は読者の視点を反映した選択で、情報の多様性と重要性を示す。",
+      "summary": "2026年の日本で起きた主要ニュースを読者が選んだ10項目にまとめた記事。読売新聞が提供し、年の出来事を網羅しています。",
+      "points": "・2026年の主要ニュースを10項目に整理  \n・読者が選んだニュースで構成  \n・読売新聞が年の出来事を網羅的に紹介",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xQ00tV3RQSlpLdURYZklBdUliMXd6QVMzOGd2ZWVxLXZEZHREVmpwbXdSUWpuWmZxWmk0QTZHY21Zalp2OWZ5cG9YT2Y1MTdFNFlrVlRLVG5FVHFmN3Z5OEp3ZUQxcF83ZzJNeFNSZ3VDdw?oc=5"
     },
     {
@@ -24,8 +15,8 @@
       "title": "日本国内で抗議、非難 - 下野新聞社",
       "source": "下野新聞社",
       "published_at": "Tue, 29 Dec 2026 20:00:00 GMT",
-      "summary": "日本国内で抗議・非難が起き、下野新聞社が報道しました。状況は不明で、関係者のコメントはまだありません。今後の展開が注目されるが、公式発表はまだない。詳細は報じられる。",
-      "points": "・日本国内で抗議・非難が発生  \n・下野新聞社がその事態を報道  \n・公式発表は未定で詳細は追って報じられる予定です",
+      "summary": "日本国内で抗議、非難    下野新聞社",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsazN1TDRzTmFWLVZGcmVRN3lCaGY2NEVHMlhZWmpsT3A3VWRIOVNNNVMxV1Z3b183ZFM4OGMyMV9iSE00Y2gxLXVLRnBHYXZZQ1RzSTZOdnhubzA?oc=5"
     },
     {
@@ -33,17 +24,26 @@
       "title": "国内十大ニュース 2026年1位は「自民党の衆院選大勝」 - 沖縄タイムス社",
       "source": "沖縄タイムス社",
       "published_at": "Sun, 20 Dec 2026 03:30:00 GMT",
-      "summary": "沖縄タイムス社が報じる2026年国内トップニュースは、自民党の衆院選で大勝したこと。選挙結果は国会議員数が大幅増加し、政権安定に寄与したと報告。",
-      "points": "・自民党が衆院選で大勝した\n・国会議員数が大幅増加\n・政権の安定に寄与したと報じられた",
+      "summary": "2026年の国内トップニュースは自民党が衆院選で大勝したこと。沖縄タイムス社が報じ、国内政治の大きな転換点として注目されている。さらに、選挙結果は国会構成に大きな影響を与え、今後の政策方向が注目される。",
+      "points": "・自民党が衆院選で大勝した\n・その結果が国内トップニュースに選ばれた\n・選挙結果が国会構成と政策方向に大きな影響を与える",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0QzFQMnJCMk9uVlJDWUhMWWlQVVJHZEdPX1F6U2ljYjNFR1RpeDh5NlphNGF3R3h6ekI3YzUzRlFGR3QtcTRZSHpLdi1BZGhaR3ZDdW5haFppbTBPZFE?oc=5"
+    },
+    {
+      "category": "国内",
+      "title": "ジャガイモ病害、米で別型発生 日本侵入なら被害深刻（共同通信） - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "summary": "ジャガイモ病害、米で別型発生 日本侵入なら被害深刻（共同通信）    Yahoo!ニュース",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Kc3BLVUdzbGJyVW1hcHBObTdyZzBMZzRSZmd6VWxRZVlSNVhwNXc5czNLWm1ETjg5ei1vb2NfOXBhd0FxdmJPaDhEQXlMRjVqZ0p4QUhaWlhKUng1eXhWNFVmLWptQkFtakttSkpOcjlNZ2t2RzFzbTl5dFRYdEU?oc=5"
     },
     {
       "category": "国内",
       "title": "2026年10月 日本の出来事 - Nippon.com",
       "source": "Nippon.com",
       "published_at": "Sun, 01 Nov 2026 07:00:00 GMT",
-      "summary": "2026年10月に日本で起きた主要な政治・経済・文化イベントをまとめた記事です。詳細は各セクションで紹介しています。読者は最新の動向を簡潔に把握できます。さらに、主要な統計データや専門家のコメントも掲載しています。ぜひご覧ください。",
-      "points": "・主要な政治・経済・文化イベントを網羅  \n・各セクションで詳細解説  \n・統計データと専門家コメントも掲載",
+      "summary": "2026年10月に日本で起きた主要な出来事をまとめた記事。",
+      "points": "・10月の主要ニュースを紹介\n・国内外の影響や背景を解説\n・Nippon.comが提供する情報を掲載",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiZVFfUl90YjRKM1ZKQXVFOGxlTk44Wko2eFhpcGM5VlZ0Vjl4Z1FKT0VaTTQtRVB1M3BCNllQcU92bm4zMlFma21pejlTYk14Ym9oQg?oc=5"
     },
     {
@@ -51,8 +51,8 @@
       "title": "「世界の最新テクノロジートレンドとメタバースシフト」と題しアクセンチュア株式会社 山根 圭輔 氏のセミナーを2022年10月6日（木）に開催!! - PR TIMES",
       "source": "PR TIMES",
       "published_at": "Sun, 27 Dec 2026 09:25:00 GMT",
-      "summary": "アクセンチュアの山根圭輔氏が『世界の最新テクノロジートレンドとメタバースシフト』というセミナーを2022年10月6日に開催し、最新技術とメタバースの動向を解説した。",
-      "points": "・アクセンチュア株式会社の山根圭輔氏が主催  \n・テーマは「世界の最新テクノロジートレンドとメタバースシフト」  \n・開催日：2022年10月6日（木）",
+      "summary": "アクセンチュアの山根圭輔氏が2022年10月6日に『世界の最新テクノロジートレンドとメタバースシフト』というセミナーを開催。",
+      "points": "・セミナーは2022年10月6日に開催された  \n・テーマは「世界の最新テクノロジートレンドとメタバースシフト」  \n・講演者はアクセンチュア株式会社の山根圭輔氏です",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DWDBwUXVhbTVGZTdsMnF5UDBkcEw4cDJBRFJ1Vl9hV3Baa0tlaWJjbm53VU9Sc2FOOXZuWXRRRHFTWWtyay00SGNXQUViQ0ppUmpuV1dfMUszOFZhNmRjZmFXektfZnpZeGg4?oc=5"
     },
     {
@@ -60,8 +60,8 @@
       "title": "博士が思わず嫉妬する明日が楽しくなる最新テクノロジーをご紹介!! - TVer",
       "source": "TVer",
       "published_at": "Mon, 21 Dec 2026 01:25:56 GMT",
-      "summary": "博士が思わず嫉妬する明日が楽しくなる最新テクノロジーをご紹介!!    TVer",
-      "points": "",
+      "summary": "最新テクノロジーで明日が楽しくなるアイテムを紹介。博士も思わず嫉妬するほど魅力的で、日常に驚きと便利さをもたらす内容です。",
+      "points": "・最新テクノロジーの紹介  \n・明日が楽しくなる効果  \n・博士も嫉妬するほど魅力的な内容",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56UFpUS0F0SHBUTmYydHVqX2prT1JQYTdhaHpxQXdTYk91ejM0VVFlcUNJOFNHbHJQTzlfWkx3SW41TmtlS09fSDdhRUYtdw?oc=5"
     },
     {
@@ -69,8 +69,8 @@
       "title": "最新テクノロジー子どもたちが楽しみながら学ぶ「テクノバフェス」長崎市で開催《長崎》 - 日テレNEWS NNN",
       "source": "日テレNEWS NNN",
       "published_at": "Sat, 26 Dec 2026 08:59:01 GMT",
-      "summary": "長崎市で最新テクノロジーを使った子ども向け学習イベント『テクノバフェス』が開催され、楽しく学ぶ機会が提供された。市内の学校や企業が協力し、ワークショップやデモンストレーションが行われ、参加者はロボット操作やプログラミング体験もでき、保護者も参加できるセッションが設けられた。",
-      "points": "・長崎市で最新テクノロジーを活用した子ども向け学習イベント『テクノバフェス』が開催  \n・市内の学校・企業が協力し、ワークショップやデモンスト",
+      "summary": "最新テクノロジー子どもたちが楽しみながら学ぶ「テクノバフェス」長崎市で開催《長崎》    日テレNEWS NNN",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93ZGZTUDJEcFAyMHBKYjZkT21SVTJockRaSUZ4RHB0Mk8ySFEtQXREeTFmbDYxZ0NUOEt1OEZsOGtaRDFydHRucjFiWkZpUkk2ZFRxUE5EaEhPMjVMS3dwdDJmbzVHeEUzNHNELUlYUUhxM0tob1NOVHhoMFhaMG8?oc=5"
     },
     {
@@ -78,8 +78,8 @@
       "title": "「マーケティングテクノロジーカオスマップ JAPAN」最新版を公開｜検索は\"AIに聞く\"時代へ、AI検索最適化ツールが急伸 - PR TIMES",
       "source": "PR TIMES",
       "published_at": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "summary": "マーケティングテクノロジーカオスマップJAPANが最新版を公開。AI検索時代に合わせ、AI検索最適化ツールが急成長。",
-      "points": "・最新版のカオスマップが公開された。  \n・AI検索時代に合わせたAI検索最適化ツールの急成長が注目される。  \n・日本市場向けのマーケティングテクノロジー情報が網羅されている。",
+      "summary": "PR TIMESで発表された『マーケティングテクノロジーカオスマップ JAPAN』最新版が公開され、検索は「AIに聞く」時代へ移行し、AI検索最適化ツールが急伸している。",
+      "points": "・最新版が公開された  \n・検索はAIに聞く時代へ移行  \n・AI検索最適化ツールが急伸している",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YbzY1eTB0RkttNm9kN1lTa0djQmhndGtIaE9MNlZFbXh1UEp5dFNPbmRBX2piMFE4ZDFhZkdoY3hLcEZjZ0xuVkxZSXlvVFNLbkVCWlQtdko2NHFlSmtVSnpwemdGZHR4YjhJ?oc=5"
     },
     {
@@ -87,8 +87,8 @@
       "title": "韓国の核融合炉が新記録を樹立、知っておきたいその他のテクノロジーニュース - World Economic Forum",
       "source": "World Economic Forum",
       "published_at": "Tue, 20 Oct 2026 04:38:32 GMT",
-      "summary": "韓国の核融合炉が新記録を樹立し、世界経済フォーラムが報じる最新技術動向をまとめた記事です。記事は、エネルギー分野の進展とAI、5G、再生可能エネルギーの最新動向を網羅しています。",
-      "points": "・韓国の核融合炉が新記録を樹立  \n・World Economic Forumが報じる最新技術動向をまとめている  \n・AI、5G、再生可能エネルギーなど他の注目テクノロジーニュースも紹介されている",
+      "summary": "韓国の核融合炉が新記録を樹立し、World Economic Forumが報じるその他の注目テクノロジーニュースも紹介。最新の研究成果や実用化への課題も触れ、業界の動向を解説。読者にとって重要なポイントを整理です。",
+      "points": "・韓国の核融合炉が新記録を樹立  \n・World Economic Forumが報じる最新テクノロジー動向  \n・研究成果や実用化課題、業界動向を解説し、重要ポイントを整理している",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVFEdVNkMDA4azJOdzZDRk4wQ191d1Rjbm9fV2tGRHl2bTlaOXd2eC0wMG9JTVhFZS1lVHB5UWN5YmtzZjBTZFl3S1pVMTZIYnM0WDMtM3luY09qVUdDN3AwdExQNkQ4SXRDeTV2ck0zcTBkLXhuQldoSmNNRnMxRXJsX2w2UEhIWGVLQ3E3Z0NEMjFrcXZsRUpYcjlPcVFPWDJN?oc=5"
     },
     {
@@ -96,7 +96,7 @@
       "title": "人工知能（AI）と企業の責任 - Business and Human Rights Centre",
       "source": "Business and Human Rights Centre",
       "published_at": "Fri, 01 Jan 2027 04:44:48 GMT",
-      "summary": "申し訳ありませんが、記事の本文が確認できません。内容をお知らせいただければ、指定の形式で要約いたします。",
+      "summary": "人工知能（AI）と企業の責任    Business and Human Rights Centre",
       "points": "",
       "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQRHRWUVJiWmtESWdpR0puTTBTSnQ0MjNKMm9rOHJHRFp1XzRvOUFHNVFLSEVVMW1YRWV1dEM2c0tLajdkUFhNWWFySzN0Q19rY3BaRlFIWlNUQkN1bGMtQjhVTW5YcW0wVkpmZ3dEQTFpLXFYakREYVg5b3JsbXB3LUVVZDdQcWFNR21JYTRiMnlELVJRYVVnbkdGRFA3cmw2SUFVbEl1cTJqbGtmVW1sY2VzYXdzYVVpSHFCRFZ6WUxnRTJVRWJFLXFyWDVNQTl6X0E0eGV5eXJhWGhrZkVsbmE2SzRiT2JyQjRzSVNQeW1heEg5Nm42aVBlNEFPVHNsbE9reU9Gc0hpbDltZGRidEw1aTNldGxjU0tzVHNiTlZfQ1daWWFqZmFsOXpVdzlpdEdVLXNKR05RaXpWMjhjZDQybFB6M2oxcndaM3JFV2VTLXZYMEc2YmdxQXhlSzktSGxzTDBGQTZqUF9t?oc=5"
     },
@@ -105,44 +105,44 @@
       "title": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」 - CNN.co.jp",
       "source": "CNN.co.jp",
       "published_at": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "summary": "米オープンAI、最新AIモデルの公開を取りやめ 安全性の「基準を十分に満たさなかった」    CNN.co.jp",
-      "points": "",
+      "summary": "米オープンAIは最新AIモデルの公開を取りやめた。安全性の基準を十分に満たさなかったと判断し、リリースを見合わせた。今後は改良を重ね、再度公開を検討する方針だ。詳細は未発表だが、ユーザーへの影響は限定的と見込まれる。",
+      "points": "・オープンAIは最新AIモデルの公開を取りやめた。  \n・安全性の基準を十分に満たさなかったと判断した。  \n・今後改良を重ねて再公開を検討する方針だ。",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DZFdVejcyWlBsck5BWHFobDg2STI0b09seDZuQUZxQm0tMW5tajY5VUhhcmRSeVpZeFJpOFN2cnhGbUxUdmJxRHZkSGZudHBvaGc?oc=5"
-    },
-    {
-      "category": "AI",
-      "title": "AIの意味と仕組みを基礎から学ぶ！2026年の最新技術と活用事例も紹介 - www.abvmucet25.co.in",
-      "source": "www.abvmucet25.co.in",
-      "published_at": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "summary": "AIの意味と仕組みを基礎から学び、2026年の最新技術と活用事例を紹介",
-      "points": "・AIの基本概念と仕組みを解説  \n・2026年の最新技術動向を紹介  \n・実際の活用事例を紹介",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QVGNRMFRFeUpHOUUtTm85d0tkckdKLVdJNWx3SVhodTBqdXIxdXJGcGRjNU9GMkZXdnBCM0kwckZTWV96SVI0dkxOWmRQSFY0b29ZQ0JuV18xb00?oc=5"
     },
     {
       "category": "AI",
       "title": "顧客対応・企業教育の課題を最新ＡＩで解決「第２回 ＡＩ・人工知能 EXPO NEO」出展のお知らせ - Digital PR Platform",
       "source": "Digital PR Platform",
       "published_at": "Thu, 17 Dec 2026 05:00:34 GMT",
-      "summary": "最新AIで顧客対応・企業教育課題解決を目指し、第2回AI・人工知能EXPO NEOに出展します。",
-      "points": "・最新AI技術で顧客対応と企業教育の課題を解決  \n・第2回AI・人工知能EXPO NEOに出展予定  \n・Digital PR Platformが情報発信・主催",
+      "summary": "最新AI技術を活用し、顧客対応と企業教育の課題解決を目指す当社が、第2回AI・人工知能EXPO NEOに出展することを発表。来場者には実演とデモを通じて、AIソリューションの導入メリットを紹介予定。さらに、AIチャットボットや学習管理システムのデモを行い、企業の業",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92UjFFLUtkTHdvRWpPNzRiam1weVpwUUtJNVh3Y29WeXBkWnNpa1E2RW8ybUl2RHdiLWxpZno2S09EUm8?oc=5"
     },
     {
       "category": "AI",
-      "title": "1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展 - AIsmiley",
-      "source": "AIsmiley",
-      "published_at": "Fri, 25 Dec 2026 11:23:20 GMT",
-      "summary": "AIsmileyは1月7日(木)から2日間、AI・人工知能EXPO NEOにブース出展します。",
-      "points": "・AIsmileyがAI・人工知能EXPO NEOに出展  \n・出展期間は1月7日(木)から2日間  \n・イベント名はAI・人工知能EXPO NEO",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YaTZEbEdOLWVEMVc4LVVtcDg5RGtmeUhud1c0N0Z5Q1lMdEtZUlVrV0I5SkkyNzRvTlZ4R0cwcGtReWxwdi1YaGx5R2k4b2hKLXFjZmhqUXNEUDRHTlg3aU9Od2lOYjA5?oc=5"
+      "title": "アイスマイリー、1/7（木）から2日間、「AI・人工知能EXPO NEO」にブース出展 - PR TIMES",
+      "source": "PR TIMES",
+      "published_at": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "アイスマイリーが1月7日（木）から2日間、AI・人工知能EXPO NEOにブースを出展します。",
+      "points": "・1月7日（木）から2日間開催  \n・AI・人工知能EXPO NEOにブース出展  \n・出展企業はアイスマイリーです",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNRjY1UWdvZnFjUjhBbWpBb0t2RXBoUXhyWllwa2txVTNZNjM3TTI1a0paU0JiNEkybElaLU45OWs3X0lWMExiNUE2NDAtWkdxU24yQWcwRVU0Qnh1YjlGMFhFV0FQTHJMd2ZF?oc=5"
+    },
+    {
+      "category": "AI",
+      "title": "オープンＡＩ、最新版サイバー特化モデルを近く公開へ＝報道 | ロイター - Reuters",
+      "source": "Reuters",
+      "published_at": "Thu, 24 Sep 2026 07:00:00 GMT",
+      "summary": "オープンＡＩ、最新版サイバー特化モデルを近く公開へ＝報道 | ロイター    Reuters",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TDA5cUt0b1NGdGozeWZHaGRjVXY3dHFxZUgxT2xfMXE0LUxRVDVOekpCcUtPZTRTQzNVYklfWnBHNzBtRjR3OUFabW9hbElnaUVkaW5zRUYwYTR1cHVhMHlsVzh5SDRpcGNHdE1Mc2dQTEJoLUcweU5ZaEU0Zw?oc=5"
     },
     {
       "category": "エンタメ",
       "title": "【日本株】“IP創出力”が高い｢エンタメ株｣の2銘柄！ トイホビー事業が9期連続最高益の｢バンダイナムコ｣、旧作だけでなく新規IPも売れている｢カプコン｣に注目 - ダイヤモンド・オンライン",
       "source": "ダイヤモンド・オンライン",
       "published_at": "Wed, 30 Dec 2026 23:00:00 GMT",
-      "summary": "【日本株】“IP創出力”が高い｢エンタメ株｣の2銘柄！ トイホビー事業が9期連続最高益の｢バンダイナムコ｣、旧作だけでなく新規IPも売れている｢カプコン｣に注目    ダイヤモンド・オンライン",
-      "points": "",
+      "summary": "IP創出力高いエンタメ株、バンダイナムコはトイホビー事業で9期連続最高益、カプコンは旧作と新規IPで売上拡大。",
+      "points": "・バンダイナムコのトイホビー事業が9期連続で最高益を記録。  \n・カプコンは旧作と新規IPの両方で売上が伸びている。  \n・この記事はIP創出力が高いエンタメ株として注目している。",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JZ1ZzOFhoZXZleEVYem96SC1XWHNnNjYwMmgtRXhlRWhlSjhNVHpKY2lkOWtNUks3Q2ZCbC1zOXBiUEtKNEo3M2JCWXRENEtTbWNj?oc=5"
     },
     {
@@ -150,8 +150,8 @@
       "title": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！ - ABEMA",
       "source": "ABEMA",
       "published_at": "Wed, 23 Dec 2026 16:46:43 GMT",
-      "summary": "ABEMAが最新の芸能・エンタメニュースを厳選して紹介するページです。毎日更新で、注目の話題を網羅しています。ファン必見の情報が満載です。ぜひチェックしてください。",
-      "points": "・ABEMAが最新芸能・エンタメニュースを厳選して提供  \n・毎日更新で最新情報を網羅  \n・ファン必見の情報が満載",
+      "summary": "【ABEMAエンタメ】 最新の芸能・エンタメニュースを厳選！    ABEMA",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PRzNQZnRRdHFfdENOMzJ0T0g2dXl5WUFYak1DVEY3ZmJqTy1aVHp6XzVEUUpEeTY3dkVveFpKUFlrWFROSnZ5ZUpBckxIRnVBTzFPN2xBUkhOTEZ3Vi03VW9NUVJWVjlo?oc=5"
     },
     {
@@ -159,8 +159,8 @@
       "title": "【エンタメ業界転職】「エンターエンタ」最新求人情報 M&Aの発表で関心を集めるGLOEの求人情報からビジネスプロデューサーなどの求人を紹介 - gamebiz【ゲームビズ】",
       "source": "gamebiz【ゲームビズ】",
       "published_at": "Sun, 27 Dec 2026 05:30:00 GMT",
-      "summary": "エンタメ業界転職情報。『エンターエンタ』の最新求人と、M&A発表で注目を集めるGLOEの求人を紹介。ビジネスプロデューサー等の職種が掲載。",
-      "points": "- 『エンターエンタ』の最新求人情報が掲載  \n- M&A発表で注目を集めるGLOEの求人も紹介  \n- ビジネスプロデューサーなどの職種が対象",
+      "summary": "エンタメ業界転職情報。Enter Entertainmentの最新求人と、M&A発表で注目を集めるGLOEのビジネスプロデューサー等求人を紹介。ぜひチェックしてください。",
+      "points": "・Enter Entertainmentの最新求人情報が掲載  \n・M&A発表で注目を集めるGLOEの求人情報  \n・ビジネスプロデューサーなどの職種が紹介されている",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBpVVdaZkNOb1c3ZWhnUFFUZ2trcG1mYzh3blZURFREcUJqLU1ZY1JxbTVhaEQ5elFpY3JZR3U4Smctc1E3?oc=5"
     },
     {
@@ -168,8 +168,8 @@
       "title": "「世界が夢中！紅白ドリームエンタメショー」 - NHK",
       "source": "NHK",
       "published_at": "Wed, 23 Dec 2026 08:00:00 GMT",
-      "summary": "NHKが主催する『世界が夢中！紅白ドリームエンタメショー』は毎年開催され、国内外のアーティストが参加し、視聴率を更新しています。さらに、オンライン配信も行われ、SNSでの話題も盛り上がっています。",
-      "points": "・NHK主催のエンタメショー  \n・国内外アーティストが参加  \n・オンライン配信とSNSで話題に",
+      "summary": "「世界が夢中！紅白ドリームエンタメショー」    NHK",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hUzV2MXJrdUNzejZPQ01WdlBBNVU4SWFXLWpOMklaU0stM1c2cVRPamw1Rng0SzFZWnlmZXRkdXh6a0E1emdaM3dFeFNqOHNHWmlqaDA3ZGRyeVhYRC1SN1J1NGIzNnJuTThR?oc=5"
     },
     {
@@ -177,8 +177,8 @@
       "title": "全米エンタメNO.1 恋ゲーム英語翻訳版 最新作！“A Knight's Devotion”（愛を捧ぐ伝説の騎士）スマートフォンアプリ 4月11日配信スタート - PR TIMES",
       "source": "PR TIMES",
       "published_at": "Sun, 20 Dec 2026 21:30:47 GMT",
-      "summary": "全米エンタメNO.1の恋ゲーム英語翻訳版『A Knight's Devotion』が4月11日にスマホアプリとして配信開始。",
-      "points": "・全米エンタメNO.1に選ばれた恋ゲームの英語翻訳版  \n・タイトルは『A Knight's Devotion』（愛を捧ぐ伝説の騎士）  \n・スマートフォンアプリとして4月11日配信スタート。",
+      "summary": "全米エンタメNO.1の恋ゲーム「A Knight's Devotion」が英語翻訳版としてスマホアプリ化し、4月11日に配信開始。",
+      "points": "・全米エンタメNO.1の恋ゲームが英語翻訳版でリリース  \n・スマートフォンアプリとして配信  \n・配信開始日は4月11日",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DeGs1c3ZvQ2NWT2dDQ003djFOY3JBNWtCMHZmT3h5dnVUSjFSeVEwRnhfSkN2eTh3STAtaUdvZl83S21qaEQtNFRSeUxVRnUwXzZqcUN1Vldzc0FGbGVuRGVaNnR4SUpLdTlv?oc=5"
     },
     {
@@ -186,8 +186,8 @@
       "title": "島津賞受賞者情報（最新）｜島津賞｜公益財団法人 島津科学技術振興財団 - 島津製作所",
       "source": "島津製作所",
       "published_at": "Mon, 21 Dec 2026 01:25:02 GMT",
-      "summary": "島津賞の最新受賞者情報を掲載しています。受賞者一覧と詳細が確認でき、受賞理由や業績も紹介。さらに、受賞者の所属機関や連絡先も掲載され、関心のある研究者が問い合わせ可能です。",
-      "points": "・最新受賞者情報と受賞理由・業績が掲載  \n・受賞者一覧と詳細情報が確認できる  \n・所属機関・連絡先も掲載され、問い合わせが可能です",
+      "summary": "島津賞受賞者情報（最新）｜島津賞｜公益財団法人 島津科学技術振興財団    島津製作所",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yQzdSRk1MUWR5X0NISWdZWUs0QjNOdThMd3ZHUUE3UkR3RnBXOWw4Q09Jck9NeFFGcWRYMGpGQ3Z4LTZXTThBTUlHdnhtTEp6LWhLZjdRSQ?oc=5"
     },
     {
@@ -195,8 +195,8 @@
       "title": "環境や食、免疫の最新知見を市民と語り合う サイエンスアゴラin千葉 - Science Portal",
       "source": "Science Portal",
       "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "summary": "千葉で開催されるサイエンスアゴラでは、環境・食・免疫の最新知見を市民と共有し、専門家と対話しながら理解を深めるイベントです。参加者は質問や意見を自由に述べ、科学的な知識を日常生活に活かすヒントを得られます。さらに",
-      "points": "・環境・食・免疫の最新知見を市民と語り合うサイエンスアゴラin千葉  \n・専門家と対話しながら理解を深める場  \n・参加者が質問・意見を自由に述べ、科学知識を日常生活に活かすヒントを得る機会",
+      "summary": "千葉で開催されたサイエンスアゴラでは、環境・食・免疫に関する最新知見を市民と共有し、対話を通じて科学リテラシー向上を目指した。参加者は専門家と直接質問し、日常生活への応用可能性を探った。さらに、地域課題解決にも寄与した。",
+      "points": "・サイエンスアゴラは環境・食・免疫の最新知見を市民と共有する場  \n・参加者は専門家と直接質問し、日常生活への応用を検討  \n・地域課題解決への寄与が期待される",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HbHVFVzRKZEpnWHMtVDJ6WHdUSFhlMG9JQ015eDJBVnhiSk1ndUxVdmZBeVZKOVZoYWY1d3hZWHRyeVJYZEVZMEVhaXBZMXRhVHY3X3ZVdml6clVydkNGZkVOTQ?oc=5"
     },
     {
@@ -204,8 +204,8 @@
       "title": "2026年の科学環境ニュース 2年連続ノーベル賞、熊本地震、AI - 朝日新聞",
       "source": "朝日新聞",
       "published_at": "Sun, 20 Dec 2026 08:00:00 GMT",
-      "summary": "2026年の科学環境ニュース 2年連続ノーベル賞、熊本地震、AI    朝日新聞",
-      "points": "",
+      "summary": "2026年の科学環境ニュースでは、2年連続ノーベル賞受賞、熊本地震の影響、AIの進展が報じられた。",
+      "points": "・2年連続でノーベル賞を受賞した研究者や分野の紹介  \n・熊本地震の被害状況と復興への取り組み  \n・AI技術の最新動向と応用例の解説",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EVklQQ1pJQXVLME5jWmxSaURHSjYxVXgtaUtCN0ZITF9YLU5MVUhkV3NmeWNWTUJlandSejR4WVVaR3NSN1NzV3BrTE5OYzhfd3J0SlZiSm1tcm9SYUkwRklxZlFNNU0?oc=5"
     },
     {
@@ -213,8 +213,8 @@
       "title": "『とある科学の超電磁砲F』第4期の最新映像 能力を封じられた舞台で美琴たちの新たな戦い描く（オリコン） - Yahoo!ニュース",
       "source": "Yahoo!ニュース",
       "published_at": "Fri, 25 Dec 2026 16:00:00 GMT",
-      "summary": "オリコンが報じた『とある科学の超電磁砲F』第4期最新映像では、能力を封じられた舞台で美琴たちが新たな戦いを繰り広げる姿が描かれた。",
-      "points": "・第4期最新映像が公開された  \n・舞台ではキャラクターの能力が封じられている  \n・美琴らが新たな戦闘シーンを展開する内容である",
+      "summary": "第4期最新映像で、能力が封じられた舞台で美琴らが新たな戦いを繰り広げる様子が公開。",
+      "points": "・第4期最新映像が公開された。  \n・舞台では能力が封じられた状態で戦闘が描かれる。  \n・美琴を中心に新たな戦いが展開される。",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VaVZwRll4SmlFWGJLS1l4Q25abGtzLVZqSFJ3aDFrOFBod0djMTFLdVRLbXphdGQ0REVuMWVyem9zcVRwSVc1eXJDQmlVZnVjWUY3NDJRc01INHBsLTRyZUp5M283VUYxajU5bU5EUm1BdV9qbzhHcmtYR2RwWW8?oc=5"
     },
     {
@@ -222,8 +222,8 @@
       "title": "AIとロボットだけで研究が進む生命科学の研究室へ - Science Tokyo",
       "source": "Science Tokyo",
       "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "summary": "AIとロボットのみで進む生命科学研究室の取り組みを紹介。自動化で実験効率向上を目指す。研究者は人間の介入を最小限に抑え、データ解析もAIが担当。さらに、ロボットがサンプル調製や測定を自動で行い、研究のスピードと精度を大幅に向上させている。",
-      "points": "・AIとロボットで実験を自動化し、研究の効率化を図る  \n・人間の介入を最小限に抑え、データ解析はAIが担当  \n・ロボットによるサンプル調製・測定で研究のスピードと精度が大幅に向上",
+      "summary": "AIとロボットだけで研究が進む生命科学の研究室へ    Science Tokyo",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5feEpYNlI5YUFDN3lmNmE4dXc1RGtpQ19DcFVrVVhuNHdTUTdFbVpRYkRIVEhmRmFwQ2Robzg2Wmd3SFd2dFE1Nk4wX25xNXdYa0Zua1d3?oc=5"
     },
     {
@@ -231,17 +231,26 @@
       "title": "【2026年】医療ドラマおすすめランキングTOP20｜泣ける名作から最新の話題作まで - アットエス",
       "source": "アットエス",
       "published_at": "Wed, 30 Dec 2026 11:03:48 GMT",
-      "summary": "2026年の医療ドラマおすすめランキングTOP20を紹介し、泣ける名作と最新話題作を網羅。アットエスが提供。",
-      "points": "・2026年版の医療ドラマおすすめランキングTOP20を掲載  \n・泣ける名作と最新の話題作を両方網羅  \n・アットエスが情報を提供している点に注目",
+      "summary": "医療ドラマのおすすめランキングTOP20を紹介。泣ける名作から最新話題作まで網羅。",
+      "points": "・20番までのランキングを掲載  \n・泣ける名作と最新の話題作を両方網羅  \n・アットエスが提供する情報源であることを明示",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50NGlnMmNWV0RxTHU0aWEwNWRtdGY5QTJxOFlHcXcyQ1hSanBxNVY2dmU4U0o3b2dmTmZoR2NjRjk0VExjdzltdDdRVXRJbEFpZTEtdWFJX21RUXZjb0kxcGlmaHJYazZCaDdFeWFnRC1CaHk1X2RJX3RR?oc=5"
+    },
+    {
+      "category": "医療",
+      "title": "米シカゴでRSNA2026開催、医療画像・放射線学分野の最新動向を紹介(米国) | ビジネス短信 - ジェトロ（日本貿易振興機構）",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "published_at": "Wed, 23 Dec 2026 08:00:00 GMT",
+      "summary": "米シカゴでRSNA2026が開催され、医療画像・放射線学分野の最新動向を紹介し、業界関係者にとって重要な情報源となる。ビジネス短信で報告。",
+      "points": "・RSNA2026は米シカゴで開催される\n・医療画像・放射線学分野の最新動向が紹介される\n・記事はジェトロのビジネス短信で報告されている",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GR0k2bDRJc0E0aV9SR0h4SHFsT3B5b0xGVF9JdmxuZ0htc0VRUjJtNUFwdXRIQWtsNWZwVFFER2pjYjJjT2tPX2VaSkxpRk9BTGl1RGU0SmhHVDg1ZUdpLVhYMzhJRkJXQ2M5dTln?oc=5"
     },
     {
       "category": "医療",
       "title": "医療現場の課題解決を 最新機器が並ぶ「メディカルフェア」開催 - TBS NEWS DIG",
       "source": "TBS NEWS DIG",
       "published_at": "Sun, 27 Dec 2026 08:48:00 GMT",
-      "summary": "医療現場の課題解決を目指し、最新機器が集結するメディカルフェアが開催されました。参加医療機関は新技術の導入を検討し、業界関係者と情報交換を行いました。今後の医療サービス向上に向けた期待が高まっています。さらに",
-      "points": "・最新機器が集結し、医療現場の課題解決を目指すフェア開催。  \n・医療機関が新技術導入を検討し、情報交換を実施。  \n・今後の医療サービス向上への期待が高まる。",
+      "summary": "医療現場の課題解決を目指し、最新機器が並ぶメディカルフェアが開催される。参加医療機関は新技術の導入を検討し、業務効率化や患者ケア向上を期待している。展示は多岐にわたり、診断装置から治療機器まで幅広い。",
+      "points": "・最新機器が並ぶメディカルフェアが開催され、医療現場の課題解決を目指す。  \n・参加医療機関は新技術導入を検討し、業務効率化や患者ケア向上を期待。  \n・展示内容は診断装置から治療機器まで多岐にわたり、幅広い製品が紹介される。",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nTGZDR2d3ZHlMVWxFeldUUUd3dERQcm1qbE5YVjc2YlZLdEdLamhxU2x3LTdsWm1jMFFDdUIxZVRUZ21mRlJIWHlnUVAtR0NFWXpEYkN0TQ?oc=5"
     },
     {
@@ -263,21 +272,12 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RX25PQ1hBbXVQd0V6LWRENzNNSnZTM24xWVdQaWdsMExDQ1Z1clNHOWFwX3NOeExwdFRxX2pKWWdzVDdkcFJMVXQwQV9DN09PMnNWc1dsbVRfajN0a1hR?oc=5"
     },
     {
-      "category": "医療",
-      "title": "アレルギー最新治療法を周知へ 厚労省、医療向上図る（共同通信） - 熊本日日新聞社",
-      "source": "熊本日日新聞社",
-      "published_at": "Sun, 27 Dec 2026 06:24:00 GMT",
-      "summary": "アレルギー最新治療法を周知へ 厚労省、医療向上図る（共同通信）    熊本日日新聞社",
-      "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51REppY3pqQkFmV0lpNjZmcm4wN3VEVzFoTk1WS3I2WEpsR19mN21aQWhKS3JOdVk4TFN0V1dsbEtPeFlYVWhoRkl3ZFBDTDA?oc=5"
-    },
-    {
       "category": "株式",
       "title": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会 - 日本経済新聞",
       "source": "日本経済新聞",
       "published_at": "Sat, 02 Jan 2027 08:31:17 GMT",
-      "summary": "中東危機が再燃し、年明けの株式市場で警戒が高まる。4日、東証が大発会を迎える。",
-      "points": "・中東危機が再燃  \n・年明けの株式市場で警戒が高まる  \n・4日、東証が大発会を迎える",
+      "summary": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会    日本経済新聞",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVllqMXJmNE9pemEyT0ZEUDdqUzM5UHpLT2NMY0hqWXhDMC1yUEJ4cEFTOWk2aTQ1a3lMcWxlX0J3ZHF0SWJfU1JvZkl1LWlKYWo5dGprc1k2VENYNHpBeWpoaUJUaU1KWmQzag?oc=5"
     },
     {
@@ -285,27 +285,18 @@
       "title": "【日本株】2027年に株価上昇が見込める｢業種｣や｢テーマ｣を発表！｢情報通信｣や｢機械｣を有力視するアナリストが多いほか、｢防衛｣｢宇宙｣｢IP｣に期待する声も！(ダイヤモンド・ザイ) - Yahoo!ファイナンス",
       "source": "Yahoo!ファイナンス",
       "published_at": "Sat, 02 Jan 2027 12:20:31 GMT",
-      "summary": "2027年に株価上昇が見込まれる業種・テーマを発表。情報通信・機械が有力視され、さらに防衛・宇宙・IPにも期待が集まる。",
-      "points": "・情報通信と機械が主要な上昇対象として多くのアナリストが挙げる。  \n・防衛・宇宙・知的財産(IP)の分野にも投資期待が高まっている。  \n・2027年を見据えた投資テーマとして、業種別の優先順位が明確化された。",
+      "summary": "【日本株】2027年に株価上昇が見込める｢業種｣や｢テーマ｣を発表！｢情報通信｣や｢機械｣を有力視するアナリストが多いほか、｢防衛｣｢宇宙｣｢IP｣に期待する声も！(ダイヤモンド・ザイ)    Yahoo!ファイナンス",
+      "points": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmFhZzAzMS1FelZ5V05tZnhIclBPV003dXUxa2RzcjJmZmZkSENVWmNXMm9IWGJTdE8zVlJ0UkViZUwzMzFwX0FzRTdPQUxsd1lFemdvVHE1b3Z0NjRqSkJSZ20xRm13WENCNWptR0VoelVOcGRTLTFrLTZDMnB1SVZ2X25ONHc?oc=5"
     },
     {
       "category": "株式",
-      "title": "2026年振り返り、日経平均は4年連続上昇で21％高 AI関連の上げ目立つ、一部の小売り自動車株が下落 - トウシル",
-      "source": "トウシル",
-      "published_at": "Wed, 30 Dec 2026 10:00:00 GMT",
-      "summary": "2026年、日経平均は4年連続で21％上昇。AI関連株が牽引し、一部小売・自動車株は下落した。",
-      "points": "・日経平均は4年連続で21％上昇  \n・AI関連株が大きく上昇  \n・一部小売・自動車株が下落した",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sRURkV2d1WWJvWDkwbnVkNVlJMGh3YWlpQ19BYmFpOVQzWG12a3d3b092MXhzTlRrN3g2aWtaTktDZ2NRc1A4dFVCMDBwaUpfSlhSQmM3YmwyQQ?oc=5"
-    },
-    {
-      "category": "株式",
-      "title": "〈年越しの株は持たない〉に越したことはない…上がりすぎた大納会と日本独特三が日の間に世界の株式市場で起きること - Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "published_at": "Wed, 30 Dec 2026 21:00:47 GMT",
-      "summary": "〈年越しの株は持たない〉に越したことはない…上がりすぎた大納会と日本独特三が日の間に世界の株式市場で起きること    Yahoo!ニュース",
+      "title": "新年お年玉「混迷深まる2027年相場、大乱世制する珠玉の7銘柄」 ＜新春特別企画＞(株探ニュース) - Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "published_at": "Sat, 02 Jan 2027 04:00:29 GMT",
+      "summary": "新年お年玉「混迷深まる2027年相場、大乱世制する珠玉の7銘柄」 ＜新春特別企画＞(株探ニュース)    Yahoo!ファイナンス",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02RGtBbGozU3NKV3V4YXZMT2IyOFdEYVBpWFU4OFZUd0otZ091LTVsRENMRks2N1dWNnBuUkRpRWlnUElEODF5R0tfbmVsclNxMEtHVS1Oa05odUdURkY0YzlUdl83R2RmSl81UHFycU9NeEk4OW16SE10WVhZcXc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaWNLX2hWZk9VMnJlUlRFbTg0WmZkZFpVVGNwaFRfcXpodDRxdHh0RzgtRkhKS0tEcngzeUI0RVN1Qm1WeWxmTE1WWk1IbWxmX1hLQi1pcUt2VVhGU2YyN3pBdDRfaEl6WnlIamFiLWhzVUU4ZGhIZnprNl96QlFKNGFVZ1dWTzQ?oc=5"
     },
     {
       "category": "株式",
@@ -317,13 +308,13 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSU11VmRIejBTVExNbmV6aHhSZ2pXQjEyV0FQbXBLalBGNEdqaklwZXZGOXpoeWZwcmVpUWQwX0RPakpJQVp5cks0dDV5R1JRa3lXY2FpeXQ4SDd0Qkx4S3g2aDBwN1lrR3F4QXA5TlRydGp3OEptQXY2cUhrc2Myb3dRWjI4eGM?oc=5"
     },
     {
-      "category": "投資",
-      "title": "経済「準大国」日本、投資競争は即断即決 日本貿易会・岡藤正広会長 - 日本経済新聞",
-      "source": "日本経済新聞",
-      "published_at": "Fri, 01 Jan 2027 20:00:00 GMT",
-      "summary": "経済「準大国」日本、投資競争は即断即決 日本貿易会・岡藤正広会長    日本経済新聞",
+      "category": "株式",
+      "title": "日本、韓国、台湾は2割超の上昇、上海は9％安 2026年の中国株はなぜ取り残されたのか（高口康太） - エキスパート - Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "published_at": "Fri, 01 Jan 2027 03:45:51 GMT",
+      "summary": "日本、韓国、台湾は2割超の上昇、上海は9％安 2026年の中国株はなぜ取り残されたのか（高口康太） - エキスパート    Yahoo!ニュース",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15MnBVaHZ1bmdUT3dVeWlucExJQVpMTGRVMXd2TGY4NnRINEVBdmloXzdIX0FDb3RqZExnRzRjRlc4WldrTThqejhKUEYzQkVVUlY1ejBubkw1a1h3M1pQY1pEeG5xR2FZa0xtTQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGp2dl9EWVhCZVd0cHc0VFZIbllTV0I0Wk4tVkZBc3E0UTh1Y2M0dVpJZnZITEwxQ1Z3RlNwcklfcVExTUFVX2E5VVdabzVaMzdKenIxTHZrZmhyaGRjZGNkVUZQaXdPY012RHQwdGNIeThaUjRMUnpKVHlreEZ3VW41aEk4bkZz?oc=5"
     },
     {
       "category": "投資",
@@ -333,6 +324,15 @@
       "summary": "【２０２７年の成長戦略】高市首相が年頭所感、官民投資１６０兆円と４月の食品減税で日本経済はどう動く    企業情報オンライン",
       "points": "",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84RUl5LW1WcElRR0YzQTM2NDBzRFoyRmVYRjhTclR3MXQ2WkVhTEJpU3R4S3V0c0ZDSzJ4UXp4cHlTM1hIdkwtMzYwQ2x3WTM1Qzh1dA?oc=5"
+    },
+    {
+      "category": "投資",
+      "title": "経済「準大国」日本、投資競争は即断即決 日本貿易会・岡藤正広会長 - 日本経済新聞",
+      "source": "日本経済新聞",
+      "published_at": "Fri, 01 Jan 2027 20:00:00 GMT",
+      "summary": "経済「準大国」日本、投資競争は即断即決 日本貿易会・岡藤正広会長    日本経済新聞",
+      "points": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15MnBVaHZ1bmdUT3dVeWlucExJQVpMTGRVMXd2TGY4NnRINEVBdmloXzdIX0FDb3RqZExnRzRjRlc4WldrTThqejhKUEYzQkVVUlY1ejBubkw1a1h3M1pQY1pEeG5xR2FZa0xtTQ?oc=5"
     },
     {
       "category": "投資",
@@ -359,7 +359,7 @@
       "published_at": "Wed, 30 Dec 2026 02:38:00 GMT",
       "summary": "米経済、強まるＡＩ依存 投資失速なら打撃に―規制リスクも    時事ドットコム",
       "points": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVS1acUdKaXlhZGZybDV5YWhDblpCaGZpOXpDN3VGajhWWEFDNTBvcEhUSlJ1UUVkZTNVT0ZLU0xIUzlLRkFsb0hyS3d5SzJVdXBGbmVvX01COGg5LUZNcHMxLUpwSGJDWHFqX18zSFlKM1ZRVE96RVlDYmhzVjJCR05R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObjJ6a2RkX2JXOG5xUDR1WTJHREFTOExLZ3J6TkM0bmFGTGpfU1l5OEJfZWd2My05TTFEOTEtTWNKVTNESG5jcDc5dmlVQWxWbDdzZXRPSGhfVGg4QVA4QXBWRS1YbmxRVFFrZ0JZOHFlUXBWV2o5RXE0NFZJdXgxUw?oc=5"
     }
   ]
 }
